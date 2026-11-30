@@ -1,8 +1,8 @@
 # Thông tin đã được người dùng cung cấp. Trường rỗng cần bổ sung.
 full_name = "Trần Phúc Nguyên"
 student_id = "2302700312"
-university = "Trường Đại học Quản lý và Công nghệ (UMT)"
-university_en = ""
+university = "Trường Đại học Quản lý và Công nghệ Thành phố Hồ Chí Minh(UMT)"
+university_en = "University of Mangagement and Technology Ho Chi Minh City"
 major = "Công nghệ thông tin"
 major_en = "Information Technology"
 start_date = "21/09/2026"
