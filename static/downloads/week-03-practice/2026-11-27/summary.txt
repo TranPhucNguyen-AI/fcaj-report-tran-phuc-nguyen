@@ -1,0 +1,10 @@
+Week 3 local network lab
+Operator: assistant
+Actual date: 2026-11-27
+Network model cases passed: 12
+frontend page: HTTP 200; expected 200
+proxy to healthy backend: HTTP 200; expected 200
+missing frontend route: HTTP 404; expected 404
+proxy when backend stopped: HTTP 502; expected 502
+Both temporary server ports closed after tests.
+No AWS resources, security groups or OS firewall rules were changed.

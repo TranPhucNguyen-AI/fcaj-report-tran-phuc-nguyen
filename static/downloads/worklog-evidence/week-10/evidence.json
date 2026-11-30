@@ -1,0 +1,124 @@
+{
+  "week": 10,
+  "entries": [
+    {
+      "id": "WK10-01",
+      "week": 10,
+      "activity": {
+        "vi": "Kiểm tra SQS và Lambda worker",
+        "en": "SQS/Lambda worker checks"
+      },
+      "result": {
+        "vi": "Năm test messaging đạt trong Moto; chưa kiểm tra AWS DLQ/redrive.",
+        "en": "Five Moto messaging tests passed; no AWS DLQ/redrive validation."
+      },
+      "kind": "mock_backend_test",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/worklog-evidence/week-10/WK10-01-messaging-results.json",
+          "filename": "messaging-results.json",
+          "source": "submission/week-10-review/messaging-results.json",
+          "sha256": "071f9b75dd57926ab4bff3411b14647b2e539dca39ba03344f360ee9dc311a3b",
+          "bytes": 715,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/worklog-evidence/week-10/WK10-01-messaging-test-output.txt",
+          "filename": "messaging-test-output.txt",
+          "source": "submission/week-10-review/messaging-test-output.txt",
+          "sha256": "419cbf464f88b230a5b9e531d9bbd5d53150c88a23e7f43ad11c9f497eda86c3",
+          "bytes": 775,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-10-outputs.png",
+          "filename": "week-10-outputs.png",
+          "source": "static/images/worklog-results/week-10-outputs.png",
+          "sha256": "78e38ce28db87f31854757c528a75316e7f15b20e2dbd27368d411299a2aed2b",
+          "bytes": 71247,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK10-02",
+      "week": 10,
+      "activity": {
+        "vi": "Build và xem trước Hugo",
+        "en": "Hugo build and preview"
+      },
+      "result": {
+        "vi": "Có bản kiểm tra build, hai ngôn ngữ, ảnh và giao diện mobile.",
+        "en": "Build, bilingual navigation, images and mobile review snapshot retained."
+      },
+      "kind": "hugo_build_and_browser_review",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/worklog-evidence/week-10/WK10-02-hugo-results.json",
+          "filename": "hugo-results.json",
+          "source": "submission/week-10-review/hugo-results.json",
+          "sha256": "cbc2c3b341e15ec84514134fcdb3d94442df1d59741e65dc45f95155e6e1b7af",
+          "bytes": 658,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK10-AWS-20261129",
+      "week": 10,
+      "activity": {
+        "vi": "Kiểm tra SQS gọi Lambda worker",
+        "en": "Verify SQS invokes a Lambda worker"
+      },
+      "result": {
+        "vi": "Đã tạo một SQS Standard queue dùng SSE-SQS, nối với Lambda worker qua event source mapping. Bảng Lambda triggers ghi nhận một trigger; log worker xác nhận đơn và dữ liệu DynamoDB khớp kết quả. Worker bật ReportBatchItemFailures. Bài bổ sung chỉ kiểm tra một đơn thành công; chưa kiểm thử tải, DLQ hoặc redrive trên AWS. Phần Hugo ở dưới là công việc build website báo cáo trên máy.",
+        "en": "Created an SSE-SQS encrypted Standard queue and connected it to the Lambda worker through an event source mapping. Lambda triggers recorded one trigger, and worker logs matched the DynamoDB order result. ReportBatchItemFailures was enabled. This supplementary exercise verifies one successful order, not load, DLQ or redrive behavior on AWS. Hugo below remains the local report website build."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week10-sqs-lambda-trigger.png",
+          "filename": "week10-sqs-lambda-trigger.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week10-sqs-lambda-trigger.png",
+          "sha256": "f01d9cb420d2d29edccb68aadca50e91e18cd6ac2c4df43a5fe069ec73af5bcc",
+          "bytes": 123816,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "filename": "week07-cloudwatch-worker-log.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "sha256": "3744105e129cbc03cb09086c0ed3cc2350b694288c9582f27ea075c7e93cb721",
+          "bytes": 130130,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

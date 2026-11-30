@@ -1,0 +1,55 @@
+{
+  "actual_date": "2026-11-27",
+  "operator": "assistant",
+  "scheduled_start": "2026-10-26",
+  "scheduled_end": "2026-11-01",
+  "storage": "official DynamoDB Local",
+  "sdk_version": "1.44.12",
+  "endpoint": "http://127.0.0.1:59729",
+  "table_name": "Week6Notes-222407513382",
+  "in_memory": true,
+  "telemetry_disabled": true,
+  "new_cloud_resources_created": [],
+  "cases": [],
+  "api_port": 65316,
+  "local_table_deleted": true,
+  "java_process_stopped": true,
+  "all_test_ports_closed": true,
+  "http_requests": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/favicon.ico",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "path": "/api/notes",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/notes/note-1795793065573",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes",
+      "status": 200
+    }
+  ]
+}

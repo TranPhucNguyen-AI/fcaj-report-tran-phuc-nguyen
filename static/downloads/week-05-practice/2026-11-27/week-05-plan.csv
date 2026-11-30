@@ -1,0 +1,7 @@
+﻿weekday,scheduled_start,scheduled_end,task,actual_check_date,operator,scope
+2,19/10/2026,19/10/2026,"Tìm hiểu CDN, origin, distribution và cache; chuẩn bị một trang HTML nhỏ.",2026-11-27,assistant,local practice / preparation; no CloudFront deployment
+3,20/10/2026,20/10/2026,"Đối chiếu S3 REST origin, OAC và Block Public Access; kiểm tra lựa chọn chi phí trên Console.",2026-11-27,assistant,local practice / preparation; no CloudFront deployment
+4,21/10/2026,21/10/2026,Thực hành HTTPS cục bộ với chứng chỉ localhost; kiểm tra chuyển HTTP sang HTTPS.,2026-11-27,assistant,local practice / preparation; no CloudFront deployment
+5,22/10/2026,22/10/2026,"Kiểm tra cache MISS/HIT và TTL trên máy; cập nhật nội dung origin, quan sát bản cũ và bản mới.",2026-11-27,assistant,local practice / preparation; no CloudFront deployment
+6,23/10/2026,23/10/2026,"Xóa cache trong bài lab, thử no-store và 404; đối chiếu log theo từng lớp.",2026-11-27,assistant,local practice / preparation; no CloudFront deployment
+7 và CN,24/10/2026,25/10/2026,"Dừng server, kiểm tra cổng và khóa TLS tạm; lưu ảnh, sơ đồ và tổng hợp Worklog.",2026-11-27,assistant,local practice / preparation; no CloudFront deployment

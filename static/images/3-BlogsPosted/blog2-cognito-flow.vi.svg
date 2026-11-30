@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Amazon Cognito: hai luồng truy cập</title><desc id="desc">Sơ đồ kiến thức. Identity Pool chỉ cần cho luồng cấp credential trực tiếp; chưa phải triển khai thực tế.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#334155"/></marker></defs>
+<rect width="1200" height="700" rx="18" fill="#f8fafc"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">
+<text x="40" y="47" font-size="29" font-weight="700">Amazon Cognito: hai luồng truy cập</text>
+<text x="40" y="92" fill="#047857" font-size="21" font-weight="600">Bước chung: đăng nhập và nhận token</text>
+<rect x="40" y="115" width="260" height="95" rx="9" fill="white" stroke="#059669" stroke-width="2"/>
+<text x="170.0" y="152" text-anchor="middle" font-size="18" font-weight="600">Ứng dụng web/mobile</text>
+<text x="170.0" y="181" text-anchor="middle" font-size="15" font-weight="400">Người dùng đăng nhập</text>
+<rect x="465" y="115" width="270" height="95" rx="9" fill="white" stroke="#059669" stroke-width="2"/>
+<text x="600.0" y="152" text-anchor="middle" font-size="18" font-weight="600">Cognito User Pool</text>
+<text x="600.0" y="181" text-anchor="middle" font-size="15" font-weight="400">Xác thực người dùng</text>
+<rect x="900" y="115" width="260" height="95" rx="9" fill="white" stroke="#059669" stroke-width="2"/>
+<text x="1030.0" y="152" text-anchor="middle" font-size="18" font-weight="600">Client nhận token</text>
+<text x="1030.0" y="181" text-anchor="middle" font-size="15" font-weight="400">ID / Access / Refresh</text>
+<path d="M300 162H452" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="376.0" y="149" text-anchor="middle" font-size="12">Đăng nhập</text>
+<path d="M735 162H887" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="811.0" y="149" text-anchor="middle" font-size="12">Trả token</text>
+<text x="40" y="283" fill="#1d4ed8" font-size="21" font-weight="600">1. Gọi API của ứng dụng bằng access token</text>
+<rect x="40" y="310" width="220" height="95" rx="9" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="150.0" y="347" text-anchor="middle" font-size="18" font-weight="600">Client</text>
+<text x="150.0" y="376" text-anchor="middle" font-size="15" font-weight="400">Gửi Bearer token</text>
+<rect x="340" y="310" width="230" height="95" rx="9" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="455.0" y="347" text-anchor="middle" font-size="18" font-weight="600">API Gateway</text>
+<text x="455.0" y="376" text-anchor="middle" font-size="15" font-weight="400">HTTP API JWT authorizer</text>
+<rect x="650" y="310" width="230" height="95" rx="9" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="765.0" y="347" text-anchor="middle" font-size="18" font-weight="600">Lambda backend</text>
+<text x="765.0" y="376" text-anchor="middle" font-size="15" font-weight="400">Kiểm tra quyền dữ liệu</text>
+<rect x="960" y="310" width="200" height="95" rx="9" fill="white" stroke="#2563eb" stroke-width="2"/>
+<text x="1060.0" y="347" text-anchor="middle" font-size="18" font-weight="600">Dữ liệu ứng dụng</text>
+<text x="1060.0" y="376" text-anchor="middle" font-size="15" font-weight="400">Ví dụ: DynamoDB</text>
+<path d="M260 357H328" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="294.0" y="344" text-anchor="middle" font-size="12">Kiểm tra JWT</text>
+<path d="M570 357H638" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="604.0" y="344" text-anchor="middle" font-size="12">Request hợp lệ</text>
+<path d="M880 357H948" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="914.0" y="344" text-anchor="middle" font-size="12">Đọc / ghi</text>
+<text x="40" y="478" fill="#b45309" font-size="21" font-weight="600">2. Truy cập S3 trực tiếp bằng AWS credential tạm thời</text>
+<rect x="40" y="505" width="220" height="95" rx="9" fill="white" stroke="#d97706" stroke-width="2"/>
+<text x="150.0" y="542" text-anchor="middle" font-size="18" font-weight="600">Client</text>
+<text x="150.0" y="571" text-anchor="middle" font-size="15" font-weight="400">Gửi ID token</text>
+<rect x="340" y="505" width="230" height="95" rx="9" fill="white" stroke="#d97706" stroke-width="2"/>
+<text x="455.0" y="542" text-anchor="middle" font-size="18" font-weight="600">Cognito Identity Pool</text>
+<text x="455.0" y="571" text-anchor="middle" font-size="15" font-weight="400">Trao đổi token</text>
+<rect x="650" y="505" width="230" height="95" rx="9" fill="white" stroke="#d97706" stroke-width="2"/>
+<text x="765.0" y="542" text-anchor="middle" font-size="18" font-weight="600">Credential tạm thời</text>
+<text x="765.0" y="571" text-anchor="middle" font-size="15" font-weight="400">Quyền theo IAM role</text>
+<rect x="960" y="505" width="200" height="95" rx="9" fill="white" stroke="#d97706" stroke-width="2"/>
+<text x="1060.0" y="542" text-anchor="middle" font-size="18" font-weight="600">Amazon S3</text>
+<text x="1060.0" y="571" text-anchor="middle" font-size="15" font-weight="400">Phạm vi được cấp quyền</text>
+<path d="M260 552H328" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="294.0" y="539" text-anchor="middle" font-size="12">Token tin cậy</text>
+<path d="M570 552H638" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="604.0" y="539" text-anchor="middle" font-size="12">Cấp credential</text>
+<path d="M880 552H948" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="914.0" y="539" text-anchor="middle" font-size="12">Ký SigV4</text>
+<text x="40" y="657" font-size="15" fill="#475569">Sơ đồ kiến thức. Identity Pool chỉ cần cho luồng cấp credential trực tiếp; chưa phải triển khai thực tế.</text></g></svg>

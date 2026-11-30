@@ -1,0 +1,50 @@
+[
+  {
+    "name": "read-in-prefix",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::amzn-s3-demo-week7/practice/note.txt",
+    "expected": "allowed",
+    "actual": "allowed",
+    "passed": true
+  },
+  {
+    "name": "write-in-prefix",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::amzn-s3-demo-week7/practice/note.txt",
+    "expected": "allowed",
+    "actual": "allowed",
+    "passed": true
+  },
+  {
+    "name": "delete-in-prefix",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::amzn-s3-demo-week7/practice/note.txt",
+    "expected": "explicitDeny",
+    "actual": "explicitDeny",
+    "passed": true
+  },
+  {
+    "name": "read-outside-prefix",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::amzn-s3-demo-week7/private/note.txt",
+    "expected": "implicitDeny",
+    "actual": "implicitDeny",
+    "passed": true
+  },
+  {
+    "name": "read-other-bucket",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::amzn-s3-demo-other/practice/note.txt",
+    "expected": "implicitDeny",
+    "actual": "implicitDeny",
+    "passed": true
+  },
+  {
+    "name": "list-bucket-not-granted",
+    "action": "s3:ListBucket",
+    "resource": "arn:aws:s3:::amzn-s3-demo-week7",
+    "expected": "implicitDeny",
+    "actual": "implicitDeny",
+    "passed": true
+  }
+]

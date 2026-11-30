@@ -1,0 +1,17 @@
+{
+  "requests": 10,
+  "status_counts": {
+    "200": 4,
+    "401": 1,
+    "400": 1,
+    "201": 1,
+    "404": 1,
+    "503": 2
+  },
+  "errors_5xx": 2,
+  "fault_request_ids": [
+    "7ee95e3d-cb37-4e6e-a0f2-6554b6306e2d",
+    "7cb94203-528b-4a7a-a2cb-80a73503229e"
+  ],
+  "source": "local JSON logs; not CloudWatch metrics or alarms"
+}

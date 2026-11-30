@@ -1,0 +1,7 @@
+﻿weekday,scheduled_start,scheduled_end,task,actual_check_date,operator,scope
+2,26/10/2026,26/10/2026,"Tìm hiểu HTTP method, route, JSON và mã phản hồi; phác luồng website gọi API.",2026-11-27,assistant,Local HTTP + official DynamoDB Local; no AWS deployment
+3,27/10/2026,27/10/2026,Đọc cấu trúc event/response Lambda proxy; viết handler xử lý request trên máy.,2026-11-27,assistant,Local HTTP + official DynamoDB Local; no AWS deployment
+4,28/10/2026,28/10/2026,"Tạo bảng DynamoDB Local; phân biệt table, item, attribute và partition key.",2026-11-27,assistant,Local HTTP + official DynamoDB Local; no AWS deployment
+5,29/10/2026,29/10/2026,"Nối API với SDK; chạy thêm, đọc, sửa, xóa ghi chú và đối chiếu dữ liệu.",2026-11-27,assistant,Local HTTP + official DynamoDB Local; no AWS deployment
+6,30/10/2026,30/10/2026,"Kiểm tra JSON sai, dữ liệu thiếu, trùng mã và mã không tồn tại; lưu log.",2026-11-27,assistant,Local HTTP + official DynamoDB Local; no AWS deployment
+7 và CN,31/10/2026,01/11/2026,"Thử form trên trình duyệt, lưu ảnh, xóa bảng cục bộ và dừng các tiến trình; tổng hợp kết quả đến 01/11.",2026-11-27,assistant,Local HTTP + official DynamoDB Local; no AWS deployment

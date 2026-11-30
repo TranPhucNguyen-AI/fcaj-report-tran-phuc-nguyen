@@ -1,0 +1,27 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Worklog results</title><style>body{margin:0;background:#edf1f5;color:#172b3b;font:16px/1.5 system-ui}main{width:1100px;padding:32px;margin:0 auto;background:#fff;box-sizing:border-box}h1{font-size:26px;margin:0 0 12px}h2{font-size:18px;margin:0;padding:12px 18px;background:#e8eef5}section{border:1px solid #bccbd9;margin-top:20px;border-radius:6px;overflow:hidden}pre{font:14px/1.55 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:18px}.note{color:#526678;margin:0 0 24px}</style><main><h1>Week 6 · Kết quả kiểm tra / Check results</h1><p class="note">Trích đầu ra đã lưu · Thực hành có hỗ trợ · Không phải ảnh AWS Console<br>Saved output excerpts · Assisted practice · Not an AWS Console screenshot</p><section><h2>summary.txt</h2><pre>16/16 local HTTP checks passed using official DynamoDB Local 3.3.1 and Boto3.
+Verified create/read/update/delete against stored items; invalid JSON/fields/duplicate/missing-key handling.
+Browser POST 201, PATCH 200, GET 200; final note done=true.
+Automated and browser runs: local table deleted, Java stopped, API/database ports closed.
+No cloud resources created. Real API Gateway/Lambda/DynamoDB integration and independent student performance unverified.</pre></section><section><h2>results.json</h2><pre>name=health | method=GET | path=/health | expected_status=200 | actual_status=200 | passed=True
+name=empty collection | method=GET | path=/api/notes | expected_status=200 | actual_status=200 | passed=True
+name=create | method=POST | path=/api/notes | expected_status=201 | actual_status=201 | passed=True
+name=duplicate key rejected | method=POST | path=/api/notes | expected_status=409 | actual_status=409 | passed=True
+name=read exact item | method=GET | path=/api/notes/note-001 | expected_status=200 | actual_status=200 | passed=True
+name=invalid JSON | method=POST | path=/api/notes | expected_status=400 | actual_status=400 | passed=True
+name=blank title | method=POST | path=/api/notes | expected_status=400 | actual_status=400 | passed=True
+name=wrong boolean type | method=PATCH | path=/api/notes/note-001 | expected_status=400 | actual_status=400 | passed=True
+name=update | method=PATCH | path=/api/notes/note-001 | expected_status=200 | actual_status=200 | passed=True
+name=missing update rejected | method=PATCH | path=/api/notes/missing | expected_status=404 | actual_status=404 | passed=True
+name=list updated item | method=GET | path=/api/notes | expected_status=200 | actual_status=200 | passed=True
+name=delete | method=DELETE | path=/api/notes/note-001 | expected_status=204 | actual_status=204 | passed=True
+name=read deleted item | method=GET | path=/api/notes/note-001 | expected_status=404 | actual_status=404 | passed=True
+name=repeat delete rejected | method=DELETE | path=/api/notes/note-001 | expected_status=404 | actual_status=404 | passed=True
+name=unsupported method | method=PUT | path=/api/notes | expected_status=405 | actual_status=405 | passed=True
+name=unknown route | method=GET | path=/missing | expected_status=404 | actual_status=404 | passed=True
+
+{
+  &quot;storage&quot;: &quot;official DynamoDB Local&quot;,
+  &quot;local_table_deleted&quot;: true,
+  &quot;java_process_stopped&quot;: true,
+  &quot;all_test_ports_closed&quot;: true
+}</pre></section></main></html>

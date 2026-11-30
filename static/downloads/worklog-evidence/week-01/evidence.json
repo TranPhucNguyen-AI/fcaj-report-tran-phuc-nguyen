@@ -1,0 +1,192 @@
+{
+  "week": 1,
+  "entries": [
+    {
+      "id": "WK01-01",
+      "week": 1,
+      "activity": {
+        "vi": "Ghi chú kiến thức AWS",
+        "en": "AWS foundation notes"
+      },
+      "result": {
+        "vi": "Có ghi chú Region/AZ và root, IAM user, IAM role.",
+        "en": "Region/AZ and identity notes available."
+      },
+      "kind": "learning_notes",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/concept-notes.vi.md",
+          "filename": "concept-notes.vi.md",
+          "source": "static/downloads/week-01-checks/2026-11-27/concept-notes.vi.md",
+          "sha256": "eebf3aef420e4da2761c7681a5ab162893ed156c274ace6130d9f27de73c6ae8",
+          "bytes": 3076,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/concept-notes.en.md",
+          "filename": "concept-notes.en.md",
+          "source": "static/downloads/week-01-checks/2026-11-27/concept-notes.en.md",
+          "sha256": "9177058c44bc5f3ed93c3140c5dc31bf9c997e832dc49cf79c1aa04fb5ef4f29",
+          "bytes": 2285,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-01-outputs.png",
+          "filename": "week-01-outputs.png",
+          "source": "static/images/worklog-results/week-01-outputs.png",
+          "sha256": "f4978aa34466f86cc18c6ba7a48011c1978f0990caa32ca5bebc4157a3598c0f",
+          "bytes": 50075,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK01-02",
+      "week": 1,
+      "activity": {
+        "vi": "Quan sát Console và Region",
+        "en": "Console and Region observation"
+      },
+      "result": {
+        "vi": "IAM hiển thị Global; EC2 hiển thị Singapore trong bản quan sát.",
+        "en": "Recorded IAM Global and EC2 Singapore views."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/console-observations.json",
+          "filename": "console-observations.json",
+          "source": "static/downloads/week-01-checks/2026-11-27/console-observations.json",
+          "sha256": "be1c80e4240fba941d5a69ff7a4d8c4e626e702791d3ede72218256397cf5594",
+          "bytes": 1039,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-01-checks/2026-11-27/console-region.png",
+          "filename": "console-region.png",
+          "source": "static/images/week-01-checks/2026-11-27/console-region.png",
+          "sha256": "6c2fcd3baa6bbf240fffecfcdbdf26713d08e8884eafd723a45bcb1bfe8c4405",
+          "bytes": 2104,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK01-03",
+      "week": 1,
+      "activity": {
+        "vi": "Kiểm tra MFA và root access key",
+        "en": "MFA and root access-key review"
+      },
+      "result": {
+        "vi": "Ảnh ghi nhận MFA đã bật và không có root access key hoạt động.",
+        "en": "Screenshots record enabled MFA and no active root access key."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/images/week-01-checks/2026-11-27/root-mfa.png",
+          "filename": "root-mfa.png",
+          "source": "static/images/week-01-checks/2026-11-27/root-mfa.png",
+          "sha256": "ef54825e82bcdbdd6da19f99e7225027634c0828e85e8db7492ee5f41213777f",
+          "bytes": 2027,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/week-01-checks/2026-11-27/root-access-keys.png",
+          "filename": "root-access-keys.png",
+          "source": "static/images/week-01-checks/2026-11-27/root-access-keys.png",
+          "sha256": "76a9b6988dd6e0adccb4431989b4b0d18c8b617b8dfe4c531140e672a71e6f0e",
+          "bytes": 3142,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK01-04",
+      "week": 1,
+      "activity": {
+        "vi": "Kiểm tra Git và CLI",
+        "en": "Git and CLI checks"
+      },
+      "result": {
+        "vi": "Bốn lệnh kiểm tra công cụ/cấu hình chạy thành công; chưa gọi API đăng nhập trong bài.",
+        "en": "Four tool/configuration commands succeeded; no authenticated API call in this exercise."
+      },
+      "kind": "local_command_output",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/local-checks.json",
+          "filename": "local-checks.json",
+          "source": "static/downloads/week-01-checks/2026-11-27/local-checks.json",
+          "sha256": "cf4a672926e67df3000fbda6c0b71384c0dd92328d2a79accfaeb63dbb7a415b",
+          "bytes": 1077,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/git-cli-output.txt",
+          "filename": "git-cli-output.txt",
+          "source": "static/downloads/week-01-checks/2026-11-27/git-cli-output.txt",
+          "sha256": "6b34b6f01e25911aae4784138459da3abc77242209e34c8172159407d36a52a6",
+          "bytes": 725,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK01-AWS-20261129",
+      "week": 1,
+      "activity": {
+        "vi": "Kiểm tra MFA trên IAM",
+        "en": "Review IAM MFA"
+      },
+      "result": {
+        "vi": "Đã mở Security credentials để kiểm tra tài khoản. Console ghi nhận một thiết bị MFA loại Virtual, tên Authapp; ngày tạo thiết bị là 04/11/2026. Bước này kiểm tra trạng thái đang có, không tạo thêm MFA.",
+        "en": "Opened Security credentials to inspect the account. IAM showed one Virtual MFA device named Authapp, created on 4 November 2026. This was an inspection of the existing device."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week01-root-mfa.png",
+          "filename": "week01-root-mfa.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week01-root-mfa.png",
+          "sha256": "9f2bc57ca62749433e602f0f66c8f497ebdf48cd16b0fc601056b896d031bf57",
+          "bytes": 33114,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

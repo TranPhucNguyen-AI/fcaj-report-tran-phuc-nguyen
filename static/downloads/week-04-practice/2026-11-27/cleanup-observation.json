@@ -1,0 +1,11 @@
+{
+  "observed_at_utc": "2026-11-27T14:32:47.427Z",
+  "page_title": "S3 buckets | S3 | us-east-1",
+  "bucket_category": "general purpose",
+  "visible_bucket_count": 0,
+  "empty_state_verified": true,
+  "all_regions_label_visible": true,
+  "mode": "read-only",
+  "new_cloud_resources_created": false,
+  "operator": "assistant using authenticated Console session"
+}

@@ -1,0 +1,11 @@
+{{- $key := .Get 0 -}}
+{{- $value := index .Site.Data.profile $key -}}
+{{- if $value -}}
+  {{- if eq $key "email" -}}
+    <a href="{{ printf "https://mail.google.com/mail/?view=cm&fs=1&to=%s" ($value | urlquery) }}" target="_blank" rel="noopener noreferrer" style="color:#2563eb;text-decoration:underline" title="{{ if eq .Page.Language.Lang "vi" }}Soạn thư bằng Gmail{{ else }}Compose an email in Gmail{{ end }}">{{ $value }}</a>
+  {{- else -}}
+    {{- $value -}}
+  {{- end -}}
+{{- else -}}
+  <span class="needs-input">{{ if eq .Page.Language.Lang "vi" }}[CẦN BỔ SUNG]{{ else }}[TO COMPLETE]{{ end }}</span>
+{{- end -}}

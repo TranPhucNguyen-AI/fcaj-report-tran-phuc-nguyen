@@ -1,0 +1,288 @@
+{
+  "actual_date": "2026-11-27",
+  "operator": "assistant",
+  "scheduled_start": "2026-10-26",
+  "scheduled_end": "2026-11-01",
+  "storage": "official DynamoDB Local",
+  "sdk_version": "1.44.12",
+  "endpoint": "http://127.0.0.1:54535",
+  "table_name": "Week6Notes-222401650359",
+  "in_memory": true,
+  "telemetry_disabled": true,
+  "new_cloud_resources_created": [],
+  "cases": [
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "expected_status": 200,
+      "actual_status": 200,
+      "body": {
+        "status": "ok",
+        "storage": "DynamoDB Local"
+      },
+      "passed": true
+    },
+    {
+      "name": "empty collection",
+      "method": "GET",
+      "path": "/api/notes",
+      "expected_status": 200,
+      "actual_status": 200,
+      "body": {
+        "items": []
+      },
+      "passed": true
+    },
+    {
+      "name": "create",
+      "method": "POST",
+      "path": "/api/notes",
+      "expected_status": 201,
+      "actual_status": 201,
+      "body": {
+        "noteId": "note-001",
+        "title": "AWS API practice",
+        "done": false
+      },
+      "passed": true
+    },
+    {
+      "name": "duplicate key rejected",
+      "method": "POST",
+      "path": "/api/notes",
+      "expected_status": 409,
+      "actual_status": 409,
+      "body": {
+        "error": "noteId already exists"
+      },
+      "passed": true
+    },
+    {
+      "name": "read exact item",
+      "method": "GET",
+      "path": "/api/notes/note-001",
+      "expected_status": 200,
+      "actual_status": 200,
+      "body": {
+        "title": "AWS API practice",
+        "done": false,
+        "noteId": "note-001"
+      },
+      "passed": true
+    },
+    {
+      "name": "invalid JSON",
+      "method": "POST",
+      "path": "/api/notes",
+      "expected_status": 400,
+      "actual_status": 400,
+      "body": {
+        "error": "body must be valid JSON"
+      },
+      "passed": true
+    },
+    {
+      "name": "blank title",
+      "method": "POST",
+      "path": "/api/notes",
+      "expected_status": 400,
+      "actual_status": 400,
+      "body": {
+        "error": "title must be 1-160 characters; done must be boolean"
+      },
+      "passed": true
+    },
+    {
+      "name": "wrong boolean type",
+      "method": "PATCH",
+      "path": "/api/notes/note-001",
+      "expected_status": 400,
+      "actual_status": 400,
+      "body": {
+        "error": "PATCH accepts only boolean done"
+      },
+      "passed": true
+    },
+    {
+      "name": "update",
+      "method": "PATCH",
+      "path": "/api/notes/note-001",
+      "expected_status": 200,
+      "actual_status": 200,
+      "body": {
+        "title": "AWS API practice",
+        "done": true,
+        "noteId": "note-001"
+      },
+      "passed": true
+    },
+    {
+      "name": "missing update rejected",
+      "method": "PATCH",
+      "path": "/api/notes/missing",
+      "expected_status": 404,
+      "actual_status": 404,
+      "body": {
+        "error": "note not found"
+      },
+      "passed": true
+    },
+    {
+      "name": "list updated item",
+      "method": "GET",
+      "path": "/api/notes",
+      "expected_status": 200,
+      "actual_status": 200,
+      "body": {
+        "items": [
+          {
+            "title": "AWS API practice",
+            "done": true,
+            "noteId": "note-001"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "delete",
+      "method": "DELETE",
+      "path": "/api/notes/note-001",
+      "expected_status": 204,
+      "actual_status": 204,
+      "body": null,
+      "passed": true
+    },
+    {
+      "name": "read deleted item",
+      "method": "GET",
+      "path": "/api/notes/note-001",
+      "expected_status": 404,
+      "actual_status": 404,
+      "body": {
+        "error": "note not found"
+      },
+      "passed": true
+    },
+    {
+      "name": "repeat delete rejected",
+      "method": "DELETE",
+      "path": "/api/notes/note-001",
+      "expected_status": 404,
+      "actual_status": 404,
+      "body": {
+        "error": "note not found"
+      },
+      "passed": true
+    },
+    {
+      "name": "unsupported method",
+      "method": "PUT",
+      "path": "/api/notes",
+      "expected_status": 405,
+      "actual_status": 405,
+      "body": {
+        "error": "method not allowed"
+      },
+      "passed": true
+    },
+    {
+      "name": "unknown route",
+      "method": "GET",
+      "path": "/missing",
+      "expected_status": 404,
+      "actual_status": 404,
+      "body": {
+        "error": "route not found"
+      },
+      "passed": true
+    }
+  ],
+  "api_port": 49220,
+  "local_table_deleted": true,
+  "java_process_stopped": true,
+  "all_test_ports_closed": true,
+  "http_requests": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/notes",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/notes",
+      "status": 409
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes/note-001",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/notes",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "path": "/api/notes",
+      "status": 400
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/notes/note-001",
+      "status": 400
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/notes/note-001",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/notes/missing",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/notes/note-001",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "path": "/api/notes/note-001",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/notes/note-001",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "path": "/api/notes",
+      "status": 405
+    },
+    {
+      "method": "GET",
+      "path": "/missing",
+      "status": 404
+    }
+  ]
+}

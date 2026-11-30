@@ -1,0 +1,15 @@
+{
+  "observed_at_utc": "2026-11-27T14:29:45.478784+00:00",
+  "operator": "assistant",
+  "frontend_port": 49403,
+  "backend_port": 49402,
+  "frontend_closed": true,
+  "backend_closed": true,
+  "verification_method": "External socket probes after preview process interruption",
+  "screenshot": "/images/week-03-practice/frontend-backend.png",
+  "observed_browser_status": "HTTP 200",
+  "observed_backend_body": {
+    "service": "week3-backend",
+    "status": "ok"
+  }
+}

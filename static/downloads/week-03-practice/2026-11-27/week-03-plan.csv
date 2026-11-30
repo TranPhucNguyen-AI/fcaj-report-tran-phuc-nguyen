@@ -1,0 +1,7 @@
+﻿weekday,scheduled_start,scheduled_end,task,actual_execution_date,operator
+2,05/10/2026,05/10/2026,"Tìm hiểu VPC, subnet, CIDR; kiểm tra dải IP, subnet chồng lấn và subnet nằm ngoài VPC.",2026-11-27,assistant
+3,06/10/2026,06/10/2026,Đọc route table; thử chọn route theo đích IPv4 và longest prefix match trong mô hình cục bộ.,2026-11-27,assistant
+4,07/10/2026,07/10/2026,"Phân biệt source, protocol và port; thử khớp luật inbound cho HTTP, SSH và cổng cơ sở dữ liệu.",2026-11-27,assistant
+5,08/10/2026,08/10/2026,Chạy frontend và backend cục bộ; chuyển /api/health tới backend và lưu phản hồi.,2026-11-27,assistant
+6,09/10/2026,09/10/2026,"Kiểm tra 200, 404 và trường hợp backend dừng trả 502; đối chiếu access log.",2026-11-27,assistant
+7 và CN,10/10/2026,11/10/2026,"Tổng hợp sơ đồ, kiến thức, ảnh và log; dừng server, kiểm tra cổng đóng và hoàn thiện Worklog.",2026-11-27,assistant

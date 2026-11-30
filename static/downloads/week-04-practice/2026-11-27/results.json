@@ -1,0 +1,103 @@
+{
+  "checked_at_utc": "2026-11-27T14:33:49.059786+00:00",
+  "practice_date": "2026-11-27",
+  "operator": "assistant",
+  "scheduled_week": {
+    "start": "2026-10-12",
+    "end": "2026-10-18"
+  },
+  "historical_completion_verified": false,
+  "student_independent_completion_verified": false,
+  "existing_cloud_lab": {
+    "original_date": "2026-11-27",
+    "source": "/downloads/labs/2026-11-27-s3/results.json",
+    "region": "us-east-1",
+    "sample_bytes": 124,
+    "upload_success": true,
+    "download_success": true,
+    "anonymous_get_status": 403,
+    "anonymous_error": "AccessDenied",
+    "encryption": "SSE-S3",
+    "block_public_access": true,
+    "object_deleted": true,
+    "bucket_deleted": true,
+    "credit_eligibility_checked": true,
+    "billing_finalized": false,
+    "reexecuted_during_this_check": false
+  },
+  "local_integrity": {
+    "original_bytes": 124,
+    "downloaded_bytes": 124,
+    "original_sha256": "7279ae14b7869e87a237ad90dba1ca377f6930ebadbe29251f5bb56847dfad78",
+    "downloaded_sha256": "7279ae14b7869e87a237ad90dba1ca377f6930ebadbe29251f5bb56847dfad78",
+    "modified_copy_sha256": "9d057d69a4d63eb6cd437d858721e34de2c1b1c0008428f161d73bb5bcdbac21",
+    "modified_copy_uploaded": false,
+    "checks": [
+      {
+        "name": "original size matches saved S3 record",
+        "passed": true
+      },
+      {
+        "name": "original and downloaded bytes match",
+        "passed": true
+      },
+      {
+        "name": "original SHA-256 matches saved S3 record",
+        "passed": true
+      },
+      {
+        "name": "downloaded SHA-256 matches saved S3 record",
+        "passed": true
+      },
+      {
+        "name": "published sample matches captured original",
+        "passed": true
+      },
+      {
+        "name": "changed local copy is detected by byte/hash comparison",
+        "passed": true
+      },
+      {
+        "name": "key encoding roundtrip: notes/hello-s3.txt",
+        "passed": true
+      },
+      {
+        "name": "key encoding roundtrip: images/sale banner.png",
+        "passed": true
+      },
+      {
+        "name": "key encoding roundtrip: assets/css/style.css",
+        "passed": true
+      },
+      {
+        "name": "case-sensitive key distinction",
+        "passed": true
+      }
+    ]
+  },
+  "object_key_practice": [
+    {
+      "key": "notes/hello-s3.txt",
+      "prefix": "notes/",
+      "url_encoded_path": "notes/hello-s3.txt",
+      "roundtrip_ok": true,
+      "scope": "local string exercise; no object uploaded"
+    },
+    {
+      "key": "images/sale banner.png",
+      "prefix": "images/",
+      "url_encoded_path": "images/sale%20banner.png",
+      "roundtrip_ok": true,
+      "scope": "local string exercise; no object uploaded"
+    },
+    {
+      "key": "assets/css/style.css",
+      "prefix": "assets/css/",
+      "url_encoded_path": "assets/css/style.css",
+      "roundtrip_ok": true,
+      "scope": "local string exercise; no object uploaded"
+    }
+  ],
+  "aws_api_calls_by_this_script": false,
+  "new_cloud_resources_created": []
+}

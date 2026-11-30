@@ -1,0 +1,90 @@
+{
+  "week": 9,
+  "entries": [
+    {
+      "id": "WK09-01",
+      "week": 9,
+      "activity": {
+        "vi": "Kiểm tra logic dữ liệu DynamoDB",
+        "en": "DynamoDB data-logic checks"
+      },
+      "result": {
+        "vi": "Năm test dữ liệu có sẵn đạt trong Moto; không phải test database AWS đã triển khai.",
+        "en": "Five existing data tests passed in Moto, not deployed AWS database checks."
+      },
+      "kind": "mock_backend_test",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/worklog-evidence/week-09/WK09-01-execution-record.json",
+          "filename": "execution-record.json",
+          "source": "submission/week-09-review/database/execution-record.json",
+          "sha256": "faee30778fd530c0aca34137d0e20bbf9bb0d96036b9a93a2fbea17a090f3492",
+          "bytes": 906,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/worklog-evidence/week-09/WK09-01-test-output.txt",
+          "filename": "test-output.txt",
+          "source": "submission/week-09-review/database/test-output.txt",
+          "sha256": "4a8c6ffa9d65e95011daa0d9997d0b8283339b0b3c13a2aa493ed2c3ce4151f6",
+          "bytes": 826,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-09-outputs.png",
+          "filename": "week-09-outputs.png",
+          "source": "static/images/worklog-results/week-09-outputs.png",
+          "sha256": "1c14d10d4db98d112e7a46a4ad0b37914474320dc41c6471dfdf8364542a6329",
+          "bytes": 44468,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK09-AWS-20261129",
+      "week": 9,
+      "activity": {
+        "vi": "Đọc dữ liệu sau xử lý trên DynamoDB",
+        "en": "Inspect processed data in DynamoDB"
+      },
+      "result": {
+        "vi": "Đã tạo một bảng DynamoDB on-demand dành riêng cho bài bổ sung, partition key id kiểu String. Sau một đơn thử, Explore items trả hai item: order-40260ff5 có status CONFIRMED, product-001 có stock 9 so với giá trị ban đầu 10. Worker cập nhật tồn kho và trạng thái đơn trong một transaction có điều kiện. Đây là bảng bài học đơn giản, không phải cấu trúc bảng của dự án.",
+        "en": "Created one isolated on-demand DynamoDB table with a String partition key named id. After one test order, Explore items returned two items: order-40260ff5 with status CONFIRMED and product-001 with stock 9, initially 10. The worker updated stock and order status in a conditional transaction. This is a simplified lab table, not the project schema."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week09-dynamodb-items.png",
+          "filename": "week09-dynamodb-items.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week09-dynamodb-items.png",
+          "sha256": "d41f7fa9114f78e27f36838cb0a82ced331d03dbaf543ad2e1e1de07518d98a5",
+          "bytes": 148178,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "key": "notes/hello-s3.txt",
+    "prefix": "notes/",
+    "url_encoded_path": "notes/hello-s3.txt",
+    "roundtrip_ok": true,
+    "scope": "local string exercise; no object uploaded"
+  },
+  {
+    "key": "images/sale banner.png",
+    "prefix": "images/",
+    "url_encoded_path": "images/sale%20banner.png",
+    "roundtrip_ok": true,
+    "scope": "local string exercise; no object uploaded"
+  },
+  {
+    "key": "assets/css/style.css",
+    "prefix": "assets/css/",
+    "url_encoded_path": "assets/css/style.css",
+    "roundtrip_ok": true,
+    "scope": "local string exercise; no object uploaded"
+  }
+]

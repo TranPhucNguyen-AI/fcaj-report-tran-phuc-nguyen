@@ -1,0 +1,10 @@
+OpenSSH version:
+OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2
+
+Effective configuration for documentation-only example address:
+user ec2-user
+hostname 203.0.113.10
+port 22
+stricthostkeychecking ask
+
+ssh -G prints configuration only; no connection was made.

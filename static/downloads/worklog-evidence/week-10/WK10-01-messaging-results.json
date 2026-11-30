@@ -1,0 +1,19 @@
+{
+  "actual_execution_utc": "2026-11-29T09:01:28.084662+00:00",
+  "operator": "assistant",
+  "scheduled_start": "2026-11-23",
+  "scheduled_end": "2026-11-29",
+  "tests": [
+    "test_enqueue_uncertain_recovers_same_order",
+    "test_ack_timeout_then_recovery_decrements_once_with_stock_remaining",
+    "test_active_lease_and_attempt_limit_prevent_resend",
+    "test_validation_and_poison_message",
+    "test_100_orders_and_duplicate_worker"
+  ],
+  "test_count": 5,
+  "all_passed": true,
+  "exit_code": 0,
+  "scope": "Moto tests of existing worker/enqueue code. Not AWS deployment, DLQ redrive verification or a load benchmark.",
+  "cloud_resources_created": [],
+  "project_source_modified": false
+}

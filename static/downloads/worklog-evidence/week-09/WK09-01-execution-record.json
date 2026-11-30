@@ -1,0 +1,23 @@
+{
+  "actual_execution_utc": "2026-11-29T08:55:14.140669+00:00",
+  "operator": "assistant",
+  "scheduled_start": "2026-11-16",
+  "scheduled_end": "2026-11-22",
+  "tests": [
+    "test_replay_conflict_and_token",
+    "test_allowed_multi_quantity_order_decrements_stock_atomically",
+    "test_admin_product_stock_delta_is_atomic_and_cannot_go_negative",
+    "test_transaction_conflict_retries_without_false_out_of_stock",
+    "test_campaign_api_create_patch_and_read"
+  ],
+  "test_count": 5,
+  "exit_code": 0,
+  "all_passed": true,
+  "scope": "Existing tests with Moto; not deployed AWS validation or historical completion evidence",
+  "cloud_resources_created": [],
+  "source_changed": false,
+  "source_sha256": {
+    "app.py": "2d8a337ac3a4243a5ac8bbd7fc962168d595d5e1f248ef1a64ccc9ae383518f4",
+    "test_app.py": "545006d2ba8d72cd60b43b07d00e22184d629e2c05f9788e276ac993e4fbdc34"
+  }
+}

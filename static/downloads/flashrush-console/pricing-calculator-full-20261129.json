@@ -1,0 +1,180 @@
+{
+	"Name": "FLASHRUSH full lab - 100 MAU - 2026-11-29",
+	"Total Cost": {
+		"monthly": "1.41",
+		"upfront": "0.00",
+		"12 months": "16.92"
+	},
+	"Metadata": {
+		"Currency": "USD",
+		"Locale": "en_US",
+		"Created On": "11/29/2026",
+		"Legal Disclaimer": "AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.",
+		"Share Url": "https://calculator.aws/#/estimate?id=615e36250dd5ff89f6f540c24fea257d7a22af35"
+	},
+	"Groups": {
+		"Services": [
+			{
+				"Service Name": "Amazon Cognito",
+				"Description": "FLASHRUSH - Cognito Essentials - 100 MAU lab assumption",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {
+					"Optimization Rate for Token Requests": "0",
+					"Optimization Rate for App Clients": "0",
+					"Multi-region replication add-on": "Disabled",
+					"Number of monthly active users (MAU)": "100"
+				}
+			},
+			{
+				"Service Name": "Amazon API Gateway",
+				"Description": "FLASHRUSH HTTP API - 10000 requests/month including checkout and polling",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.01",
+					"upfront": "0.00",
+					"12 months": "0.12"
+				},
+				"Properties": {
+					"HTTP API requests units": "millions",
+					"Average size of each request": "10 KB",
+					"REST API request units": "millions",
+					"Cache memory size (GB)": "None",
+					"WebSocket message units": "thousands",
+					"Average message size": "32 KB",
+					"Requests": "0.01 per month"
+				}
+			},
+			{
+				"Service Name": "AWS Lambda",
+				"Description": "FLASHRUSH API and Worker - 10000 API + 1100 Worker invokes; includes 10pct worker retry allowance",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.01",
+					"upfront": "0.00",
+					"12 months": "0.12"
+				},
+				"Properties": {
+					"Architecture": "x86",
+					"Amount of ephemeral storage allocated": "512 MB",
+					"Invoke Mode": "Buffered",
+					"Number of requests": "11100 per month"
+				}
+			},
+			{
+				"Service Name": "Amazon Simple Queue Service (SQS)",
+				"Description": "FLASHRUSH Standard queue and DLQ - 700000 requests; 730h polling allowance and retries; max 64KB payload",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.28",
+					"upfront": "0.00",
+					"12 months": "3.36"
+				},
+				"Properties": {
+					"Standard queue requests": "0.7 million per month"
+				}
+			},
+			{
+				"Service Name": "DynamoDB on-demand capacity",
+				"Description": "FLASHRUSH five tables aggregate; 1000 checkouts x 2 lines; 20000 transactional and 5000 standard item writes; 100000 read equivalents",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.25",
+					"upfront": "0.00",
+					"12 months": "3.00"
+				},
+				"Properties": {
+					"Table class": "Standard",
+					"Average item size (all attributes)": "4 KB",
+					"Data storage size": "0.5 GB"
+				}
+			},
+			{
+				"Service Name": "S3 Standard",
+				"Description": "FLASHRUSH private frontend origin - 0.1GB; 1000 upload/list and 10000 GET requests; CloudFront transfer",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.01",
+					"upfront": "0.00",
+					"12 months": "0.12"
+				},
+				"Properties": {
+					"S3 Standard storage": "0.1 GB per month",
+					"PUT, COPY, POST, LIST requests to S3 Standard": "1000",
+					"GET, SELECT, and all other requests from S3 Standard": "10000"
+				}
+			},
+			{
+				"Service Name": "Data Transfer",
+				"Description": "FLASHRUSH private frontend origin - 0.1GB; 1000 upload/list and 10000 GET requests; CloudFront transfer",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {}
+			},
+			{
+				"Service Name": "Amazon CloudFront",
+				"Description": "FLASHRUSH PAYG - Asia Pacific delivery; gross usage before shared free allowance; Functions priced separately",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.13",
+					"upfront": "0.00",
+					"12 months": "1.56"
+				},
+				"Properties": {
+					"Data transfer out to internet": "1 GB per month",
+					"Number of requests (HTTPS)": "10000 per month"
+				}
+			},
+			{
+				"Service Name": "Amazon CloudWatch",
+				"Description": "FLASHRUSH logs 0.5GB; 3 alarms; 1000 monitoring snapshots x 16 metrics; calculator storage assumes 1 month vs lab 7 days",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.72",
+					"upfront": "0.00",
+					"12 months": "8.67"
+				},
+				"Properties": {
+					"Number of mobile OTEL events and spans or spans per visit": "70",
+					"Mobile sampling rate": "1",
+					"GetMetricData: Number of metrics requested": "16000",
+					"Number of other API requests": "1000",
+					"Standard Logs: Data Ingested": "0.5 GB",
+					"Number of Standard Resolution Alarm Metrics": "3"
+				}
+			},
+			{
+				"Service Name": "Standard topics",
+				"Description": "FLASHRUSH alarms - 100 publishes and 100 email deliveries per month; one recipient",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {
+					"Requests": "100 per month",
+					"EMAIL/EMAIL-JSON Notifications": "100 per month"
+				}
+			}
+		]
+	}
+}

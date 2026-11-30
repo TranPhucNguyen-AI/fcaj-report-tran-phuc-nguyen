@@ -1,0 +1,17 @@
+{
+  "created_on": "2026-11-27",
+  "type": "educational concept illustrations",
+  "files": [
+    "iam-identities.en.svg",
+    "iam-identities.vi.svg",
+    "region-az.en.svg",
+    "region-az.vi.svg"
+  ],
+  "not_a_project_architecture": true,
+  "not_deployment_evidence": true,
+  "references": [
+    "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html",
+    "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+    "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html"
+  ]
+}

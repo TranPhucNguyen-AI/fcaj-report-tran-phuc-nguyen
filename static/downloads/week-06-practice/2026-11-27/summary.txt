@@ -1,0 +1,6 @@
+Week 6: 26 October-1 November 2026; actual assisted execution: 27 November 2026.
+16/16 local HTTP checks passed using official DynamoDB Local 3.3.1 and Boto3.
+Verified create/read/update/delete against stored items; invalid JSON/fields/duplicate/missing-key handling.
+Browser POST 201, PATCH 200, GET 200; final note done=true.
+Automated and browser runs: local table deleted, Java stopped, API/database ports closed.
+No cloud resources created. Real API Gateway/Lambda/DynamoDB integration and independent student performance unverified.

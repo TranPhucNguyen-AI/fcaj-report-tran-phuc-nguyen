@@ -1,0 +1,166 @@
+{
+  "week": 6,
+  "entries": [
+    {
+      "id": "WK06-01",
+      "week": 6,
+      "activity": {
+        "vi": "API CRUD với DynamoDB Local",
+        "en": "CRUD API with DynamoDB Local"
+      },
+      "result": {
+        "vi": "16 kiểm tra HTTP đạt; có dữ liệu sau thao tác.",
+        "en": "Sixteen HTTP checks passed; data snapshots retained."
+      },
+      "kind": "local_dynamodb_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/results.json",
+          "sha256": "bb5d7c70a6e4a522a6c9a61eeab598b259d097dd676524c81eb3d1943d87ea60",
+          "bytes": 6383,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/data-snapshots.json",
+          "filename": "data-snapshots.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/data-snapshots.json",
+          "sha256": "e88f1bc11858c22bc412b0c76a6f1e55258969e1002ce8a11bb262484584b9c5",
+          "bytes": 279,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-06-outputs.png",
+          "filename": "week-06-outputs.png",
+          "source": "static/images/worklog-results/week-06-outputs.png",
+          "sha256": "9f76b33128f184da690a93b76737ef34f8e219272489f4db40138e5b43660bc9",
+          "bytes": 98336,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK06-02",
+      "week": 6,
+      "activity": {
+        "vi": "Event, response và lỗi API",
+        "en": "API event, response and errors"
+      },
+      "result": {
+        "vi": "Có event/response mẫu và access log của bài cục bộ.",
+        "en": "Sample event/response and local access log retained."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/event-response.json",
+          "filename": "event-response.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/event-response.json",
+          "sha256": "5e92f93fce0fe5c83edea9c9a5e79d11036b39f3728ca878a40a8da63e31c210",
+          "bytes": 624,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/access.log",
+          "filename": "access.log",
+          "source": "static/downloads/week-06-practice/2026-11-27/access.log",
+          "sha256": "efe10f1a6c82b4ada4695bd7f87e091361dc7446d17e036efa3417093b977010",
+          "bytes": 969,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK06-03",
+      "week": 6,
+      "activity": {
+        "vi": "Thao tác giao diện và dọn bài",
+        "en": "Browser interaction and cleanup"
+      },
+      "result": {
+        "vi": "Có ảnh giao diện, dữ liệu xem thử và kết quả dừng server/bảng cục bộ.",
+        "en": "Browser screenshot, preview data and local cleanup results retained."
+      },
+      "kind": "local_browser_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/images/week-06-practice/api-demo.png",
+          "filename": "api-demo.png",
+          "source": "static/images/week-06-practice/api-demo.png",
+          "sha256": "af0c207f6f94cf856d1fc0409c49e0eaef9b698f6047e02a6c21bbcee2bc3650",
+          "bytes": 38661,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/preview-results.json",
+          "filename": "preview-results.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/preview-results.json",
+          "sha256": "d09341c26dc2f4b4dd7ec36552e3d788c904be18fff50cae7b4875bdc1f73246",
+          "bytes": 1181,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/preview-data-snapshots.json",
+          "filename": "preview-data-snapshots.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/preview-data-snapshots.json",
+          "sha256": "04bc40a5a84acb29de33dd6ae3da0c1a5bd16addbf6dc2a0f217c8188034f0e3",
+          "bytes": 166,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK06-AWS-20261129",
+      "week": 6,
+      "activity": {
+        "vi": "Gọi Lambda và kiểm tra dữ liệu AWS",
+        "en": "Invoke Lambda and inspect AWS data"
+      },
+      "result": {
+        "vi": "Đã triển khai một Lambda Python nhỏ cho bài bổ sung, gắn execution role giới hạn vào bảng và queue của bài. Bấm Test trên Lambda Console cho kết quả succeeded, statusCode 200; body chứa product-001 và stock bằng 9. Handler mặc định đọc sản phẩm khi không có đường dẫn trong test event. Việc gọi HTTP API có ký SigV4 được kiểm tra riêng trong bản kết quả; ảnh Test không thay thế phép thử HTTP API.",
+        "en": "Deployed a small Python Lambda with an execution role scoped to the lab table and queue. Clicking Test in Lambda Console returned succeeded and statusCode 200, with product-001 and stock 9 in the body. The handler defaults to reading the product when the test event has no path. Signed HTTP API requests were verified separately in the result record; this Test screenshot is a direct invocation."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week06-lambda-test-success.png",
+          "filename": "week06-lambda-test-success.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week06-lambda-test-success.png",
+          "sha256": "6d84457cb95b6bde83183b1a9c62d6fe71674a8299f1a0751f01fa1023a0cfef",
+          "bytes": 129378,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

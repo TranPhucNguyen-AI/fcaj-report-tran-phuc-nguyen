@@ -1,0 +1,7 @@
+﻿weekday,scheduled_start,scheduled_end,task,actual_evidence_or_check_date,operator
+2,12/10/2026,12/10/2026,"Tìm hiểu bucket, object, key, prefix, Region và metadata.",2026-11-27,assistant
+3,13/10/2026,13/10/2026,"Đọc điều kiện ưu đãi; đối chiếu cách tạo bucket riêng tư, Block Public Access và Object Ownership.",2026-11-27,assistant
+4,14/10/2026,14/10/2026,"Đối chiếu upload/download file mẫu; kiểm tra nội dung và SHA-256 trước, sau tải về.",2026-11-27,assistant
+5,15/10/2026,15/10/2026,"Đối chiếu đọc có xác thực, GET không xác thực và trạng thái SSE-S3.",2026-11-27,assistant
+6,16/10/2026,16/10/2026,Đối chiếu xóa object rồi xóa bucket; kiểm tra danh sách bucket sau cleanup và lưu ý chi phí.,2026-11-27,assistant
+7 và CN,17/10/2026,18/10/2026,"Thử key/prefix và URL encoding trên máy; kiểm tra bản sao thay đổi, tổng hợp sơ đồ và Worklog.",2026-11-27,assistant

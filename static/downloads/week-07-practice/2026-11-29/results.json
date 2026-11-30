@@ -1,0 +1,166 @@
+{
+  "actual_date": "2026-11-29",
+  "operator": "assistant",
+  "scheduled_start": "2026-11-02",
+  "scheduled_end": "2026-11-08",
+  "cloud_mutations": [],
+  "local_checks": [
+    {
+      "name": "valid-environment",
+      "passed": true,
+      "observation": "test configuration accepted"
+    },
+    {
+      "name": "missing-token",
+      "passed": true,
+      "observation": "WEEK7_TOKEN must have at least 24 characters"
+    },
+    {
+      "name": "invalid-environment",
+      "passed": true,
+      "observation": "WEEK7_ENV must be local or test"
+    },
+    {
+      "name": "liveness",
+      "passed": true,
+      "observation": "HTTP 200; requestId=a6e5199a-1215-407a-8144-2229daed621d"
+    },
+    {
+      "name": "no-token",
+      "passed": true,
+      "observation": "HTTP 401; requestId=0a0769ad-cbe1-4ab4-bc65-67f4274b3cdd"
+    },
+    {
+      "name": "malformed-json",
+      "passed": true,
+      "observation": "HTTP 400; requestId=be194844-7217-44ba-9399-aa101f93bd25"
+    },
+    {
+      "name": "create-note",
+      "passed": true,
+      "observation": "HTTP 201; requestId=f389ea20-2cf5-4cc1-b2f3-2a1beb62e936"
+    },
+    {
+      "name": "read-note",
+      "passed": true,
+      "observation": "HTTP 200; requestId=9f614a81-b4a0-4f9f-9284-ad798e36aeb1"
+    },
+    {
+      "name": "stored-data",
+      "passed": true,
+      "observation": "Local memory contains the submitted note"
+    },
+    {
+      "name": "unknown-route",
+      "passed": true,
+      "observation": "HTTP 404; requestId=58b0a63b-31e2-4231-a0c5-bb6f059a69a3"
+    },
+    {
+      "name": "storage-fault",
+      "passed": true,
+      "observation": "HTTP 503; requestId=7ee95e3d-cb37-4e6e-a0f2-6554b6306e2d"
+    },
+    {
+      "name": "readiness-during-fault",
+      "passed": true,
+      "observation": "HTTP 503; requestId=7cb94203-528b-4a7a-a2cb-80a73503229e"
+    },
+    {
+      "name": "liveness-during-fault",
+      "passed": true,
+      "observation": "HTTP 200; requestId=0a7310d1-db41-4fc6-a2cf-0147a3b45779"
+    },
+    {
+      "name": "readiness-recovered",
+      "passed": true,
+      "observation": "HTTP 200; requestId=0c2d8cde-129b-4d26-ac05-e0410a44604a"
+    },
+    {
+      "name": "unique-request-ids",
+      "passed": true,
+      "observation": "10 distinct server-generated request IDs"
+    },
+    {
+      "name": "response-log-correlation",
+      "passed": true,
+      "observation": "Every response has exactly one matching structured log"
+    },
+    {
+      "name": "sensitive-fields-excluded",
+      "passed": true,
+      "observation": "No token, body, header or raw query value found in access logs"
+    },
+    {
+      "name": "fault-log-query",
+      "passed": true,
+      "observation": "Filter code=STORAGE_UNAVAILABLE returns 2 events"
+    },
+    {
+      "name": "error-counter",
+      "passed": true,
+      "observation": "2/10 local requests returned 5xx during deliberate fault injection"
+    },
+    {
+      "name": "cleanup",
+      "passed": true,
+      "observation": "Server stopped; listening port closed; local notes cleared"
+    }
+  ],
+  "iam_checks": [
+    {
+      "name": "read-in-prefix",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::amzn-s3-demo-week7/practice/note.txt",
+      "expected": "allowed",
+      "actual": "allowed",
+      "passed": true
+    },
+    {
+      "name": "write-in-prefix",
+      "action": "s3:PutObject",
+      "resource": "arn:aws:s3:::amzn-s3-demo-week7/practice/note.txt",
+      "expected": "allowed",
+      "actual": "allowed",
+      "passed": true
+    },
+    {
+      "name": "delete-in-prefix",
+      "action": "s3:DeleteObject",
+      "resource": "arn:aws:s3:::amzn-s3-demo-week7/practice/note.txt",
+      "expected": "explicitDeny",
+      "actual": "explicitDeny",
+      "passed": true
+    },
+    {
+      "name": "read-outside-prefix",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::amzn-s3-demo-week7/private/note.txt",
+      "expected": "implicitDeny",
+      "actual": "implicitDeny",
+      "passed": true
+    },
+    {
+      "name": "read-other-bucket",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::amzn-s3-demo-other/practice/note.txt",
+      "expected": "implicitDeny",
+      "actual": "implicitDeny",
+      "passed": true
+    },
+    {
+      "name": "list-bucket-not-granted",
+      "action": "s3:ListBucket",
+      "resource": "arn:aws:s3:::amzn-s3-demo-week7",
+      "expected": "implicitDeny",
+      "actual": "implicitDeny",
+      "passed": true
+    }
+  ],
+  "cleanup": {
+    "port_closed": true,
+    "thread_stopped": true,
+    "data_cleared": true
+  },
+  "local_passed": 20,
+  "iam_passed": 6
+}

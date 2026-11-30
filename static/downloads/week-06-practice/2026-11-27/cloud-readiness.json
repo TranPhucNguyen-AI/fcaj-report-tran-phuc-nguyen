@@ -1,0 +1,20 @@
+{
+  "deployed": false,
+  "api_gateway_created": false,
+  "lambda_created": false,
+  "aws_dynamodb_table_created": false,
+  "local_only": true,
+  "new_cloud_resources_created": [],
+  "not_yet_verified": [
+    "API Gateway routing and real Lambda proxy integration",
+    "Lambda execution role and DynamoDB least-privilege permissions",
+    "IAM authorization and authentication",
+    "AWS logs, throttling, capacity, latency and billing"
+  ],
+  "before_any_cloud_deployment": [
+    "Verify applicable no-additional-payment eligibility for all resources",
+    "Review permissions, routes, input validation, authentication and cleanup",
+    "Run separate integration checks against actual deployed endpoints"
+  ],
+  "scope": "Introductory notes exercise; not implementation or evaluation of the flash-sale project."
+}

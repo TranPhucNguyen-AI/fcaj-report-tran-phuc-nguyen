@@ -1,0 +1,17 @@
+{
+  "after_create": [
+    {
+      "title": "AWS API practice",
+      "done": false,
+      "noteId": "note-001"
+    }
+  ],
+  "after_update": [
+    {
+      "title": "AWS API practice",
+      "done": true,
+      "noteId": "note-001"
+    }
+  ],
+  "after_delete": []
+}

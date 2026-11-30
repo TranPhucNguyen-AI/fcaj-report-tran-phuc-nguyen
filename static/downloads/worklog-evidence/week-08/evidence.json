@@ -1,0 +1,132 @@
+{
+  "week": 8,
+  "entries": [
+    {
+      "id": "WK08-01",
+      "week": 8,
+      "activity": {
+        "vi": "Rà nguồn và nhiệm vụ FLASHRUSH",
+        "en": "FLASHRUSH source and assignment review"
+      },
+      "result": {
+        "vi": "Có bản ghi tệp đã rà và phạm vi được giao: Lambda, API Gateway, S3.",
+        "en": "Reviewed-file record and user-confirmed Lambda/API Gateway/S3 scope retained."
+      },
+      "kind": "source_review_and_assignment",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-08-project/source-review.json",
+          "filename": "source-review.json",
+          "source": "static/downloads/week-08-project/source-review.json",
+          "sha256": "2ca158205316a42bf074708e3cc3ba077f36337b63abf8bd48977dbce668d7e3",
+          "bytes": 2560,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-08-project/assignment.vi.md",
+          "filename": "assignment.vi.md",
+          "source": "static/downloads/week-08-project/assignment.vi.md",
+          "sha256": "8d894aafb9113dfb7ce8ffe382ca987c9850052e40f36f0a03b43fd530d54762",
+          "bytes": 1428,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-08-project/assignment.en.md",
+          "filename": "assignment.en.md",
+          "source": "static/downloads/week-08-project/assignment.en.md",
+          "sha256": "dea67f8868b0e1374d7baea4d81af67a309c524212d240be16f812a1092e8892",
+          "bytes": 1073,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-08-outputs.png",
+          "filename": "week-08-outputs.png",
+          "source": "static/images/worklog-results/week-08-outputs.png",
+          "sha256": "e45979c6531948cd6e53285b6e918b6d46f3be2a018ea19b767c715941b34508",
+          "bytes": 47438,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK08-02",
+      "week": 8,
+      "activity": {
+        "vi": "Học dịch vụ qua mã nguồn",
+        "en": "Learn services through source review"
+      },
+      "result": {
+        "vi": "Có ghi chú handler, HTTP API/CORS và tài nguyên frontend; chưa phải minh chứng triển khai cá nhân.",
+        "en": "Handler, HTTP API/CORS and asset notes; not proof of individual deployment."
+      },
+      "kind": "learning_notes",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-08-project/learning-notes.vi.md",
+          "filename": "learning-notes.vi.md",
+          "source": "static/downloads/week-08-project/learning-notes.vi.md",
+          "sha256": "282b05360973844e605c3a5343926ec9c1ce5950c816eb241a8d47310ddc42c4",
+          "bytes": 1801,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-08-project/learning-notes.en.md",
+          "filename": "learning-notes.en.md",
+          "source": "static/downloads/week-08-project/learning-notes.en.md",
+          "sha256": "4ed8c71751721e15f1fc81a0146e92e3bb6277c679d7ffbc193d34a896454f2b",
+          "bytes": 1501,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK08-AWS-20261129",
+      "week": 8,
+      "activity": {
+        "vi": "Tạo HTTP API tích hợp Lambda",
+        "en": "Create an HTTP API with Lambda integration"
+      },
+      "result": {
+        "vi": "Đã tạo HTTP API riêng gồm GET /product, POST /order và GET /order/{id}, tích hợp Lambda và dùng AWS_IAM cho các route. Phép gọi có ký SigV4 đọc sản phẩm trả 200; gửi đơn trả 202 và lưu PENDING trước khi chuyển sang queue. Bài này giúp đối chiếu route, integration và quyền gọi API với phần Lambda/API Gateway được phân công; chưa triển khai mã nguồn FLASHRUSH.",
+        "en": "Created a separate HTTP API with GET /product, POST /order and GET /order/{id}, Lambda integration and AWS_IAM authorization. Signed requests returned 200 for product reads and 202 for order submission, storing PENDING before queue processing. This supports the assigned Lambda/API Gateway learning scope; it does not deploy the FLASHRUSH source."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week08-api-gateway-route.png",
+          "filename": "week08-api-gateway-route.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week08-api-gateway-route.png",
+          "sha256": "a8ea576046415986a423d3144a6b470be09fd934cbc66075d8792d2493529ed5",
+          "bytes": 108969,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

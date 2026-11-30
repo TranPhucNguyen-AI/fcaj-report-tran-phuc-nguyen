@@ -1,0 +1,6 @@
+FCAJ S3 practice
+Student: Tran Phuc Nguyen
+Practice date: 2026-11-27
+Goal: private upload, authenticated read, and cleanup.
+
+Changed copy for local integrity test.

@@ -1,0 +1,150 @@
+{
+  "week": 3,
+  "entries": [
+    {
+      "id": "WK03-01",
+      "week": 3,
+      "activity": {
+        "vi": "Mô hình mạng",
+        "en": "Network models"
+      },
+      "result": {
+        "vi": "12 kiểm tra CIDR, route và luật inbound đạt trong mô hình cục bộ.",
+        "en": "Twelve local CIDR, route and inbound-rule checks passed."
+      },
+      "kind": "local_model",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/network-models.json",
+          "filename": "network-models.json",
+          "source": "static/downloads/week-03-practice/2026-11-27/network-models.json",
+          "sha256": "53ce6c6158d5ae44288baa6982f483ae1e64444aba3d01cfae4b7e14c70085ba",
+          "bytes": 3076,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-03-outputs.png",
+          "filename": "week-03-outputs.png",
+          "source": "static/images/worklog-results/week-03-outputs.png",
+          "sha256": "a334266f68b4f6a93fda15b62c3693ebb9faef11ddcc52ba6d3367db3a6856d4",
+          "bytes": 35087,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK03-02",
+      "week": 3,
+      "activity": {
+        "vi": "Frontend, backend và lỗi HTTP",
+        "en": "Frontend/backend and HTTP errors"
+      },
+      "result": {
+        "vi": "Bốn phép thử HTTP đạt; có phản hồi 502 khi chủ động dừng backend.",
+        "en": "Four HTTP checks passed, including controlled backend-stop 502."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-03-practice/2026-11-27/results.json",
+          "sha256": "6ecae9bbc5cd6e942a797eec7cf5ea668a5713de42460b08dcec0f1d12cbf9cc",
+          "bytes": 4970,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/http-access.log",
+          "filename": "http-access.log",
+          "source": "static/downloads/week-03-practice/2026-11-27/http-access.log",
+          "sha256": "95cb6ef1f838709efd6931e78564fd458918f1792f6debcc1984aa057f0875e4",
+          "bytes": 362,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-03-practice/frontend-backend.png",
+          "filename": "frontend-backend.png",
+          "source": "static/images/week-03-practice/frontend-backend.png",
+          "sha256": "7c7562d81486cbe1675bb8d11cc7ea73b44e86773e169ee602083549c0322a30",
+          "bytes": 33679,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK03-03",
+      "week": 3,
+      "activity": {
+        "vi": "Dừng bài thực hành",
+        "en": "Local cleanup"
+      },
+      "result": {
+        "vi": "Có kết quả dừng phiên xem thử và kiểm tra cổng.",
+        "en": "Preview shutdown and port checks recorded."
+      },
+      "kind": "cleanup_record",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/preview-results.json",
+          "filename": "preview-results.json",
+          "source": "static/downloads/week-03-practice/2026-11-27/preview-results.json",
+          "sha256": "e30957b6e2ead245f8f6ad0bb47ff0e10f2e0a1dd06a926fc5f78e8970809c20",
+          "bytes": 481,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK03-AWS-20261129",
+      "week": 3,
+      "activity": {
+        "vi": "Đối chiếu VPC, subnet và địa chỉ mạng",
+        "en": "Inspect VPC, subnet and addressing"
+      },
+      "result": {
+        "vi": "Đã mở subnet mà EC2 của bài bổ sung sử dụng và đối chiếu với phần Instance summary. Subnet có CIDR 172.31.16.0/20, thuộc us-east-1c và VPC vpc-08f04b16c6194b389. Đây là subnet mặc định có sẵn trong tài khoản. Security group riêng của bài không có inbound rule; EC2 không được cấp public IPv4, dù subnet có route ra Internet.",
+        "en": "Inspected the subnet used by the supplementary EC2 instance and matched it to Instance summary. Its CIDR is 172.31.16.0/20 in us-east-1c, VPC vpc-08f04b16c6194b389. This is an existing default subnet. The lab security group had no inbound rules and the instance had no public IPv4, even though its subnet has an Internet route."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week03-vpc-subnet.png",
+          "filename": "week03-vpc-subnet.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week03-vpc-subnet.png",
+          "sha256": "414d172db170e251a4ef45cb5d19819979c6f9b2f2b300faaa7909359146e9db",
+          "bytes": 172811,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

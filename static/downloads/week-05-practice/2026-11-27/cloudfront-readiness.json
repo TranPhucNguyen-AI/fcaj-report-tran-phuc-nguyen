@@ -1,0 +1,29 @@
+{
+  "type": "CloudFront preparation only; not applied",
+  "origin": "standard private S3 bucket REST endpoint, not a website endpoint",
+  "origin_access_control": {
+    "signing_behavior": "always",
+    "signing_protocol": "sigv4",
+    "deployed": false
+  },
+  "s3": {
+    "block_public_access": "keep enabled",
+    "object_ownership": "Bucket owner enforced",
+    "policy_scope_required": "Only the specific distribution ARN and expected source account"
+  },
+  "viewer_protocol": "redirect HTTP to HTTPS",
+  "default_root_object": "index.html",
+  "cache_policy": "Select a policy for static assets; do not force a positive minimum TTL over private/no-store content",
+  "logging": "AWS access logging not enabled; Console marks Access logs (Pro)",
+  "security": "Review included WAF/Shield Standard controls and response security headers under the chosen plan; no paid subscription enabled",
+  "before_deployment": [
+    "Verify applicable costs/credits for all required features",
+    "Verify authenticated identity and least-privilege access",
+    "Create new private origin and scoped OAC access",
+    "Test HTTPS and direct-origin rejection",
+    "Capture actual CloudFront headers and cleanup evidence"
+  ],
+  "distribution_id": null,
+  "cloudfront_https_tested": false,
+  "new_cloud_resources_created": []
+}

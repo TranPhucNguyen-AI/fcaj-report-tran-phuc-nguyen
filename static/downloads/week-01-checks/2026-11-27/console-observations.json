@@ -1,0 +1,27 @@
+{
+  "practice_date": "2026-11-27",
+  "operator": "assistant using the existing authenticated Console session",
+  "student_independent_completion_verified": false,
+  "historical_september_completion_verified": false,
+  "iam": {
+    "observed_at_utc": "2026-11-27T10:50:32.856Z",
+    "title": "Dashboard | IAM | Global",
+    "root_mfa_enabled_observed": true,
+    "root_no_active_access_keys_observed": true,
+    "iam_global_observed": true,
+    "configuration_changed": false
+  },
+  "ec2_console": {
+    "observed_at_utc": "2026-11-27T10:50:46.224Z",
+    "title": "Instances | EC2 | ap-southeast-1",
+    "region_code": "ap-southeast-1",
+    "region_label": "Asia Pacific (Singapore)",
+    "resources_created": false
+  },
+  "scope": "Console navigation and account-status observation only; no resource creation or security-setting changes",
+  "screenshots": [
+    "/images/week-01-checks/2026-11-27/root-mfa.png",
+    "/images/week-01-checks/2026-11-27/root-access-keys.png",
+    "/images/week-01-checks/2026-11-27/console-region.png"
+  ]
+}

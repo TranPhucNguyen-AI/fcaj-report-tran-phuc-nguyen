@@ -1,0 +1,63 @@
+{
+  "plan_start": "2026-09-21",
+  "plan_end": "2026-09-27",
+  "executed_on": "2026-11-27",
+  "operator": "assistant; student independent completion not verified",
+  "historical_september_completion_verified": false,
+  "cli": {
+    "version": "aws-cli/2.42.4 Python/3.14.10 Windows/11 exe/AMD64",
+    "installation": "Workspace-only extraction from AWS-signed official MSI",
+    "region_readback": "ap-southeast-1",
+    "output_readback": "json",
+    "credential_configuration": "Not performed",
+    "authenticated_api_calls": "Not performed",
+    "offline_skeleton_json_valid": true
+  },
+  "console": {
+    "iam": {
+      "observed_at_utc": "2026-11-27T10:02:55.681Z",
+      "local_date": "2026-11-27",
+      "observer": "assistant using authenticated Console session",
+      "mode": "read-only",
+      "root_mfa_observed": true,
+      "root_no_active_access_keys_observed": true,
+      "iam_scope_display": "Global",
+      "iam_user_count_display": 0,
+      "free_tier_offers_in_use_display": 5,
+      "free_tier_offers_at_or_above_limit_display": 0,
+      "total_bill_zero_verified": false,
+      "current_sign_in_identity_verified": false,
+      "student_independent_completion_verified": false,
+      "configuration_changed": false,
+      "resources_created": false,
+      "historical_week_1_completion_verified": false
+    },
+    "ec2_region_observed": "ap-southeast-1",
+    "ec2_region_label_observed": "Asia Pacific (Singapore)",
+    "ec2_resource_count_verified": false,
+    "ec2_limitation": "Console navigation loaded but resource table did not render during inspection",
+    "credits_observation": {
+      "observed_on": "2026-11-27",
+      "estimated_total_remaining_usd_display": "199.99",
+      "active_credit_observed": true,
+      "coverage_for_whole_ec2_ebs_ipv4_lab_verified": false,
+      "final_invoice_verified": false
+    }
+  },
+  "s3_existing_evidence": {
+    "original_practice_date": "2026-11-27",
+    "sample_bytes_rechecked": 124,
+    "sample_sha256_rechecked": "7279ae14b7869e87a237ad90dba1ca377f6930ebadbe29251f5bb56847dfad78",
+    "new_cloud_lab_run": false,
+    "reference": "/vi/1-worklog/1.4-week4/"
+  },
+  "new_cloud_resources_created": false,
+  "student_reflection_provided": false,
+  "local_tools_recheck": {
+    "observed_at_utc": "2026-11-27T10:42:37.819554+00:00",
+    "operator": "assistant",
+    "git_version": "2.45.1.windows.1",
+    "aws_cli_version": "2.42.4",
+    "student_independent_execution_verified": false
+  }
+}

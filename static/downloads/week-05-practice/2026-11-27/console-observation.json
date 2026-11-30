@@ -1,0 +1,7 @@
+{
+  "observed_at_utc": "2026-11-27T15:00:56.854Z",
+  "scope": "Read-only inspection of CloudFront create form; no plan selected and no distribution created",
+  "free_price_label": "$0/mo",
+  "access_logs_label": "Access logs (Pro)",
+  "distribution_created": false
+}

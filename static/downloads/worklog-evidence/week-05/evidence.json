@@ -1,0 +1,158 @@
+{
+  "week": 5,
+  "entries": [
+    {
+      "id": "WK05-01",
+      "week": 5,
+      "activity": {
+        "vi": "HTTPS và cache trên máy",
+        "en": "Local HTTPS/cache"
+      },
+      "result": {
+        "vi": "10 kiểm tra HTTPS, MISS/HIT, TTL và làm mới cache đạt.",
+        "en": "Ten local HTTPS/cache checks passed."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-05-practice/2026-11-27/results.json",
+          "sha256": "598189aaf53e0e474dc12f361c7bac8b3262e1ab6b5ef659fe98e4ee54492876",
+          "bytes": 3701,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/access.log",
+          "filename": "access.log",
+          "source": "static/downloads/week-05-practice/2026-11-27/access.log",
+          "sha256": "121b20cbc57521b1268942bcdfb16d5b01278e2db5f0e69180bd5bd29a69a1b2",
+          "bytes": 1330,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-05-outputs.png",
+          "filename": "week-05-outputs.png",
+          "source": "static/images/worklog-results/week-05-outputs.png",
+          "sha256": "c32a4d428077337822e65b3384a25e7ef3f69666a8a43225aaa5494688d041b8",
+          "bytes": 48073,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK05-02",
+      "week": 5,
+      "activity": {
+        "vi": "Tìm hiểu CloudFront và lựa chọn chi phí",
+        "en": "CloudFront and plan review"
+      },
+      "result": {
+        "vi": "Có quan sát Console về gói; chưa tạo distribution hoặc OAC.",
+        "en": "Console plan observations recorded; no distribution/OAC created."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/console-observation.json",
+          "filename": "console-observation.json",
+          "source": "static/downloads/week-05-practice/2026-11-27/console-observation.json",
+          "sha256": "ba8d2e9980272ad6f7864572e65035e1c90f5a1a2e332bcff0de9e58b7c79dee",
+          "bytes": 267,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-05-practice/free-plan-price.png",
+          "filename": "free-plan-price.png",
+          "source": "static/images/week-05-practice/free-plan-price.png",
+          "sha256": "9528c1c46756710f3ff50f4c4920c0855d60a66ed8bb50eb32188d09b0925462",
+          "bytes": 2019,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/week-05-practice/access-log-plan.png",
+          "filename": "access-log-plan.png",
+          "source": "static/images/week-05-practice/access-log-plan.png",
+          "sha256": "5a55d9801539d07e1515e76bd7850e3f72f14c55fdc3e68ff758d42506ee36dc",
+          "bytes": 1677,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK05-03",
+      "week": 5,
+      "activity": {
+        "vi": "Dọn bài HTTPS/cache",
+        "en": "HTTPS/cache cleanup"
+      },
+      "result": {
+        "vi": "Đã đóng cổng và xóa khóa TLS tạm theo kết quả kiểm tra.",
+        "en": "Port closure and temporary TLS-key removal recorded."
+      },
+      "kind": "cleanup_record",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/summary.txt",
+          "filename": "summary.txt",
+          "source": "static/downloads/week-05-practice/2026-11-27/summary.txt",
+          "sha256": "ad7c6b02f29d999bfe4395211257722a9be02877a66f199f290d59dd76d170f7",
+          "bytes": 726,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK05-AWS-20261129",
+      "week": 5,
+      "activity": {
+        "vi": "Xem lựa chọn CloudFront trên Console",
+        "en": "Review CloudFront options in Console"
+      },
+      "result": {
+        "vi": "Đã mở Create distribution và đọc màn hình Choose a plan trong tài khoản. Màn hình hiển thị các gói Free, Pro, Business, Premium và lựa chọn Pay as you go. Ảnh này ghi nhận việc xem điều kiện dịch vụ; chưa tạo distribution, chưa cấu hình OAC và chưa chứng minh cache HIT trên CloudFront. Kết quả cache cục bộ ở các mục dưới vẫn được giữ riêng.",
+        "en": "Opened Create distribution and inspected Choose a plan in the account. The screen displayed Free, Pro, Business, Premium and Pay as you go. This image documents a configuration review only: no distribution or OAC was created and no CloudFront cache HIT was verified. Local cache results below remain separate."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week05-cloudfront-plan-review.png",
+          "filename": "week05-cloudfront-plan-review.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week05-cloudfront-plan-review.png",
+          "sha256": "9b482a231bbfe81e45b48bef39a58b99eddcdeaf5e3ef84acdf2f22c16972684",
+          "bytes": 175609,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

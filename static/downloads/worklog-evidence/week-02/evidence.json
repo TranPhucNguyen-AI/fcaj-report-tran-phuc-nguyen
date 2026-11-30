@@ -1,0 +1,182 @@
+{
+  "week": 2,
+  "entries": [
+    {
+      "id": "WK02-01",
+      "week": 2,
+      "activity": {
+        "vi": "Thao tác shell và file",
+        "en": "Shell and file practice"
+      },
+      "result": {
+        "vi": "Có script và đầu ra thao tác file bằng Git Bash trên Windows.",
+        "en": "Git Bash script and file-operation output retained."
+      },
+      "kind": "local_command_output",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/shell-output.txt",
+          "filename": "shell-output.txt",
+          "source": "static/downloads/week-02-practice/2026-11-27/shell-output.txt",
+          "sha256": "39a46ea9abdadb2ea71ede547ffe2f9a9db9ba53b3175b5645f2295605f5e37a",
+          "bytes": 222,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/shell-practice.sh",
+          "filename": "shell-practice.sh",
+          "source": "static/downloads/week-02-practice/2026-11-27/shell-practice.sh",
+          "sha256": "2d163e081184bbd90221d130c27287143d0dee7457feec794ae8715ff300d8c7",
+          "bytes": 458,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-02-outputs.png",
+          "filename": "week-02-outputs.png",
+          "source": "static/images/worklog-results/week-02-outputs.png",
+          "sha256": "833b43dbb58025a6657b695eec33bd3da0cccdd0223ebf4add222351f7db788d",
+          "bytes": 55473,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK02-02",
+      "week": 2,
+      "activity": {
+        "vi": "HTTP cục bộ",
+        "en": "Local HTTP exercise"
+      },
+      "result": {
+        "vi": "Ba phép thử GET, HEAD và 404 đạt; có ảnh giao diện.",
+        "en": "GET, HEAD and deliberate 404 checks passed; UI screenshot retained."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-02-practice/2026-11-27/results.json",
+          "sha256": "41cb320078709271b511c56b21717c9d1f828f961bba6be09f2572f8fb553053",
+          "bytes": 2897,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/http-access.log",
+          "filename": "http-access.log",
+          "source": "static/downloads/week-02-practice/2026-11-27/http-access.log",
+          "sha256": "54a443c365ae13c0d4b58eb8905724eab210a9e2ef91d9b31e78d829074d24db",
+          "bytes": 276,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-02-practice/http-demo.png",
+          "filename": "http-demo.png",
+          "source": "static/images/week-02-practice/http-demo.png",
+          "sha256": "5389a4ff699efb4b97c3ac7a78261e26943a9f55caecc02acc60d3ac07acc6fa",
+          "bytes": 35550,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK02-03",
+      "week": 2,
+      "activity": {
+        "vi": "Chuẩn bị EC2 và SSH",
+        "en": "EC2/SSH preparation"
+      },
+      "result": {
+        "vi": "Có mẫu tham số EC2 offline và cấu hình SSH; chưa phải kết nối EC2.",
+        "en": "Offline EC2 skeleton and SSH configuration output; not an EC2 connection."
+      },
+      "kind": "offline_configuration",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/ec2-input-skeleton.json",
+          "filename": "ec2-input-skeleton.json",
+          "source": "static/downloads/week-02-practice/2026-11-27/ec2-input-skeleton.json",
+          "sha256": "101e4b2d27ab03651000367810e397a7a167327e441ff79672c151d139e53ada",
+          "bytes": 6275,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/ssh-client-check.txt",
+          "filename": "ssh-client-check.txt",
+          "source": "static/downloads/week-02-practice/2026-11-27/ssh-client-check.txt",
+          "sha256": "8fefa819ea77b0015da59f7806d65f07c1cacd528eec0f8441f16a1d2afbf72b",
+          "bytes": 263,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK02-AWS-20261129",
+      "week": 2,
+      "activity": {
+        "vi": "Chạy Linux và HTTP trên EC2",
+        "en": "Run Linux and HTTP on EC2"
+      },
+      "result": {
+        "vi": "Đã tạo một EC2 t3.micro dùng Amazon Linux, yêu cầu IMDSv2 và không cấp public IPv4. Script khởi động chạy whoami, uname, pwd, python3 --version và một HTTP server tại 127.0.0.1:8080. Lệnh curl nhận HTTP/1.0 200 OK. Đây là lệnh chạy qua user data và đọc lại trong System log, chưa phải phiên SSH tương tác.",
+        "en": "Launched one Amazon Linux t3.micro instance with IMDSv2 required and no public IPv4. User data ran whoami, uname, pwd, python3 --version and a localhost HTTP server. curl received HTTP/1.0 200 OK. Commands ran through user data and were inspected in System log; this was not an interactive SSH session."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week02-ec2-running.png",
+          "filename": "week02-ec2-running.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week02-ec2-running.png",
+          "sha256": "4c1c8e0a3a0d9ba83f3925b2cea0aceca378fb7de56e7742d2c9c71f617c1b9b",
+          "bytes": 147631,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week02-ec2-linux-http.png",
+          "filename": "week02-ec2-linux-http.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week02-ec2-linux-http.png",
+          "sha256": "844cd9adfadc2bf2ab83b880ec24674dbdaf68793a3db4202e8ca07403c9c756",
+          "bytes": 149484,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/ec2-console-output.json",
+          "filename": "ec2-console-output.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/ec2-console-output.json",
+          "sha256": "beb9cd5d0bc16a0160707f9ebd27de8fa3ecf1cf4d01a8ca28151854672accae",
+          "bytes": 2658,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

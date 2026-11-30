@@ -1,0 +1,16 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Worklog results</title><style>body{margin:0;background:#edf1f5;color:#172b3b;font:16px/1.5 system-ui}main{width:1100px;padding:32px;margin:0 auto;background:#fff;box-sizing:border-box}h1{font-size:26px;margin:0 0 12px}h2{font-size:18px;margin:0;padding:12px 18px;background:#e8eef5}section{border:1px solid #bccbd9;margin-top:20px;border-radius:6px;overflow:hidden}pre{font:14px/1.55 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:18px}.note{color:#526678;margin:0 0 24px}</style><main><h1>Week 5 · Kết quả kiểm tra / Check results</h1><p class="note">Trích đầu ra đã lưu · Thực hành có hỗ trợ · Không phải ảnh AWS Console<br>Saved output excerpts · Assisted practice · Not an AWS Console screenshot</p><section><h2>summary.txt</h2><pre>Week 5 local HTTPS/cache lab
+Operator: assistant
+TLS verification uses a temporary explicitly trusted localhost certificate; the system trust store is unchanged.
+PASS: HTTP redirects to HTTPS
+PASS: first page request is MISS
+PASS: second page request is HIT without another origin read
+PASS: initial version comes from origin
+PASS: cached version remains before TTL
+PASS: expired TTL refreshes version
+PASS: local invalidation refreshes version
+PASS: no-store bypasses cache twice
+PASS: missing object is 404 and bypassed
+PASS: TLS certificate and hostname verified
+All three test-server ports are closed.
+Temporary private key removed.
+No AWS CloudFront, OAC or S3 resources created.</pre></section></main></html>

@@ -1,0 +1,7 @@
+﻿weekday,scheduled_start,scheduled_end,task,actual_execution_date,operator
+2,28/09/2026,28/09/2026,"Làm quen shell và đường dẫn; thực hành pwd, ls, mkdir trong Git Bash.",2026-11-27,assistant
+3,29/09/2026,29/09/2026,"Tạo, đọc, sao chép, đổi tên và tìm nội dung trong file; đối chiếu file sau thao tác.",2026-11-27,assistant
+4,30/09/2026,30/09/2026,"Chạy web server cục bộ; kiểm tra GET, HEAD, 404 và đọc access log.",2026-11-27,assistant
+5,01/10/2026,01/10/2026,"Phân biệt AMI, instance type, EBS và security group; tạo mẫu tham số EC2 ở chế độ offline.",2026-11-27,assistant
+6,02/10/2026,02/10/2026,"Kiểm tra OpenSSH, đọc cấu hình kết nối mẫu và các điều kiện cần trước khi SSH vào EC2.",2026-11-27,assistant
+7 và CN,03/10/2026,04/10/2026,"Tổng hợp kiến thức, sơ đồ và minh chứng; kiểm tra dừng server lab và cập nhật Worklog.",2026-11-27,assistant

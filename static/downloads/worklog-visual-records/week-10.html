@@ -1,0 +1,37 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Worklog results</title><style>body{margin:0;background:#edf1f5;color:#172b3b;font:16px/1.5 system-ui}main{width:1100px;padding:32px;margin:0 auto;background:#fff;box-sizing:border-box}h1{font-size:26px;margin:0 0 12px}h2{font-size:18px;margin:0;padding:12px 18px;background:#e8eef5}section{border:1px solid #bccbd9;margin-top:20px;border-radius:6px;overflow:hidden}pre{font:14px/1.55 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:18px}.note{color:#526678;margin:0 0 24px}</style><main><h1>Week 10 · Kết quả kiểm tra / Check results</h1><p class="note">Trích đầu ra đã lưu · Thực hành có hỗ trợ · Không phải ảnh AWS Console<br>Saved output excerpts · Assisted practice · Not an AWS Console screenshot</p><section><h2>messaging-test-output.txt</h2><pre>test_enqueue_uncertain_recovers_same_order (test_app.BackendTests.test_enqueue_uncertain_recovers_same_order) ... ok
+test_ack_timeout_then_recovery_decrements_once_with_stock_remaining (test_app.BackendTests.test_ack_timeout_then_recovery_decrements_once_with_stock_remaining) ... ok
+test_active_lease_and_attempt_limit_prevent_resend (test_app.BackendTests.test_active_lease_and_attempt_limit_prevent_resend) ... ok
+test_validation_and_poison_message (test_app.BackendTests.test_validation_and_poison_message) ... worker_retry messageId=bad type=ValueError
+ok
+test_100_orders_and_duplicate_worker (test_app.BackendTests.test_100_orders_and_duplicate_worker) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.350s
+
+OK</pre></section><section><h2>hugo-results.json</h2><pre>{
+  &quot;operator&quot;: &quot;assistant&quot;,
+  &quot;hugo_version&quot;: &quot;0.134.3 extended&quot;,
+  &quot;static_build_exit_code&quot;: 0,
+  &quot;pages&quot;: [
+    {
+      &quot;lang&quot;: &quot;vi&quot;,
+      &quot;generated&quot;: true,
+      &quot;main_sections&quot;: 3,
+      &quot;result_sections&quot;: 6,
+      &quot;diagrams&quot;: 2
+    },
+    {
+      &quot;lang&quot;: &quot;en&quot;,
+      &quot;generated&quot;: true,
+      &quot;main_sections&quot;: 3,
+      &quot;result_sections&quot;: 6,
+      &quot;diagrams&quot;: 2
+    }
+  ],
+  &quot;preview_local_urls_checked&quot;: 277,
+  &quot;broken_local_urls&quot;: 0,
+  &quot;language_switch_vi_en_vi&quot;: true,
+  &quot;mobile_width&quot;: 390,
+  &quot;mobile_horizontal_overflow&quot;: false,
+  &quot;cloud_deployment&quot;: false
+}</pre></section></main></html>

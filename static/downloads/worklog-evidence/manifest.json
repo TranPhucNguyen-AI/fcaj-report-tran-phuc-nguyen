@@ -1,0 +1,1490 @@
+{
+  "generated_at_utc": "2026-11-29T12:11:11.796668+00:00",
+  "scope": "Weeks 1–10; original dates preserved; no independent student completion or daily-update history certified",
+  "entries": [
+    {
+      "id": "WK01-01",
+      "week": 1,
+      "activity": {
+        "vi": "Ghi chú kiến thức AWS",
+        "en": "AWS foundation notes"
+      },
+      "result": {
+        "vi": "Có ghi chú Region/AZ và root, IAM user, IAM role.",
+        "en": "Region/AZ and identity notes available."
+      },
+      "kind": "learning_notes",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/concept-notes.vi.md",
+          "filename": "concept-notes.vi.md",
+          "source": "static/downloads/week-01-checks/2026-11-27/concept-notes.vi.md",
+          "sha256": "eebf3aef420e4da2761c7681a5ab162893ed156c274ace6130d9f27de73c6ae8",
+          "bytes": 3076,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/concept-notes.en.md",
+          "filename": "concept-notes.en.md",
+          "source": "static/downloads/week-01-checks/2026-11-27/concept-notes.en.md",
+          "sha256": "9177058c44bc5f3ed93c3140c5dc31bf9c997e832dc49cf79c1aa04fb5ef4f29",
+          "bytes": 2285,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-01-outputs.png",
+          "filename": "week-01-outputs.png",
+          "source": "static/images/worklog-results/week-01-outputs.png",
+          "sha256": "f4978aa34466f86cc18c6ba7a48011c1978f0990caa32ca5bebc4157a3598c0f",
+          "bytes": 50075,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK01-02",
+      "week": 1,
+      "activity": {
+        "vi": "Quan sát Console và Region",
+        "en": "Console and Region observation"
+      },
+      "result": {
+        "vi": "IAM hiển thị Global; EC2 hiển thị Singapore trong bản quan sát.",
+        "en": "Recorded IAM Global and EC2 Singapore views."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/console-observations.json",
+          "filename": "console-observations.json",
+          "source": "static/downloads/week-01-checks/2026-11-27/console-observations.json",
+          "sha256": "be1c80e4240fba941d5a69ff7a4d8c4e626e702791d3ede72218256397cf5594",
+          "bytes": 1039,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-01-checks/2026-11-27/console-region.png",
+          "filename": "console-region.png",
+          "source": "static/images/week-01-checks/2026-11-27/console-region.png",
+          "sha256": "6c2fcd3baa6bbf240fffecfcdbdf26713d08e8884eafd723a45bcb1bfe8c4405",
+          "bytes": 2104,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK01-03",
+      "week": 1,
+      "activity": {
+        "vi": "Kiểm tra MFA và root access key",
+        "en": "MFA and root access-key review"
+      },
+      "result": {
+        "vi": "Ảnh ghi nhận MFA đã bật và không có root access key hoạt động.",
+        "en": "Screenshots record enabled MFA and no active root access key."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/images/week-01-checks/2026-11-27/root-mfa.png",
+          "filename": "root-mfa.png",
+          "source": "static/images/week-01-checks/2026-11-27/root-mfa.png",
+          "sha256": "ef54825e82bcdbdd6da19f99e7225027634c0828e85e8db7492ee5f41213777f",
+          "bytes": 2027,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/week-01-checks/2026-11-27/root-access-keys.png",
+          "filename": "root-access-keys.png",
+          "source": "static/images/week-01-checks/2026-11-27/root-access-keys.png",
+          "sha256": "76a9b6988dd6e0adccb4431989b4b0d18c8b617b8dfe4c531140e672a71e6f0e",
+          "bytes": 3142,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK01-04",
+      "week": 1,
+      "activity": {
+        "vi": "Kiểm tra Git và CLI",
+        "en": "Git and CLI checks"
+      },
+      "result": {
+        "vi": "Bốn lệnh kiểm tra công cụ/cấu hình chạy thành công; chưa gọi API đăng nhập trong bài.",
+        "en": "Four tool/configuration commands succeeded; no authenticated API call in this exercise."
+      },
+      "kind": "local_command_output",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/local-checks.json",
+          "filename": "local-checks.json",
+          "source": "static/downloads/week-01-checks/2026-11-27/local-checks.json",
+          "sha256": "cf4a672926e67df3000fbda6c0b71384c0dd92328d2a79accfaeb63dbb7a415b",
+          "bytes": 1077,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-01-checks/2026-11-27/git-cli-output.txt",
+          "filename": "git-cli-output.txt",
+          "source": "static/downloads/week-01-checks/2026-11-27/git-cli-output.txt",
+          "sha256": "6b34b6f01e25911aae4784138459da3abc77242209e34c8172159407d36a52a6",
+          "bytes": 725,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK02-01",
+      "week": 2,
+      "activity": {
+        "vi": "Thao tác shell và file",
+        "en": "Shell and file practice"
+      },
+      "result": {
+        "vi": "Có script và đầu ra thao tác file bằng Git Bash trên Windows.",
+        "en": "Git Bash script and file-operation output retained."
+      },
+      "kind": "local_command_output",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/shell-output.txt",
+          "filename": "shell-output.txt",
+          "source": "static/downloads/week-02-practice/2026-11-27/shell-output.txt",
+          "sha256": "39a46ea9abdadb2ea71ede547ffe2f9a9db9ba53b3175b5645f2295605f5e37a",
+          "bytes": 222,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/shell-practice.sh",
+          "filename": "shell-practice.sh",
+          "source": "static/downloads/week-02-practice/2026-11-27/shell-practice.sh",
+          "sha256": "2d163e081184bbd90221d130c27287143d0dee7457feec794ae8715ff300d8c7",
+          "bytes": 458,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-02-outputs.png",
+          "filename": "week-02-outputs.png",
+          "source": "static/images/worklog-results/week-02-outputs.png",
+          "sha256": "833b43dbb58025a6657b695eec33bd3da0cccdd0223ebf4add222351f7db788d",
+          "bytes": 55473,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK02-02",
+      "week": 2,
+      "activity": {
+        "vi": "HTTP cục bộ",
+        "en": "Local HTTP exercise"
+      },
+      "result": {
+        "vi": "Ba phép thử GET, HEAD và 404 đạt; có ảnh giao diện.",
+        "en": "GET, HEAD and deliberate 404 checks passed; UI screenshot retained."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-02-practice/2026-11-27/results.json",
+          "sha256": "41cb320078709271b511c56b21717c9d1f828f961bba6be09f2572f8fb553053",
+          "bytes": 2897,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/http-access.log",
+          "filename": "http-access.log",
+          "source": "static/downloads/week-02-practice/2026-11-27/http-access.log",
+          "sha256": "54a443c365ae13c0d4b58eb8905724eab210a9e2ef91d9b31e78d829074d24db",
+          "bytes": 276,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-02-practice/http-demo.png",
+          "filename": "http-demo.png",
+          "source": "static/images/week-02-practice/http-demo.png",
+          "sha256": "5389a4ff699efb4b97c3ac7a78261e26943a9f55caecc02acc60d3ac07acc6fa",
+          "bytes": 35550,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK02-03",
+      "week": 2,
+      "activity": {
+        "vi": "Chuẩn bị EC2 và SSH",
+        "en": "EC2/SSH preparation"
+      },
+      "result": {
+        "vi": "Có mẫu tham số EC2 offline và cấu hình SSH; chưa phải kết nối EC2.",
+        "en": "Offline EC2 skeleton and SSH configuration output; not an EC2 connection."
+      },
+      "kind": "offline_configuration",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/ec2-input-skeleton.json",
+          "filename": "ec2-input-skeleton.json",
+          "source": "static/downloads/week-02-practice/2026-11-27/ec2-input-skeleton.json",
+          "sha256": "101e4b2d27ab03651000367810e397a7a167327e441ff79672c151d139e53ada",
+          "bytes": 6275,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-02-practice/2026-11-27/ssh-client-check.txt",
+          "filename": "ssh-client-check.txt",
+          "source": "static/downloads/week-02-practice/2026-11-27/ssh-client-check.txt",
+          "sha256": "8fefa819ea77b0015da59f7806d65f07c1cacd528eec0f8441f16a1d2afbf72b",
+          "bytes": 263,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK03-01",
+      "week": 3,
+      "activity": {
+        "vi": "Mô hình mạng",
+        "en": "Network models"
+      },
+      "result": {
+        "vi": "12 kiểm tra CIDR, route và luật inbound đạt trong mô hình cục bộ.",
+        "en": "Twelve local CIDR, route and inbound-rule checks passed."
+      },
+      "kind": "local_model",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/network-models.json",
+          "filename": "network-models.json",
+          "source": "static/downloads/week-03-practice/2026-11-27/network-models.json",
+          "sha256": "53ce6c6158d5ae44288baa6982f483ae1e64444aba3d01cfae4b7e14c70085ba",
+          "bytes": 3076,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-03-outputs.png",
+          "filename": "week-03-outputs.png",
+          "source": "static/images/worklog-results/week-03-outputs.png",
+          "sha256": "a334266f68b4f6a93fda15b62c3693ebb9faef11ddcc52ba6d3367db3a6856d4",
+          "bytes": 35087,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK03-02",
+      "week": 3,
+      "activity": {
+        "vi": "Frontend, backend và lỗi HTTP",
+        "en": "Frontend/backend and HTTP errors"
+      },
+      "result": {
+        "vi": "Bốn phép thử HTTP đạt; có phản hồi 502 khi chủ động dừng backend.",
+        "en": "Four HTTP checks passed, including controlled backend-stop 502."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-03-practice/2026-11-27/results.json",
+          "sha256": "6ecae9bbc5cd6e942a797eec7cf5ea668a5713de42460b08dcec0f1d12cbf9cc",
+          "bytes": 4970,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/http-access.log",
+          "filename": "http-access.log",
+          "source": "static/downloads/week-03-practice/2026-11-27/http-access.log",
+          "sha256": "95cb6ef1f838709efd6931e78564fd458918f1792f6debcc1984aa057f0875e4",
+          "bytes": 362,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-03-practice/frontend-backend.png",
+          "filename": "frontend-backend.png",
+          "source": "static/images/week-03-practice/frontend-backend.png",
+          "sha256": "7c7562d81486cbe1675bb8d11cc7ea73b44e86773e169ee602083549c0322a30",
+          "bytes": 33679,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK03-03",
+      "week": 3,
+      "activity": {
+        "vi": "Dừng bài thực hành",
+        "en": "Local cleanup"
+      },
+      "result": {
+        "vi": "Có kết quả dừng phiên xem thử và kiểm tra cổng.",
+        "en": "Preview shutdown and port checks recorded."
+      },
+      "kind": "cleanup_record",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-03-practice/2026-11-27/preview-results.json",
+          "filename": "preview-results.json",
+          "source": "static/downloads/week-03-practice/2026-11-27/preview-results.json",
+          "sha256": "e30957b6e2ead245f8f6ad0bb47ff0e10f2e0a1dd06a926fc5f78e8970809c20",
+          "bytes": 481,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK04-01",
+      "week": 4,
+      "activity": {
+        "vi": "Upload, download và truy cập riêng tư S3",
+        "en": "S3 upload/download and private access"
+      },
+      "result": {
+        "vi": "File 124 byte, hash khớp, GET không xác thực trả 403; có ảnh upload và mã hóa.",
+        "en": "124-byte file matched its hash; anonymous GET returned 403; upload/encryption screenshots retained."
+      },
+      "kind": "aws_s3_lab",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/labs/2026-11-27-s3/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/labs/2026-11-27-s3/results.json",
+          "sha256": "0d0ec68ed96b6575ba441a78b45d5cbc4c8d6e5b16613c25d03d7b9360fe2eda",
+          "bytes": 1164,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/labs/2026-11-27-s3/01-upload-success.png",
+          "filename": "01-upload-success.png",
+          "source": "static/images/labs/2026-11-27-s3/01-upload-success.png",
+          "sha256": "1b751eca94499bb29cca20079bbcad55a9cbf25e9ee6d627b72475b2e6848d2d",
+          "bytes": 46196,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/labs/2026-11-27-s3/02-object-encryption.png",
+          "filename": "02-object-encryption.png",
+          "source": "static/images/labs/2026-11-27-s3/02-object-encryption.png",
+          "sha256": "a7c6ef236323fd93f1859951b4ee25542d814f19ce2e2142c072f1d2ff588ca1",
+          "bytes": 17189,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/worklog-results/week-04-outputs.png",
+          "filename": "week-04-outputs.png",
+          "source": "static/images/worklog-results/week-04-outputs.png",
+          "sha256": "b8b1c22ed585cc0c27eb5ce9af3e974d1fff4c1aa058c4995e77ccee5492c339",
+          "bytes": 60705,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK04-02",
+      "week": 4,
+      "activity": {
+        "vi": "Kiểm tra file và object key",
+        "en": "File integrity and object keys"
+      },
+      "result": {
+        "vi": "10 kiểm tra bổ sung trên máy đạt.",
+        "en": "Ten supplementary local checks passed."
+      },
+      "kind": "local_verification",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-04-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-04-practice/2026-11-27/results.json",
+          "sha256": "729b9793947722a99a60d3b55794b39a30d0ab79c91eed93454b17abb0cd2275",
+          "bytes": 3122,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-04-practice/2026-11-27/verification-output.txt",
+          "filename": "verification-output.txt",
+          "source": "static/downloads/week-04-practice/2026-11-27/verification-output.txt",
+          "sha256": "03f924984275c96f165c83ee721e2117acd5c3a73851e14841e99c6cb9224f47",
+          "bytes": 982,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK04-03",
+      "week": 4,
+      "activity": {
+        "vi": "Quyền riêng tư và cleanup",
+        "en": "Private access and cleanup"
+      },
+      "result": {
+        "vi": "Có ảnh Block Public Access và quan sát danh sách bucket sau cleanup.",
+        "en": "Block Public Access and post-cleanup bucket observations retained."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/images/labs/2026-11-27-s3/03-block-public-access.png",
+          "filename": "03-block-public-access.png",
+          "source": "static/images/labs/2026-11-27-s3/03-block-public-access.png",
+          "sha256": "c1ea7a63bcf4b7c3a443f4e644976e2670d289c25980b7d55c2d7a5bfc49b816",
+          "bytes": 38351,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/downloads/week-04-practice/2026-11-27/cleanup-observation.json",
+          "filename": "cleanup-observation.json",
+          "source": "static/downloads/week-04-practice/2026-11-27/cleanup-observation.json",
+          "sha256": "5bf3cf9ca09fbf2631393151b5d5e152a67144b54ec1a906927fcb684e59af6b",
+          "bytes": 372,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-04-practice/cleanup-recheck.png",
+          "filename": "cleanup-recheck.png",
+          "source": "static/images/week-04-practice/cleanup-recheck.png",
+          "sha256": "b21d06d6c398b43c3b15f50775f4bbcf40c6e90497d9a01014c8c5a456a938df",
+          "bytes": 4034,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK05-01",
+      "week": 5,
+      "activity": {
+        "vi": "HTTPS và cache trên máy",
+        "en": "Local HTTPS/cache"
+      },
+      "result": {
+        "vi": "10 kiểm tra HTTPS, MISS/HIT, TTL và làm mới cache đạt.",
+        "en": "Ten local HTTPS/cache checks passed."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-05-practice/2026-11-27/results.json",
+          "sha256": "598189aaf53e0e474dc12f361c7bac8b3262e1ab6b5ef659fe98e4ee54492876",
+          "bytes": 3701,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/access.log",
+          "filename": "access.log",
+          "source": "static/downloads/week-05-practice/2026-11-27/access.log",
+          "sha256": "121b20cbc57521b1268942bcdfb16d5b01278e2db5f0e69180bd5bd29a69a1b2",
+          "bytes": 1330,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-05-outputs.png",
+          "filename": "week-05-outputs.png",
+          "source": "static/images/worklog-results/week-05-outputs.png",
+          "sha256": "c32a4d428077337822e65b3384a25e7ef3f69666a8a43225aaa5494688d041b8",
+          "bytes": 48073,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK05-02",
+      "week": 5,
+      "activity": {
+        "vi": "Tìm hiểu CloudFront và lựa chọn chi phí",
+        "en": "CloudFront and plan review"
+      },
+      "result": {
+        "vi": "Có quan sát Console về gói; chưa tạo distribution hoặc OAC.",
+        "en": "Console plan observations recorded; no distribution/OAC created."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/console-observation.json",
+          "filename": "console-observation.json",
+          "source": "static/downloads/week-05-practice/2026-11-27/console-observation.json",
+          "sha256": "ba8d2e9980272ad6f7864572e65035e1c90f5a1a2e332bcff0de9e58b7c79dee",
+          "bytes": 267,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-05-practice/free-plan-price.png",
+          "filename": "free-plan-price.png",
+          "source": "static/images/week-05-practice/free-plan-price.png",
+          "sha256": "9528c1c46756710f3ff50f4c4920c0855d60a66ed8bb50eb32188d09b0925462",
+          "bytes": 2019,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/week-05-practice/access-log-plan.png",
+          "filename": "access-log-plan.png",
+          "source": "static/images/week-05-practice/access-log-plan.png",
+          "sha256": "5a55d9801539d07e1515e76bd7850e3f72f14c55fdc3e68ff758d42506ee36dc",
+          "bytes": 1677,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK05-03",
+      "week": 5,
+      "activity": {
+        "vi": "Dọn bài HTTPS/cache",
+        "en": "HTTPS/cache cleanup"
+      },
+      "result": {
+        "vi": "Đã đóng cổng và xóa khóa TLS tạm theo kết quả kiểm tra.",
+        "en": "Port closure and temporary TLS-key removal recorded."
+      },
+      "kind": "cleanup_record",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-05-practice/2026-11-27/summary.txt",
+          "filename": "summary.txt",
+          "source": "static/downloads/week-05-practice/2026-11-27/summary.txt",
+          "sha256": "ad7c6b02f29d999bfe4395211257722a9be02877a66f199f290d59dd76d170f7",
+          "bytes": 726,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK06-01",
+      "week": 6,
+      "activity": {
+        "vi": "API CRUD với DynamoDB Local",
+        "en": "CRUD API with DynamoDB Local"
+      },
+      "result": {
+        "vi": "16 kiểm tra HTTP đạt; có dữ liệu sau thao tác.",
+        "en": "Sixteen HTTP checks passed; data snapshots retained."
+      },
+      "kind": "local_dynamodb_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/results.json",
+          "sha256": "bb5d7c70a6e4a522a6c9a61eeab598b259d097dd676524c81eb3d1943d87ea60",
+          "bytes": 6383,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/data-snapshots.json",
+          "filename": "data-snapshots.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/data-snapshots.json",
+          "sha256": "e88f1bc11858c22bc412b0c76a6f1e55258969e1002ce8a11bb262484584b9c5",
+          "bytes": 279,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-06-outputs.png",
+          "filename": "week-06-outputs.png",
+          "source": "static/images/worklog-results/week-06-outputs.png",
+          "sha256": "9f76b33128f184da690a93b76737ef34f8e219272489f4db40138e5b43660bc9",
+          "bytes": 98336,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK06-02",
+      "week": 6,
+      "activity": {
+        "vi": "Event, response và lỗi API",
+        "en": "API event, response and errors"
+      },
+      "result": {
+        "vi": "Có event/response mẫu và access log của bài cục bộ.",
+        "en": "Sample event/response and local access log retained."
+      },
+      "kind": "local_http_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/event-response.json",
+          "filename": "event-response.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/event-response.json",
+          "sha256": "5e92f93fce0fe5c83edea9c9a5e79d11036b39f3728ca878a40a8da63e31c210",
+          "bytes": 624,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/access.log",
+          "filename": "access.log",
+          "source": "static/downloads/week-06-practice/2026-11-27/access.log",
+          "sha256": "efe10f1a6c82b4ada4695bd7f87e091361dc7446d17e036efa3417093b977010",
+          "bytes": 969,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK06-03",
+      "week": 6,
+      "activity": {
+        "vi": "Thao tác giao diện và dọn bài",
+        "en": "Browser interaction and cleanup"
+      },
+      "result": {
+        "vi": "Có ảnh giao diện, dữ liệu xem thử và kết quả dừng server/bảng cục bộ.",
+        "en": "Browser screenshot, preview data and local cleanup results retained."
+      },
+      "kind": "local_browser_test",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/images/week-06-practice/api-demo.png",
+          "filename": "api-demo.png",
+          "source": "static/images/week-06-practice/api-demo.png",
+          "sha256": "af0c207f6f94cf856d1fc0409c49e0eaef9b698f6047e02a6c21bbcee2bc3650",
+          "bytes": 38661,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/preview-results.json",
+          "filename": "preview-results.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/preview-results.json",
+          "sha256": "d09341c26dc2f4b4dd7ec36552e3d788c904be18fff50cae7b4875bdc1f73246",
+          "bytes": 1181,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-06-practice/2026-11-27/preview-data-snapshots.json",
+          "filename": "preview-data-snapshots.json",
+          "source": "static/downloads/week-06-practice/2026-11-27/preview-data-snapshots.json",
+          "sha256": "04bc40a5a84acb29de33dd6ae3da0c1a5bd16addbf6dc2a0f217c8188034f0e3",
+          "bytes": 166,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK07-01",
+      "week": 7,
+      "activity": {
+        "vi": "IAM Policy Simulator",
+        "en": "IAM Policy Simulator"
+      },
+      "result": {
+        "vi": "Sáu tình huống simulator đạt; policy không được gắn vào danh tính.",
+        "en": "Six simulator cases passed; the policy was not attached."
+      },
+      "kind": "aws_policy_simulation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/iam-results.json",
+          "filename": "iam-results.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/iam-results.json",
+          "sha256": "6767c8fbb8228c89ef9b11052fc2a92ec707d57033d2024a5ce2caf086f85899",
+          "bytes": 1350,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/exercise-policy.json",
+          "filename": "exercise-policy.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/exercise-policy.json",
+          "sha256": "51c822c95f783bbedceaff3c30c22596593f76d6ae4cff66d3efec8b414b89c7",
+          "bytes": 460,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK07-02",
+      "week": 7,
+      "activity": {
+        "vi": "Log, request ID và phục hồi",
+        "en": "Logs, request IDs and recovery"
+      },
+      "result": {
+        "vi": "20 kiểm tra local đạt; có log JSON, số lỗi có chủ đích và cleanup.",
+        "en": "Twenty local checks passed; JSON logs, deliberate-fault counts and cleanup recorded."
+      },
+      "kind": "local_operations_test",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/results.json",
+          "sha256": "f8ed06ffe7a5646466a434d2d7e2dd9b421053a3bc060d87b975354740b1f236",
+          "bytes": 4768,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/access.jsonl",
+          "filename": "access.jsonl",
+          "source": "static/downloads/week-07-practice/2026-11-29/access.jsonl",
+          "sha256": "8bbf54b0c1cd101e339eee0f37aee7dfe550e05e4e0630cb0329a3b29b9a1bf6",
+          "bytes": 2410,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/metrics.json",
+          "filename": "metrics.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/metrics.json",
+          "sha256": "89799c424e70883f8352828f4c558e75a2ab19b79cee97dd11a5238e6550b89a",
+          "bytes": 346,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK07-03",
+      "week": 7,
+      "activity": {
+        "vi": "Bảng kết quả thực hành",
+        "en": "Practice result summary"
+      },
+      "result": {
+        "vi": "Có bảng và ảnh chụp kết quả đã chạy.",
+        "en": "Rendered result table and screenshot retained."
+      },
+      "kind": "result_summary",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/summary.html",
+          "filename": "summary.html",
+          "source": "static/downloads/week-07-practice/2026-11-29/summary.html",
+          "sha256": "d332d310f5c1bc68f0e434473781372e1cc0479d8ab9bbfcd59328ea2be9e4c2",
+          "bytes": 3930,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-07-practice/operations-results.png",
+          "filename": "operations-results.png",
+          "source": "static/images/week-07-practice/operations-results.png",
+          "sha256": "02f4eb6b062426e1e021e7847fd9ed1020db7491f34bf60f5677588859f450c7",
+          "bytes": 135470,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK08-01",
+      "week": 8,
+      "activity": {
+        "vi": "Rà nguồn và nhiệm vụ FLASHRUSH",
+        "en": "FLASHRUSH source and assignment review"
+      },
+      "result": {
+        "vi": "Có bản ghi tệp đã rà và phạm vi được giao: Lambda, API Gateway, S3.",
+        "en": "Reviewed-file record and user-confirmed Lambda/API Gateway/S3 scope retained."
+      },
+      "kind": "source_review_and_assignment",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-08-project/source-review.json",
+          "filename": "source-review.json",
+          "source": "static/downloads/week-08-project/source-review.json",
+          "sha256": "2ca158205316a42bf074708e3cc3ba077f36337b63abf8bd48977dbce668d7e3",
+          "bytes": 2560,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-08-project/assignment.vi.md",
+          "filename": "assignment.vi.md",
+          "source": "static/downloads/week-08-project/assignment.vi.md",
+          "sha256": "8d894aafb9113dfb7ce8ffe382ca987c9850052e40f36f0a03b43fd530d54762",
+          "bytes": 1428,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-08-project/assignment.en.md",
+          "filename": "assignment.en.md",
+          "source": "static/downloads/week-08-project/assignment.en.md",
+          "sha256": "dea67f8868b0e1374d7baea4d81af67a309c524212d240be16f812a1092e8892",
+          "bytes": 1073,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-08-outputs.png",
+          "filename": "week-08-outputs.png",
+          "source": "static/images/worklog-results/week-08-outputs.png",
+          "sha256": "e45979c6531948cd6e53285b6e918b6d46f3be2a018ea19b767c715941b34508",
+          "bytes": 47438,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK08-02",
+      "week": 8,
+      "activity": {
+        "vi": "Học dịch vụ qua mã nguồn",
+        "en": "Learn services through source review"
+      },
+      "result": {
+        "vi": "Có ghi chú handler, HTTP API/CORS và tài nguyên frontend; chưa phải minh chứng triển khai cá nhân.",
+        "en": "Handler, HTTP API/CORS and asset notes; not proof of individual deployment."
+      },
+      "kind": "learning_notes",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-08-project/learning-notes.vi.md",
+          "filename": "learning-notes.vi.md",
+          "source": "static/downloads/week-08-project/learning-notes.vi.md",
+          "sha256": "282b05360973844e605c3a5343926ec9c1ce5950c816eb241a8d47310ddc42c4",
+          "bytes": 1801,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-08-project/learning-notes.en.md",
+          "filename": "learning-notes.en.md",
+          "source": "static/downloads/week-08-project/learning-notes.en.md",
+          "sha256": "4ed8c71751721e15f1fc81a0146e92e3bb6277c679d7ffbc193d34a896454f2b",
+          "bytes": 1501,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK09-01",
+      "week": 9,
+      "activity": {
+        "vi": "Kiểm tra logic dữ liệu DynamoDB",
+        "en": "DynamoDB data-logic checks"
+      },
+      "result": {
+        "vi": "Năm test dữ liệu có sẵn đạt trong Moto; không phải test database AWS đã triển khai.",
+        "en": "Five existing data tests passed in Moto, not deployed AWS database checks."
+      },
+      "kind": "mock_backend_test",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/worklog-evidence/week-09/WK09-01-execution-record.json",
+          "filename": "execution-record.json",
+          "source": "submission/week-09-review/database/execution-record.json",
+          "sha256": "faee30778fd530c0aca34137d0e20bbf9bb0d96036b9a93a2fbea17a090f3492",
+          "bytes": 906,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/worklog-evidence/week-09/WK09-01-test-output.txt",
+          "filename": "test-output.txt",
+          "source": "submission/week-09-review/database/test-output.txt",
+          "sha256": "4a8c6ffa9d65e95011daa0d9997d0b8283339b0b3c13a2aa493ed2c3ce4151f6",
+          "bytes": 826,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-09-outputs.png",
+          "filename": "week-09-outputs.png",
+          "source": "static/images/worklog-results/week-09-outputs.png",
+          "sha256": "1c14d10d4db98d112e7a46a4ad0b37914474320dc41c6471dfdf8364542a6329",
+          "bytes": 44468,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK10-01",
+      "week": 10,
+      "activity": {
+        "vi": "Kiểm tra SQS và Lambda worker",
+        "en": "SQS/Lambda worker checks"
+      },
+      "result": {
+        "vi": "Năm test messaging đạt trong Moto; chưa kiểm tra AWS DLQ/redrive.",
+        "en": "Five Moto messaging tests passed; no AWS DLQ/redrive validation."
+      },
+      "kind": "mock_backend_test",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/worklog-evidence/week-10/WK10-01-messaging-results.json",
+          "filename": "messaging-results.json",
+          "source": "submission/week-10-review/messaging-results.json",
+          "sha256": "071f9b75dd57926ab4bff3411b14647b2e539dca39ba03344f360ee9dc311a3b",
+          "bytes": 715,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/worklog-evidence/week-10/WK10-01-messaging-test-output.txt",
+          "filename": "messaging-test-output.txt",
+          "source": "submission/week-10-review/messaging-test-output.txt",
+          "sha256": "419cbf464f88b230a5b9e531d9bbd5d53150c88a23e7f43ad11c9f497eda86c3",
+          "bytes": 775,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/worklog-results/week-10-outputs.png",
+          "filename": "week-10-outputs.png",
+          "source": "static/images/worklog-results/week-10-outputs.png",
+          "sha256": "78e38ce28db87f31854757c528a75316e7f15b20e2dbd27368d411299a2aed2b",
+          "bytes": 71247,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK10-02",
+      "week": 10,
+      "activity": {
+        "vi": "Build và xem trước Hugo",
+        "en": "Hugo build and preview"
+      },
+      "result": {
+        "vi": "Có bản kiểm tra build, hai ngôn ngữ, ảnh và giao diện mobile.",
+        "en": "Build, bilingual navigation, images and mobile review snapshot retained."
+      },
+      "kind": "hugo_build_and_browser_review",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/worklog-evidence/week-10/WK10-02-hugo-results.json",
+          "filename": "hugo-results.json",
+          "source": "submission/week-10-review/hugo-results.json",
+          "sha256": "cbc2c3b341e15ec84514134fcdb3d94442df1d59741e65dc45f95155e6e1b7af",
+          "bytes": 658,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK01-AWS-20261129",
+      "week": 1,
+      "activity": {
+        "vi": "Kiểm tra MFA trên IAM",
+        "en": "Review IAM MFA"
+      },
+      "result": {
+        "vi": "Đã mở Security credentials để kiểm tra tài khoản. Console ghi nhận một thiết bị MFA loại Virtual, tên Authapp; ngày tạo thiết bị là 04/11/2026. Bước này kiểm tra trạng thái đang có, không tạo thêm MFA.",
+        "en": "Opened Security credentials to inspect the account. IAM showed one Virtual MFA device named Authapp, created on 4 November 2026. This was an inspection of the existing device."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week01-root-mfa.png",
+          "filename": "week01-root-mfa.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week01-root-mfa.png",
+          "sha256": "9f2bc57ca62749433e602f0f66c8f497ebdf48cd16b0fc601056b896d031bf57",
+          "bytes": 33114,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK02-AWS-20261129",
+      "week": 2,
+      "activity": {
+        "vi": "Chạy Linux và HTTP trên EC2",
+        "en": "Run Linux and HTTP on EC2"
+      },
+      "result": {
+        "vi": "Đã tạo một EC2 t3.micro dùng Amazon Linux, yêu cầu IMDSv2 và không cấp public IPv4. Script khởi động chạy whoami, uname, pwd, python3 --version và một HTTP server tại 127.0.0.1:8080. Lệnh curl nhận HTTP/1.0 200 OK. Đây là lệnh chạy qua user data và đọc lại trong System log, chưa phải phiên SSH tương tác.",
+        "en": "Launched one Amazon Linux t3.micro instance with IMDSv2 required and no public IPv4. User data ran whoami, uname, pwd, python3 --version and a localhost HTTP server. curl received HTTP/1.0 200 OK. Commands ran through user data and were inspected in System log; this was not an interactive SSH session."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week02-ec2-running.png",
+          "filename": "week02-ec2-running.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week02-ec2-running.png",
+          "sha256": "4c1c8e0a3a0d9ba83f3925b2cea0aceca378fb7de56e7742d2c9c71f617c1b9b",
+          "bytes": 147631,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week02-ec2-linux-http.png",
+          "filename": "week02-ec2-linux-http.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week02-ec2-linux-http.png",
+          "sha256": "844cd9adfadc2bf2ab83b880ec24674dbdaf68793a3db4202e8ca07403c9c756",
+          "bytes": 149484,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/ec2-console-output.json",
+          "filename": "ec2-console-output.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/ec2-console-output.json",
+          "sha256": "beb9cd5d0bc16a0160707f9ebd27de8fa3ecf1cf4d01a8ca28151854672accae",
+          "bytes": 2658,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK03-AWS-20261129",
+      "week": 3,
+      "activity": {
+        "vi": "Đối chiếu VPC, subnet và địa chỉ mạng",
+        "en": "Inspect VPC, subnet and addressing"
+      },
+      "result": {
+        "vi": "Đã mở subnet mà EC2 của bài bổ sung sử dụng và đối chiếu với phần Instance summary. Subnet có CIDR 172.31.16.0/20, thuộc us-east-1c và VPC vpc-08f04b16c6194b389. Đây là subnet mặc định có sẵn trong tài khoản. Security group riêng của bài không có inbound rule; EC2 không được cấp public IPv4, dù subnet có route ra Internet.",
+        "en": "Inspected the subnet used by the supplementary EC2 instance and matched it to Instance summary. Its CIDR is 172.31.16.0/20 in us-east-1c, VPC vpc-08f04b16c6194b389. This is an existing default subnet. The lab security group had no inbound rules and the instance had no public IPv4, even though its subnet has an Internet route."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week03-vpc-subnet.png",
+          "filename": "week03-vpc-subnet.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week03-vpc-subnet.png",
+          "sha256": "414d172db170e251a4ef45cb5d19819979c6f9b2f2b300faaa7909359146e9db",
+          "bytes": 172811,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK04-AWS-20261129",
+      "week": 4,
+      "activity": {
+        "vi": "Upload object vào S3 thật",
+        "en": "Upload a real S3 object"
+      },
+      "result": {
+        "vi": "Đã tạo bucket riêng cho bài bổ sung và upload hello-aws.txt, kích thước 75 byte. Object dùng SSE-S3; bucket bật cả bốn tùy chọn Block Public Access và có policy từ chối HTTP không mã hóa. Console hiển thị tên object, thời gian upload và storage class Standard. Bucket và object đã được dọn sau khi chụp ảnh.",
+        "en": "Created a separate lab bucket and uploaded hello-aws.txt, 75 bytes. The object used SSE-S3; the bucket enabled all four Block Public Access settings and denied insecure HTTP. Console showed the object name, upload timestamp and Standard storage class. The bucket and object were removed after capture."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week04-s3-object.png",
+          "filename": "week04-s3-object.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week04-s3-object.png",
+          "sha256": "17a41b31cf6c6d8b7dd91ed69450791f8cc22d45b212a829c5ea6f4dc8952521",
+          "bytes": 132057,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK05-AWS-20261129",
+      "week": 5,
+      "activity": {
+        "vi": "Xem lựa chọn CloudFront trên Console",
+        "en": "Review CloudFront options in Console"
+      },
+      "result": {
+        "vi": "Đã mở Create distribution và đọc màn hình Choose a plan trong tài khoản. Màn hình hiển thị các gói Free, Pro, Business, Premium và lựa chọn Pay as you go. Ảnh này ghi nhận việc xem điều kiện dịch vụ; chưa tạo distribution, chưa cấu hình OAC và chưa chứng minh cache HIT trên CloudFront. Kết quả cache cục bộ ở các mục dưới vẫn được giữ riêng.",
+        "en": "Opened Create distribution and inspected Choose a plan in the account. The screen displayed Free, Pro, Business, Premium and Pay as you go. This image documents a configuration review only: no distribution or OAC was created and no CloudFront cache HIT was verified. Local cache results below remain separate."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week05-cloudfront-plan-review.png",
+          "filename": "week05-cloudfront-plan-review.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week05-cloudfront-plan-review.png",
+          "sha256": "9b482a231bbfe81e45b48bef39a58b99eddcdeaf5e3ef84acdf2f22c16972684",
+          "bytes": 175609,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK06-AWS-20261129",
+      "week": 6,
+      "activity": {
+        "vi": "Gọi Lambda và kiểm tra dữ liệu AWS",
+        "en": "Invoke Lambda and inspect AWS data"
+      },
+      "result": {
+        "vi": "Đã triển khai một Lambda Python nhỏ cho bài bổ sung, gắn execution role giới hạn vào bảng và queue của bài. Bấm Test trên Lambda Console cho kết quả succeeded, statusCode 200; body chứa product-001 và stock bằng 9. Handler mặc định đọc sản phẩm khi không có đường dẫn trong test event. Việc gọi HTTP API có ký SigV4 được kiểm tra riêng trong bản kết quả; ảnh Test không thay thế phép thử HTTP API.",
+        "en": "Deployed a small Python Lambda with an execution role scoped to the lab table and queue. Clicking Test in Lambda Console returned succeeded and statusCode 200, with product-001 and stock 9 in the body. The handler defaults to reading the product when the test event has no path. Signed HTTP API requests were verified separately in the result record; this Test screenshot is a direct invocation."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week06-lambda-test-success.png",
+          "filename": "week06-lambda-test-success.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week06-lambda-test-success.png",
+          "sha256": "6d84457cb95b6bde83183b1a9c62d6fe71674a8299f1a0751f01fa1023a0cfef",
+          "bytes": 129378,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK07-AWS-20261129",
+      "week": 7,
+      "activity": {
+        "vi": "Kiểm tra execution role và CloudWatch Logs",
+        "en": "Inspect execution role and CloudWatch Logs"
+      },
+      "result": {
+        "vi": "Đã tạo execution role riêng cho Lambda API, gắn inline policy PracticeOnly và giới hạn ARN vào tài nguyên của bài. Sau khi worker xử lý đơn, mở log stream trên CloudWatch để đối chiếu orderId và request ID. Log ghi nhận order-40260ff5 có trạng thái CONFIRMED. Qua bước này, em phân biệt được quyền cho hàm hoạt động với log dùng để theo dõi kết quả xử lý.",
+        "en": "Created a separate Lambda API execution role with the PracticeOnly inline policy scoped to lab resource ARNs. After the worker processed the order, opened its CloudWatch log stream to inspect the order ID and request ID. The log records order-40260ff5 as CONFIRMED. This distinguishes execution permissions from operational evidence."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week07-iam-role-policy.png",
+          "filename": "week07-iam-role-policy.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week07-iam-role-policy.png",
+          "sha256": "7cb8f2bc50d20678162111e841cc29b065d41793dbb809833ac9437101ce79a5",
+          "bytes": 136497,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "filename": "week07-cloudwatch-worker-log.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "sha256": "3744105e129cbc03cb09086c0ed3cc2350b694288c9582f27ea075c7e93cb721",
+          "bytes": 130130,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK08-AWS-20261129",
+      "week": 8,
+      "activity": {
+        "vi": "Tạo HTTP API tích hợp Lambda",
+        "en": "Create an HTTP API with Lambda integration"
+      },
+      "result": {
+        "vi": "Đã tạo HTTP API riêng gồm GET /product, POST /order và GET /order/{id}, tích hợp Lambda và dùng AWS_IAM cho các route. Phép gọi có ký SigV4 đọc sản phẩm trả 200; gửi đơn trả 202 và lưu PENDING trước khi chuyển sang queue. Bài này giúp đối chiếu route, integration và quyền gọi API với phần Lambda/API Gateway được phân công; chưa triển khai mã nguồn FLASHRUSH.",
+        "en": "Created a separate HTTP API with GET /product, POST /order and GET /order/{id}, Lambda integration and AWS_IAM authorization. Signed requests returned 200 for product reads and 202 for order submission, storing PENDING before queue processing. This supports the assigned Lambda/API Gateway learning scope; it does not deploy the FLASHRUSH source."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week08-api-gateway-route.png",
+          "filename": "week08-api-gateway-route.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week08-api-gateway-route.png",
+          "sha256": "a8ea576046415986a423d3144a6b470be09fd934cbc66075d8792d2493529ed5",
+          "bytes": 108969,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK09-AWS-20261129",
+      "week": 9,
+      "activity": {
+        "vi": "Đọc dữ liệu sau xử lý trên DynamoDB",
+        "en": "Inspect processed data in DynamoDB"
+      },
+      "result": {
+        "vi": "Đã tạo một bảng DynamoDB on-demand dành riêng cho bài bổ sung, partition key id kiểu String. Sau một đơn thử, Explore items trả hai item: order-40260ff5 có status CONFIRMED, product-001 có stock 9 so với giá trị ban đầu 10. Worker cập nhật tồn kho và trạng thái đơn trong một transaction có điều kiện. Đây là bảng bài học đơn giản, không phải cấu trúc bảng của dự án.",
+        "en": "Created one isolated on-demand DynamoDB table with a String partition key named id. After one test order, Explore items returned two items: order-40260ff5 with status CONFIRMED and product-001 with stock 9, initially 10. The worker updated stock and order status in a conditional transaction. This is a simplified lab table, not the project schema."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week09-dynamodb-items.png",
+          "filename": "week09-dynamodb-items.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week09-dynamodb-items.png",
+          "sha256": "d41f7fa9114f78e27f36838cb0a82ced331d03dbaf543ad2e1e1de07518d98a5",
+          "bytes": 148178,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    },
+    {
+      "id": "WK10-AWS-20261129",
+      "week": 10,
+      "activity": {
+        "vi": "Kiểm tra SQS gọi Lambda worker",
+        "en": "Verify SQS invokes a Lambda worker"
+      },
+      "result": {
+        "vi": "Đã tạo một SQS Standard queue dùng SSE-SQS, nối với Lambda worker qua event source mapping. Bảng Lambda triggers ghi nhận một trigger; log worker xác nhận đơn và dữ liệu DynamoDB khớp kết quả. Worker bật ReportBatchItemFailures. Bài bổ sung chỉ kiểm tra một đơn thành công; chưa kiểm thử tải, DLQ hoặc redrive trên AWS. Phần Hugo ở dưới là công việc build website báo cáo trên máy.",
+        "en": "Created an SSE-SQS encrypted Standard queue and connected it to the Lambda worker through an event source mapping. Lambda triggers recorded one trigger, and worker logs matched the DynamoDB order result. ReportBatchItemFailures was enabled. This supplementary exercise verifies one successful order, not load, DLQ or redrive behavior on AWS. Hugo below remains the local report website build."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week10-sqs-lambda-trigger.png",
+          "filename": "week10-sqs-lambda-trigger.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week10-sqs-lambda-trigger.png",
+          "sha256": "f01d9cb420d2d29edccb68aadca50e91e18cd6ac2c4df43a5fe069ec73af5bcc",
+          "bytes": 123816,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "filename": "week07-cloudwatch-worker-log.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "sha256": "3744105e129cbc03cb09086c0ed3cc2350b694288c9582f27ea075c7e93cb721",
+          "bytes": 130130,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "verified_at": "2026-11-29T12:10:49.340994+00:00",
+  "account": "444301506879",
+  "region": "us-east-1",
+  "all_temporary_resources_absent": true,
+  "checks": {
+    "fcaj-tpn-20261129-evidence-api": true,
+    "fcaj-tpn-20261129-evidence-worker": true,
+    "DynamoDB": true,
+    "S3": true,
+    "SQS": true,
+    "HTTP API": true,
+    "fcaj-tpn-20261129-evidence-api-role": true,
+    "fcaj-tpn-20261129-evidence-worker-role": true,
+    "EC2": true,
+    "Security group": true,
+    "EBS": true,
+    "/aws/lambda/fcaj-tpn-20261129-evidence-api": true,
+    "/aws/lambda/fcaj-tpn-20261129-evidence-worker": true
+  },
+  "billing_finalized": false
+}

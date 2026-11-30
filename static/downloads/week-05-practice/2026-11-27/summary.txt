@@ -1,0 +1,17 @@
+Week 5 local HTTPS/cache lab
+Actual date: 2026-11-27
+Operator: assistant
+TLS verification uses a temporary explicitly trusted localhost certificate; the system trust store is unchanged.
+PASS: HTTP redirects to HTTPS
+PASS: first page request is MISS
+PASS: second page request is HIT without another origin read
+PASS: initial version comes from origin
+PASS: cached version remains before TTL
+PASS: expired TTL refreshes version
+PASS: local invalidation refreshes version
+PASS: no-store bypasses cache twice
+PASS: missing object is 404 and bypassed
+PASS: TLS certificate and hostname verified
+All three test-server ports are closed.
+Temporary private key removed.
+No AWS CloudFront, OAC or S3 resources created.

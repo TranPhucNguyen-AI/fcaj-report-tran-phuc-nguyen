@@ -1,0 +1,13 @@
+﻿week,start,end,focus,scope,phase
+1,2026-09-21,2026-09-27,Nền tảng AWS và môi trường học tập,"Console, Region/AZ, IAM/MFA, Git và CLI",FOUNDATIONS_AND_EXERCISES
+2,2026-09-28,2026-10-04,Linux và EC2 cơ bản,"Linux, HTTP, AMI, instance, EBS và SSH",FOUNDATIONS_AND_EXERCISES
+3,2026-10-05,2026-10-11,Mạng AWS và web server,"VPC, subnet, route, security group; bài web server nhỏ",FOUNDATIONS_AND_EXERCISES
+4,2026-10-12,2026-10-18,Amazon S3 cơ bản,"Bucket/object, upload/download, private access và cleanup",FOUNDATIONS_AND_EXERCISES
+5,2026-10-19,2026-10-25,Phân phối website với CloudFront,"Website mẫu nhỏ; origin riêng tư, OAC, HTTPS và cache",FOUNDATIONS_AND_EXERCISES
+6,2026-10-26,2026-11-01,API và dữ liệu cơ bản,"Lambda, API Gateway và bài đọc/ghi dữ liệu đơn giản",FOUNDATIONS_AND_EXERCISES
+7,2026-11-02,2026-11-08,"Kiểm thử, quyền và vận hành","IAM, log CloudWatch, cấu hình môi trường, chi phí và cleanup",FOUNDATIONS_AND_EXERCISES
+8,2026-11-09,2026-11-15,Bắt đầu project flash sale trên AWS,"Rà mã nguồn đang có; chốt phạm vi, kiến trúc và kế hoạch triển khai",PROJECT
+9,2026-11-16,2026-11-22,Backend và dữ liệu flash sale,"Tích hợp API với dữ liệu sản phẩm, đợt sale và đơn hàng theo hệ thống đang có",PROJECT
+10,2026-11-23,2026-11-29,Frontend và tích hợp website,Kết nối frontend/backend; triển khai và kiểm tra luồng website,PROJECT
+11,2026-11-30,2026-12-06,Kiểm thử flash sale và tối ưu,"Kiểm tra tồn kho, đơn trùng, đồng thời, phân quyền, log và chi phí",PROJECT
+12,2026-12-07,2026-12-13,"Hoàn thiện, demo và báo cáo","Kiểm thử cuối, minh chứng, hướng dẫn chạy, demo và rà báo cáo",PROJECT

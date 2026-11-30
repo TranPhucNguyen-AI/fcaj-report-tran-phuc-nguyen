@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-11-29T09:55:54.956896+00:00",
+  "account": "444301506879",
+  "region": "us-east-1",
+  "prefix": "fcaj-tpn-20261129-evidence",
+  "operator": "assistant at user request",
+  "student_independent_completion_verified": false,
+  "supplementary_practice_date": "2026-11-29",
+  "resources": {
+    "observed_vpc": "vpc-08f04b16c6194b389",
+    "observed_subnet": "subnet-06b62ae4620dbb088",
+    "security_group": "sg-023b02ec5e137df50",
+    "instance": "i-0a3a538bd8b1abc59",
+    "bucket": "fcaj-tpn-20261129-evidence-444301506879",
+    "table": "fcaj-tpn-20261129-evidence",
+    "queue_url": "https://sqs.us-east-1.amazonaws.com/444301506879/fcaj-tpn-20261129-evidence",
+    "queue_arn": "arn:aws:sqs:us-east-1:444301506879:fcaj-tpn-20261129-evidence",
+    "functions": [
+      "fcaj-tpn-20261129-evidence-api",
+      "fcaj-tpn-20261129-evidence-worker"
+    ],
+    "roles": [
+      "fcaj-tpn-20261129-evidence-api-role",
+      "fcaj-tpn-20261129-evidence-worker-role"
+    ],
+    "log_groups": [
+      "/aws/lambda/fcaj-tpn-20261129-evidence-api",
+      "/aws/lambda/fcaj-tpn-20261129-evidence-worker"
+    ],
+    "api_id": "qnfestd580",
+    "api_endpoint": "https://qnfestd580.execute-api.us-east-1.amazonaws.com",
+    "event_mapping": "1f5c6973-318c-4bd3-8aea-88f3fe54872e"
+  },
+  "cleanup": {
+    "api": "deleted",
+    "event_mapping": "deleted",
+    "function:fcaj-tpn-20261129-evidence-api": "deleted",
+    "function:fcaj-tpn-20261129-evidence-worker": "deleted",
+    "queue": "deleted",
+    "table": "deleted",
+    "s3_object": "deleted",
+    "bucket": "deleted",
+    "log:/aws/lambda/fcaj-tpn-20261129-evidence-api": "deleted",
+    "log:/aws/lambda/fcaj-tpn-20261129-evidence-worker": "deleted",
+    "policy:fcaj-tpn-20261129-evidence-api-role": "deleted",
+    "role:fcaj-tpn-20261129-evidence-api-role": "deleted",
+    "policy:fcaj-tpn-20261129-evidence-worker-role": "deleted",
+    "role:fcaj-tpn-20261129-evidence-worker-role": "deleted",
+    "instance": "deleted",
+    "security_group": "deleted"
+  },
+  "creation_complete_at": "2026-11-29T09:56:54.459738+00:00",
+  "order_id": "order-40260ff5",
+  "cleanup_completed_at": "2026-11-29T12:10:49.338992+00:00",
+  "cleanup_verified": {
+    "fcaj-tpn-20261129-evidence-api": true,
+    "fcaj-tpn-20261129-evidence-worker": true,
+    "DynamoDB": true,
+    "S3": true,
+    "SQS": true,
+    "HTTP API": true,
+    "fcaj-tpn-20261129-evidence-api-role": true,
+    "fcaj-tpn-20261129-evidence-worker-role": true,
+    "EC2": true,
+    "Security group": true,
+    "EBS": true,
+    "/aws/lambda/fcaj-tpn-20261129-evidence-api": true,
+    "/aws/lambda/fcaj-tpn-20261129-evidence-worker": true
+  }
+}

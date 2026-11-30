@@ -1,0 +1,23 @@
+{
+  "source": "local HTTP adapter; subset of HTTP API v2 payload",
+  "event": {
+    "version": "2.0",
+    "rawPath": "/api/notes",
+    "requestContext": {
+      "http": {
+        "method": "POST"
+      }
+    },
+    "body": "{\"noteId\": \"note-001\", \"title\": \"AWS API practice\", \"done\": false}",
+    "isBase64Encoded": false
+  },
+  "response": {
+    "statusCode": 201,
+    "headers": {
+      "content-type": "application/json",
+      "cache-control": "no-store"
+    },
+    "body": "{\"noteId\": \"note-001\", \"title\": \"AWS API practice\", \"done\": false}",
+    "isBase64Encoded": false
+  }
+}

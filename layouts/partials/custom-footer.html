@@ -1,0 +1,5 @@
+<!-- Analytics disabled for the personal report preview. -->
+{{ if .Site.Params.showVisitedLinks }}
+<script src="{{ "js/visited-links.js" | relURL }}" defer></script>
+{{ end }}
+<script src="{{ "js/report-navigation.js" | relURL }}" defer></script>

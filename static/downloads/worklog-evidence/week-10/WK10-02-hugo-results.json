@@ -1,0 +1,28 @@
+{
+  "actual_execution_utc": "2026-11-29T09:06:00.480305+00:00",
+  "operator": "assistant",
+  "hugo_version": "0.134.3 extended",
+  "static_build_exit_code": 0,
+  "pages": [
+    {
+      "lang": "vi",
+      "generated": true,
+      "main_sections": 3,
+      "result_sections": 6,
+      "diagrams": 2
+    },
+    {
+      "lang": "en",
+      "generated": true,
+      "main_sections": 3,
+      "result_sections": 6,
+      "diagrams": 2
+    }
+  ],
+  "preview_local_urls_checked": 277,
+  "broken_local_urls": 0,
+  "language_switch_vi_en_vi": true,
+  "mobile_width": 390,
+  "mobile_horizontal_overflow": false,
+  "cloud_deployment": false
+}

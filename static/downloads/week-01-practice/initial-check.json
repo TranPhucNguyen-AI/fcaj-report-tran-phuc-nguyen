@@ -1,0 +1,18 @@
+{
+  "observed_at_utc": "2026-11-27T10:02:55.681Z",
+  "local_date": "2026-11-27",
+  "observer": "assistant using authenticated Console session",
+  "mode": "read-only",
+  "root_mfa_observed": true,
+  "root_no_active_access_keys_observed": true,
+  "iam_scope_display": "Global",
+  "iam_user_count_display": 0,
+  "free_tier_offers_in_use_display": 5,
+  "free_tier_offers_at_or_above_limit_display": 0,
+  "total_bill_zero_verified": false,
+  "current_sign_in_identity_verified": false,
+  "student_independent_completion_verified": false,
+  "configuration_changed": false,
+  "resources_created": false,
+  "historical_week_1_completion_verified": false
+}

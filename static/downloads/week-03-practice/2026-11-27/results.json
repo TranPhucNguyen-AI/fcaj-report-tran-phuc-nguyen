@@ -1,0 +1,189 @@
+{
+  "observed_at_utc": "2026-11-27T14:25:50.710785+00:00",
+  "practice_date": "2026-11-27",
+  "operator": "assistant",
+  "scheduled_week": {
+    "start": "2026-10-05",
+    "end": "2026-10-11"
+  },
+  "historical_completion_verified": false,
+  "student_independent_completion_verified": false,
+  "network_models": {
+    "scope": "Local educational calculations/models only; no AWS network, firewall or packet enforcement",
+    "cidr": {
+      "vpc": "10.30.0.0/16",
+      "public_example": "10.30.1.0/24",
+      "private_example": "10.30.2.0/24",
+      "ipv4_addresses_per_24": 256,
+      "standard_aws_reserved_count": 5,
+      "standard_aws_assignable_per_24": 251,
+      "cases": [
+        {
+          "name": "public subnet inside VPC",
+          "passed": true
+        },
+        {
+          "name": "private subnet inside VPC",
+          "passed": true
+        },
+        {
+          "name": "subnets do not overlap",
+          "passed": true
+        },
+        {
+          "name": "overlapping candidate detected",
+          "passed": true
+        },
+        {
+          "name": "outside candidate rejected",
+          "passed": true
+        }
+      ]
+    },
+    "routes": {
+      "tables": {
+        "public-example": [
+          [
+            "10.30.0.0/16",
+            "local"
+          ],
+          [
+            "0.0.0.0/0",
+            "illustrative-internet-gateway"
+          ]
+        ],
+        "private-example": [
+          [
+            "10.30.0.0/16",
+            "local"
+          ]
+        ]
+      },
+      "selection": "IPv4 longest prefix match for these static examples only",
+      "cases": [
+        {
+          "table": "public-example",
+          "destination": "10.30.2.10",
+          "expected_target": "local",
+          "actual_target": "local",
+          "passed": true
+        },
+        {
+          "table": "public-example",
+          "destination": "198.51.100.20",
+          "expected_target": "illustrative-internet-gateway",
+          "actual_target": "illustrative-internet-gateway",
+          "passed": true
+        },
+        {
+          "table": "private-example",
+          "destination": "198.51.100.20",
+          "expected_target": null,
+          "actual_target": null,
+          "passed": true
+        }
+      ]
+    },
+    "inbound_rule_model": {
+      "rules": [
+        {
+          "protocol": "tcp",
+          "port": 80,
+          "source": "0.0.0.0/0"
+        },
+        {
+          "protocol": "tcp",
+          "port": 22,
+          "source": "203.0.113.10/32"
+        }
+      ],
+      "limitations": "Not a full security-group evaluator; no statefulness, return traffic, NACL or host-firewall evaluation",
+      "cases": [
+        {
+          "source": "198.51.100.20",
+          "protocol": "tcp",
+          "port": 80,
+          "expected_allowed": true,
+          "model_allowed": true,
+          "passed": true
+        },
+        {
+          "source": "203.0.113.10",
+          "protocol": "tcp",
+          "port": 22,
+          "expected_allowed": true,
+          "model_allowed": true,
+          "passed": true
+        },
+        {
+          "source": "203.0.113.20",
+          "protocol": "tcp",
+          "port": 22,
+          "expected_allowed": false,
+          "model_allowed": false,
+          "passed": true
+        },
+        {
+          "source": "198.51.100.20",
+          "protocol": "tcp",
+          "port": 3306,
+          "expected_allowed": false,
+          "model_allowed": false,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "http": {
+    "bind": "127.0.0.1",
+    "frontend_port": 61361,
+    "backend_port": 61360,
+    "cases": [
+      {
+        "name": "frontend page",
+        "path": "/",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "page_title_verified": true
+      },
+      {
+        "name": "proxy to healthy backend",
+        "path": "/api/health",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "response": {
+          "service": "week3-backend",
+          "status": "ok"
+        }
+      },
+      {
+        "name": "missing frontend route",
+        "path": "/missing",
+        "expected_status": 404,
+        "actual_status": 404,
+        "passed": true,
+        "response": {
+          "error": "not found"
+        }
+      },
+      {
+        "name": "proxy when backend stopped",
+        "path": "/api/health",
+        "expected_status": 502,
+        "actual_status": 502,
+        "passed": true,
+        "response": {
+          "error": "backend unavailable"
+        }
+      }
+    ],
+    "frontend_stopped": true,
+    "backend_stopped": true,
+    "both_ports_closed": true
+  },
+  "cloud_resources_created": [],
+  "aws_security_groups_changed": false,
+  "os_firewall_changed": false
+}

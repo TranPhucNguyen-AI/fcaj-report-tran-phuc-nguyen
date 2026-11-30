@@ -1,0 +1,96 @@
+[
+  {
+    "name": "liveness",
+    "expected": 200,
+    "actual": 200,
+    "requestId": "a6e5199a-1215-407a-8144-2229daed621d",
+    "body": {
+      "status": "alive"
+    }
+  },
+  {
+    "name": "no-token",
+    "expected": 401,
+    "actual": 401,
+    "requestId": "0a0769ad-cbe1-4ab4-bc65-67f4274b3cdd",
+    "body": {
+      "error": "unauthorized"
+    }
+  },
+  {
+    "name": "malformed-json",
+    "expected": 400,
+    "actual": 400,
+    "requestId": "be194844-7217-44ba-9399-aa101f93bd25",
+    "body": {
+      "error": "invalid JSON or title"
+    }
+  },
+  {
+    "name": "create-note",
+    "expected": 201,
+    "actual": 201,
+    "requestId": "f389ea20-2cf5-4cc1-b2f3-2a1beb62e936",
+    "body": {
+      "saved": true
+    }
+  },
+  {
+    "name": "read-note",
+    "expected": 200,
+    "actual": 200,
+    "requestId": "9f614a81-b4a0-4f9f-9284-ad798e36aeb1",
+    "body": {
+      "items": [
+        {
+          "title": "PRIVATE_SAMPLE_NOT_FOR_LOGS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "unknown-route",
+    "expected": 404,
+    "actual": 404,
+    "requestId": "58b0a63b-31e2-4231-a0c5-bb6f059a69a3",
+    "body": {
+      "error": "route not found"
+    }
+  },
+  {
+    "name": "storage-fault",
+    "expected": 503,
+    "actual": 503,
+    "requestId": "7ee95e3d-cb37-4e6e-a0f2-6554b6306e2d",
+    "body": {
+      "error": "storage unavailable"
+    }
+  },
+  {
+    "name": "readiness-during-fault",
+    "expected": 503,
+    "actual": 503,
+    "requestId": "7cb94203-528b-4a7a-a2cb-80a73503229e",
+    "body": {
+      "ready": false
+    }
+  },
+  {
+    "name": "liveness-during-fault",
+    "expected": 200,
+    "actual": 200,
+    "requestId": "0a7310d1-db41-4fc6-a2cf-0147a3b45779",
+    "body": {
+      "status": "alive"
+    }
+  },
+  {
+    "name": "readiness-recovered",
+    "expected": 200,
+    "actual": 200,
+    "requestId": "0c2d8cde-129b-4d26-ac05-e0410a44604a",
+    "body": {
+      "ready": true
+    }
+  }
+]

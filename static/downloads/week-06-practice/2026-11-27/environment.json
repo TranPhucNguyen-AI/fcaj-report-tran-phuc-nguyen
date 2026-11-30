@@ -1,0 +1,14 @@
+{
+  "download_url": "https://d1ni2b6xgvw0s0.cloudfront.net/v3.x/dynamodb_local_latest.zip",
+  "sha256": "5b0d17dd3b4e929db64a9f624a3f96eaf0961e3cf4acece00091656aec5fc7ed",
+  "checksum_verified_before_extract": true,
+  "dynamodb_local_version": "3.3.1",
+  "java": "OpenJDK 17.0.19 Temurin",
+  "python": "3.12",
+  "boto3": "1.44.12",
+  "credentials": "explicit dummy credentials scoped to the loopback SDK client; no AWS login/profile changes",
+  "telemetry_disabled": true,
+  "in_memory": true,
+  "first_run_issue": "SDK ConnectTimeoutError while Java was still starting. Startup wait now handles connection/read timeouts with a bounded retry loop. Full 16-case run passed afterwards.",
+  "browser_note": "Browser favicon request returned 404; unrelated to API tests. Notes create, read and update succeeded."
+}

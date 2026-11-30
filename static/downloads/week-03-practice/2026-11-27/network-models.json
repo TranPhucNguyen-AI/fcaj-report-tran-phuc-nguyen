@@ -1,0 +1,126 @@
+{
+  "scope": "Local educational calculations/models only; no AWS network, firewall or packet enforcement",
+  "cidr": {
+    "vpc": "10.30.0.0/16",
+    "public_example": "10.30.1.0/24",
+    "private_example": "10.30.2.0/24",
+    "ipv4_addresses_per_24": 256,
+    "standard_aws_reserved_count": 5,
+    "standard_aws_assignable_per_24": 251,
+    "cases": [
+      {
+        "name": "public subnet inside VPC",
+        "passed": true
+      },
+      {
+        "name": "private subnet inside VPC",
+        "passed": true
+      },
+      {
+        "name": "subnets do not overlap",
+        "passed": true
+      },
+      {
+        "name": "overlapping candidate detected",
+        "passed": true
+      },
+      {
+        "name": "outside candidate rejected",
+        "passed": true
+      }
+    ]
+  },
+  "routes": {
+    "tables": {
+      "public-example": [
+        [
+          "10.30.0.0/16",
+          "local"
+        ],
+        [
+          "0.0.0.0/0",
+          "illustrative-internet-gateway"
+        ]
+      ],
+      "private-example": [
+        [
+          "10.30.0.0/16",
+          "local"
+        ]
+      ]
+    },
+    "selection": "IPv4 longest prefix match for these static examples only",
+    "cases": [
+      {
+        "table": "public-example",
+        "destination": "10.30.2.10",
+        "expected_target": "local",
+        "actual_target": "local",
+        "passed": true
+      },
+      {
+        "table": "public-example",
+        "destination": "198.51.100.20",
+        "expected_target": "illustrative-internet-gateway",
+        "actual_target": "illustrative-internet-gateway",
+        "passed": true
+      },
+      {
+        "table": "private-example",
+        "destination": "198.51.100.20",
+        "expected_target": null,
+        "actual_target": null,
+        "passed": true
+      }
+    ]
+  },
+  "inbound_rule_model": {
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": 80,
+        "source": "0.0.0.0/0"
+      },
+      {
+        "protocol": "tcp",
+        "port": 22,
+        "source": "203.0.113.10/32"
+      }
+    ],
+    "limitations": "Not a full security-group evaluator; no statefulness, return traffic, NACL or host-firewall evaluation",
+    "cases": [
+      {
+        "source": "198.51.100.20",
+        "protocol": "tcp",
+        "port": 80,
+        "expected_allowed": true,
+        "model_allowed": true,
+        "passed": true
+      },
+      {
+        "source": "203.0.113.10",
+        "protocol": "tcp",
+        "port": 22,
+        "expected_allowed": true,
+        "model_allowed": true,
+        "passed": true
+      },
+      {
+        "source": "203.0.113.20",
+        "protocol": "tcp",
+        "port": 22,
+        "expected_allowed": false,
+        "model_allowed": false,
+        "passed": true
+      },
+      {
+        "source": "198.51.100.20",
+        "protocol": "tcp",
+        "port": 3306,
+        "expected_allowed": false,
+        "model_allowed": false,
+        "passed": true
+      }
+    ]
+  }
+}

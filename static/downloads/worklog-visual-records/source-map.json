@@ -1,0 +1,108 @@
+[
+  {
+    "week": 1,
+    "sources": [
+      {
+        "path": "static/downloads/week-01-checks/2026-11-27/git-cli-output.txt",
+        "sha256": "6b34b6f01e25911aae4784138459da3abc77242209e34c8172159407d36a52a6"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 2,
+    "sources": [
+      {
+        "path": "static/downloads/week-02-practice/2026-11-27/shell-output.txt",
+        "sha256": "39a46ea9abdadb2ea71ede547ffe2f9a9db9ba53b3175b5645f2295605f5e37a"
+      },
+      {
+        "path": "static/downloads/week-02-practice/2026-11-27/results.json",
+        "sha256": "41cb320078709271b511c56b21717c9d1f828f961bba6be09f2572f8fb553053"
+      },
+      {
+        "path": "static/downloads/week-02-practice/2026-11-27/ssh-client-check.txt",
+        "sha256": "8fefa819ea77b0015da59f7806d65f07c1cacd528eec0f8441f16a1d2afbf72b"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 3,
+    "sources": [
+      {
+        "path": "static/downloads/week-03-practice/2026-11-27/summary.txt",
+        "sha256": "d83f17c489a7f5e7dfe397bcb30f5e748c85d9a96eae040964d9c16cddd71011"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 4,
+    "sources": [
+      {
+        "path": "static/downloads/week-04-practice/2026-11-27/verification-output.txt",
+        "sha256": "03f924984275c96f165c83ee721e2117acd5c3a73851e14841e99c6cb9224f47"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 5,
+    "sources": [
+      {
+        "path": "static/downloads/week-05-practice/2026-11-27/summary.txt",
+        "sha256": "ad7c6b02f29d999bfe4395211257722a9be02877a66f199f290d59dd76d170f7"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 6,
+    "sources": [
+      {
+        "path": "static/downloads/week-06-practice/2026-11-27/summary.txt",
+        "sha256": "dfafc6be948752dcf83185629c959db7033da0605ec78bacf76126bae0a6d943"
+      },
+      {
+        "path": "static/downloads/week-06-practice/2026-11-27/results.json",
+        "sha256": "bb5d7c70a6e4a522a6c9a61eeab598b259d097dd676524c81eb3d1943d87ea60"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 8,
+    "sources": [
+      {
+        "path": "static/downloads/week-08-project/source-review.json",
+        "sha256": "2ca158205316a42bf074708e3cc3ba077f36337b63abf8bd48977dbce668d7e3"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 9,
+    "sources": [
+      {
+        "path": "submission/week-09-review/database/test-output.txt",
+        "sha256": "4a8c6ffa9d65e95011daa0d9997d0b8283339b0b3c13a2aa493ed2c3ce4151f6"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  },
+  {
+    "week": 10,
+    "sources": [
+      {
+        "path": "submission/week-10-review/messaging-test-output.txt",
+        "sha256": "419cbf464f88b230a5b9e531d9bbd5d53150c88a23e7f43ad11c9f497eda86c3"
+      },
+      {
+        "path": "submission/week-10-review/hugo-results.json",
+        "sha256": "cbc2c3b341e15ec84514134fcdb3d94442df1d59741e65dc45f95155e6e1b7af"
+      }
+    ],
+    "presentation": "Selected source output excerpts; chronology metadata retained in originals; no Console screenshot edited"
+  }
+]

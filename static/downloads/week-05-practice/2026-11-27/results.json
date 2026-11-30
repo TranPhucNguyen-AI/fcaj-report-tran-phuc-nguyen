@@ -1,0 +1,149 @@
+{
+  "observed_at_utc": "2026-11-27T15:02:20.280966+00:00",
+  "practice_date": "2026-11-27",
+  "operator": "assistant",
+  "scheduled_week": {
+    "start": "2026-10-19",
+    "end": "2026-10-25"
+  },
+  "historical_completion_verified": false,
+  "student_independent_completion_verified": false,
+  "scope": "Three localhost processes; educational HTTP cache, not AWS CloudFront/OAC",
+  "cache_key_scope": "Path only; not a complete HTTP/CDN cache implementation",
+  "ttl_seconds": 2,
+  "cases": [
+    {
+      "name": "HTTP redirects to HTTPS",
+      "passed": true,
+      "observed": {
+        "status": 301,
+        "location": "https://127.0.0.1:55458/index.html"
+      }
+    },
+    {
+      "name": "first page request is MISS",
+      "passed": true,
+      "observed": {
+        "status": 200,
+        "cache": "MISS",
+        "cache_control": "public, max-age=2",
+        "body": {
+          "page_title_verified": true
+        }
+      }
+    },
+    {
+      "name": "second page request is HIT without another origin read",
+      "passed": true,
+      "observed": {
+        "status": 200,
+        "cache": "HIT",
+        "cache_control": "public, max-age=2",
+        "body": {
+          "page_title_verified": true
+        }
+      }
+    },
+    {
+      "name": "initial version comes from origin",
+      "passed": true,
+      "observed": {
+        "status": 200,
+        "cache": "MISS",
+        "cache_control": "public, max-age=2",
+        "body": {
+          "version": 1
+        }
+      }
+    },
+    {
+      "name": "cached version remains before TTL",
+      "passed": true,
+      "observed": {
+        "status": 200,
+        "cache": "HIT",
+        "cache_control": "public, max-age=2",
+        "body": {
+          "version": 1
+        }
+      }
+    },
+    {
+      "name": "expired TTL refreshes version",
+      "passed": true,
+      "observed": {
+        "status": 200,
+        "cache": "MISS",
+        "cache_control": "public, max-age=2",
+        "body": {
+          "version": 2
+        }
+      }
+    },
+    {
+      "name": "local invalidation refreshes version",
+      "passed": true,
+      "observed": {
+        "status": 200,
+        "cache": "MISS",
+        "cache_control": "public, max-age=2",
+        "body": {
+          "version": 3
+        }
+      }
+    },
+    {
+      "name": "no-store bypasses cache twice",
+      "passed": true,
+      "observed": {
+        "first": {
+          "status": 200,
+          "cache": "BYPASS",
+          "cache_control": "no-store",
+          "body": {
+            "request_number": 5
+          }
+        },
+        "second": {
+          "status": 200,
+          "cache": "BYPASS",
+          "cache_control": "no-store",
+          "body": {
+            "request_number": 6
+          }
+        }
+      }
+    },
+    {
+      "name": "missing object is 404 and bypassed",
+      "passed": true,
+      "observed": {
+        "status": 404,
+        "cache": "BYPASS",
+        "cache_control": "no-store",
+        "body": {
+          "error": "not found"
+        }
+      }
+    },
+    {
+      "name": "TLS certificate and hostname verified",
+      "passed": true,
+      "observed": {
+        "certificate_verification": true,
+        "hostname_verification": true,
+        "protocols": [
+          "TLSv1.3"
+        ]
+      }
+    }
+  ],
+  "origin_requests_total": 7,
+  "all_test_ports_closed": true,
+  "temporary_private_key_removed": true,
+  "system_trust_store_changed": false,
+  "cloudfront_distribution_created": false,
+  "oac_created": false,
+  "s3_objects_uploaded": false,
+  "new_cloud_resources_created": []
+}

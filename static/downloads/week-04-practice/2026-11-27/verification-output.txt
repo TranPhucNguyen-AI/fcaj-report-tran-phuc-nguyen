@@ -1,0 +1,21 @@
+Week 4 local verification of an existing S3 lab
+Actual check date: 2026-11-27
+Operator: assistant
+Original cloud lab date: 2026-11-27
+This script does not re-upload or contact AWS.
+Original bytes: 124
+Downloaded bytes: 124
+Original SHA-256: 7279ae14b7869e87a237ad90dba1ca377f6930ebadbe29251f5bb56847dfad78
+Downloaded SHA-256: 7279ae14b7869e87a237ad90dba1ca377f6930ebadbe29251f5bb56847dfad78
+Changed-copy SHA-256: 9d057d69a4d63eb6cd437d858721e34de2c1b1c0008428f161d73bb5bcdbac21
+
+PASS: original size matches saved S3 record
+PASS: original and downloaded bytes match
+PASS: original SHA-256 matches saved S3 record
+PASS: downloaded SHA-256 matches saved S3 record
+PASS: published sample matches captured original
+PASS: changed local copy is detected by byte/hash comparison
+PASS: key encoding roundtrip: notes/hello-s3.txt
+PASS: key encoding roundtrip: images/sale banner.png
+PASS: key encoding roundtrip: assets/css/style.css
+PASS: case-sensitive key distinction

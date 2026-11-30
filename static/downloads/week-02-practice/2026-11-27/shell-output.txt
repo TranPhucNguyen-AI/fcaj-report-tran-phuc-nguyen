@@ -1,0 +1,11 @@
+Shell environment: MINGW64_NT-10.0-26300
+Working directory: [lab-directory]
+File contents:
+Week 2 shell practice
+HTTP server basics
+Search result:
+2:HTTP server basics
+Line count: 2
+Files:
+intro.txt
+renamed.txt

@@ -1,0 +1,11 @@
+test_enqueue_uncertain_recovers_same_order (test_app.BackendTests.test_enqueue_uncertain_recovers_same_order) ... ok
+test_ack_timeout_then_recovery_decrements_once_with_stock_remaining (test_app.BackendTests.test_ack_timeout_then_recovery_decrements_once_with_stock_remaining) ... ok
+test_active_lease_and_attempt_limit_prevent_resend (test_app.BackendTests.test_active_lease_and_attempt_limit_prevent_resend) ... ok
+test_validation_and_poison_message (test_app.BackendTests.test_validation_and_poison_message) ... worker_retry messageId=bad type=ValueError
+ok
+test_100_orders_and_duplicate_worker (test_app.BackendTests.test_100_orders_and_duplicate_worker) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.350s
+
+OK

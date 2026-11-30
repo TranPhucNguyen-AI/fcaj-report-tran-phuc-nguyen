@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-11-29T09:55:54.958056+00:00",
+  "remaining_credits": {
+    "amount": 199.99,
+    "unit": "USD"
+  },
+  "eligible_services_observed": true,
+  "limit": "One t3.micro, max 15 minutes; one small S3 object; 1 DynamoDB on-demand table; 2 Lambda functions; <=20 HTTP test calls; one SQS queue; small logs. No paid subscription, NAT, EIP or load balancer.",
+  "billing_finalized": false
+}

@@ -1,0 +1,35 @@
+baseURL = "http://localhost:1314/"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+relativeURLs = true
+canonifyURLs = false
+theme = "hugo-theme-learn"
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+[params]
+themeVariant = "workshop"
+author = "Trần Phúc Nguyên"
+description = "Báo cáo thực tập FCAJ — bản nháp cá nhân"
+showVisitedLinks = true
+disableBreadcrumb = false
+disableNextPrev = false
+disableInlineCopyToClipBoard = true
+[languages.vi]
+title = "Trần Phúc Nguyên · Báo cáo thực tập"
+languageName = "Tiếng Việt"
+weight = 1
+[languages.en]
+title = "Trần Phúc Nguyên · Internship Report"
+languageName = "English"
+weight = 2
+[markup.goldmark.renderer]
+unsafe = true
+
+[[languages.vi.menu.shortcuts]]
+name = "AWS Study Group"
+url = "https://awsstudygroup.com/"
+weight = 1
+[[languages.en.menu.shortcuts]]
+name = "AWS Study Group"
+url = "https://awsstudygroup.com/"
+weight = 1

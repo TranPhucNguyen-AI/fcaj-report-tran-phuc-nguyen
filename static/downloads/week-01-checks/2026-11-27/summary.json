@@ -1,0 +1,27 @@
+{
+  "practice_date": "2026-11-27",
+  "operator": "assistant",
+  "tasks": [
+    {
+      "id": "WK01-CHECK-CONSOLE",
+      "task": "Console, Region and root MFA inspection",
+      "status": "verified",
+      "evidence": "console-observations.json"
+    },
+    {
+      "id": "WK01-CHECK-CLI",
+      "task": "Git/CLI versions and isolated config readback",
+      "status": "verified",
+      "evidence": "local-checks.json"
+    },
+    {
+      "id": "WK01-CHECK-CONCEPTS",
+      "task": "Prepare sourced explanation and record student question",
+      "status": "notes prepared; student understanding not assessed",
+      "student_question": "Difference between root, IAM user and IAM role",
+      "evidence": "concept-notes.vi.md"
+    }
+  ],
+  "student_independent_completion_verified": false,
+  "historical_september_completion_verified": false
+}

@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-11-29T09:57:06.252804+00:00",
+  "operator": "assistant at user request",
+  "account": "444301506879",
+  "region": "us-east-1",
+  "checks": [
+    {
+      "name": "HTTP API signed GET /product",
+      "status": 200,
+      "body": {
+        "id": "product-001",
+        "name": "Flash sale practice product",
+        "stock": "10"
+      }
+    },
+    {
+      "name": "HTTP API POST /order -> DynamoDB PENDING + SQS",
+      "status": 202,
+      "body": {
+        "id": "order-40260ff5",
+        "productId": "product-001",
+        "quantity": 1,
+        "status": "PENDING"
+      }
+    },
+    {
+      "name": "SQS event mapping -> Lambda worker -> DynamoDB transaction",
+      "order": {
+        "quantity": "1",
+        "id": "order-40260ff5",
+        "productId": "product-001",
+        "status": "CONFIRMED"
+      },
+      "product_after": {
+        "name": "Flash sale practice product",
+        "id": "product-001",
+        "stock": "9"
+      }
+    },
+    {
+      "name": "Direct Lambda invoke",
+      "result": {
+        "statusCode": 200,
+        "headers": {
+          "content-type": "application/json"
+        },
+        "body": "{\"name\": \"Flash sale practice product\", \"id\": \"product-001\", \"stock\": \"9\"}"
+      }
+    }
+  ],
+  "completed_at": "2026-11-29T09:57:29.725292+00:00"
+}

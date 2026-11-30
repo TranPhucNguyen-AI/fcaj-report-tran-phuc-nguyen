@@ -1,0 +1,8 @@
+scheduled_date,task,verification,evidence,actual_execution_date,operator
+2026-11-02,Check AWS CLI identity,STS account matches 444301506879,identity.json,2026-11-29,assistant
+2026-11-03,Test scoped example permissions,Read/write allowed only in practice prefix; deletion denied,iam-results.json,2026-11-29,assistant
+2026-11-04,Validate environment configuration,Reject missing token and unsupported environment,results.json,2026-11-29,assistant
+2026-11-05,Run API and JSON logging,HTTP cases and request IDs agree,http-responses.json and access.jsonl,2026-11-29,assistant
+2026-11-06,Inject and investigate local storage fault,503 logged; readiness fails; liveness stays up,metrics.json,2026-11-29,assistant
+2026-11-07,Recover and clean up,Readiness recovers; local port closed; data cleared,results.json,2026-11-29,assistant
+2026-11-08,Review scope and prepare Week 8,Distinguish AWS simulator from local API and cloud deployment,README.md,2026-11-29,assistant

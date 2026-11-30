@@ -1,0 +1,11 @@
+test_replay_conflict_and_token (test_app.BackendTests.test_replay_conflict_and_token) ... ok
+test_allowed_multi_quantity_order_decrements_stock_atomically (test_app.BackendTests.test_allowed_multi_quantity_order_decrements_stock_atomically) ... ok
+test_admin_product_stock_delta_is_atomic_and_cannot_go_negative (test_app.BackendTests.test_admin_product_stock_delta_is_atomic_and_cannot_go_negative) ... ok
+test_transaction_conflict_retries_without_false_out_of_stock (test_app.BackendTests.test_transaction_conflict_retries_without_false_out_of_stock) ... worker_retry messageId=retry type=ClientError
+ok
+test_campaign_api_create_patch_and_read (test_app.BackendTests.test_campaign_api_create_patch_and_read) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.388s
+
+OK

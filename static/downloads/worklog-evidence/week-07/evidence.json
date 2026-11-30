@@ -1,0 +1,166 @@
+{
+  "week": 7,
+  "entries": [
+    {
+      "id": "WK07-01",
+      "week": 7,
+      "activity": {
+        "vi": "IAM Policy Simulator",
+        "en": "IAM Policy Simulator"
+      },
+      "result": {
+        "vi": "Sáu tình huống simulator đạt; policy không được gắn vào danh tính.",
+        "en": "Six simulator cases passed; the policy was not attached."
+      },
+      "kind": "aws_policy_simulation",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/iam-results.json",
+          "filename": "iam-results.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/iam-results.json",
+          "sha256": "6767c8fbb8228c89ef9b11052fc2a92ec707d57033d2024a5ce2caf086f85899",
+          "bytes": 1350,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/exercise-policy.json",
+          "filename": "exercise-policy.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/exercise-policy.json",
+          "sha256": "51c822c95f783bbedceaff3c30c22596593f76d6ae4cff66d3efec8b414b89c7",
+          "bytes": 460,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK07-02",
+      "week": 7,
+      "activity": {
+        "vi": "Log, request ID và phục hồi",
+        "en": "Logs, request IDs and recovery"
+      },
+      "result": {
+        "vi": "20 kiểm tra local đạt; có log JSON, số lỗi có chủ đích và cleanup.",
+        "en": "Twenty local checks passed; JSON logs, deliberate-fault counts and cleanup recorded."
+      },
+      "kind": "local_operations_test",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/results.json",
+          "sha256": "f8ed06ffe7a5646466a434d2d7e2dd9b421053a3bc060d87b975354740b1f236",
+          "bytes": 4768,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/access.jsonl",
+          "filename": "access.jsonl",
+          "source": "static/downloads/week-07-practice/2026-11-29/access.jsonl",
+          "sha256": "8bbf54b0c1cd101e339eee0f37aee7dfe550e05e4e0630cb0329a3b29b9a1bf6",
+          "bytes": 2410,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/metrics.json",
+          "filename": "metrics.json",
+          "source": "static/downloads/week-07-practice/2026-11-29/metrics.json",
+          "sha256": "89799c424e70883f8352828f4c558e75a2ab19b79cee97dd11a5238e6550b89a",
+          "bytes": 346,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK07-03",
+      "week": 7,
+      "activity": {
+        "vi": "Bảng kết quả thực hành",
+        "en": "Practice result summary"
+      },
+      "result": {
+        "vi": "Có bảng và ảnh chụp kết quả đã chạy.",
+        "en": "Rendered result table and screenshot retained."
+      },
+      "kind": "result_summary",
+      "captured_date": "2026-11-29",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-07-practice/2026-11-29/summary.html",
+          "filename": "summary.html",
+          "source": "static/downloads/week-07-practice/2026-11-29/summary.html",
+          "sha256": "d332d310f5c1bc68f0e434473781372e1cc0479d8ab9bbfcd59328ea2be9e4c2",
+          "bytes": 3930,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-07-practice/operations-results.png",
+          "filename": "operations-results.png",
+          "source": "static/images/week-07-practice/operations-results.png",
+          "sha256": "02f4eb6b062426e1e021e7847fd9ed1020db7491f34bf60f5677588859f450c7",
+          "bytes": 135470,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK07-AWS-20261129",
+      "week": 7,
+      "activity": {
+        "vi": "Kiểm tra execution role và CloudWatch Logs",
+        "en": "Inspect execution role and CloudWatch Logs"
+      },
+      "result": {
+        "vi": "Đã tạo execution role riêng cho Lambda API, gắn inline policy PracticeOnly và giới hạn ARN vào tài nguyên của bài. Sau khi worker xử lý đơn, mở log stream trên CloudWatch để đối chiếu orderId và request ID. Log ghi nhận order-40260ff5 có trạng thái CONFIRMED. Qua bước này, em phân biệt được quyền cho hàm hoạt động với log dùng để theo dõi kết quả xử lý.",
+        "en": "Created a separate Lambda API execution role with the PracticeOnly inline policy scoped to lab resource ARNs. After the worker processed the order, opened its CloudWatch log stream to inspect the order ID and request ID. The log records order-40260ff5 as CONFIRMED. This distinguishes execution permissions from operational evidence."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week07-iam-role-policy.png",
+          "filename": "week07-iam-role-policy.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week07-iam-role-policy.png",
+          "sha256": "7cb8f2bc50d20678162111e841cc29b065d41793dbb809833ac9437101ce79a5",
+          "bytes": 136497,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "filename": "week07-cloudwatch-worker-log.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week07-cloudwatch-worker-log.png",
+          "sha256": "3744105e129cbc03cb09086c0ed3cc2350b694288c9582f27ea075c7e93cb721",
+          "bytes": 130130,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}

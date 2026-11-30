@@ -1,0 +1,101 @@
+{
+  "observed_at_utc": "2026-11-27T14:04:33.508055+00:00",
+  "practice_date": "2026-11-27",
+  "operator": "assistant",
+  "scheduled_week": {
+    "start": "2026-09-28",
+    "end": "2026-10-04"
+  },
+  "historical_completion_verified": false,
+  "student_independent_completion_verified": false,
+  "shell": {
+    "environment": "Git Bash / MSYS on Windows, not a Linux VM",
+    "exit_code": 0,
+    "commands": [
+      "uname",
+      "pwd",
+      "mkdir",
+      "printf",
+      "cat",
+      "cp",
+      "mv",
+      "grep",
+      "wc",
+      "cmp",
+      "ls"
+    ],
+    "line_count_verified": 2,
+    "copied_and_renamed_content_matches": true,
+    "file_sha256": "3b720962cbcc5345b0275197e54237c1fc20392133548f8550c255f37f76dac6"
+  },
+  "http": {
+    "runtime": "Python standard-library http.server",
+    "bind": "127.0.0.1",
+    "port_during_test": 49276,
+    "cases": [
+      {
+        "method": "GET",
+        "path": "/index.html",
+        "expected_status": 200,
+        "actual_status": 200,
+        "content_type": "text/html",
+        "content_length_header": "1659",
+        "body_bytes": 1659,
+        "passed": true,
+        "body_matches_source": true,
+        "sha256": "1818ba5b69c949c7506573617624a72749160e57f4d3bcae81bda1b157a40e58"
+      },
+      {
+        "method": "HEAD",
+        "path": "/index.html",
+        "expected_status": 200,
+        "actual_status": 200,
+        "content_type": "text/html",
+        "content_length_header": "1659",
+        "body_bytes": 0,
+        "passed": true
+      },
+      {
+        "method": "GET",
+        "path": "/missing-page.html",
+        "expected_status": 404,
+        "actual_status": 404,
+        "content_type": "text/html;charset=utf-8",
+        "content_length_header": "335",
+        "body_bytes": 335,
+        "passed": true
+      }
+    ],
+    "server_stopped": true,
+    "port_closed_after_test": true,
+    "production_server": false
+  },
+  "ssh": {
+    "version": "OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2",
+    "config_check_exit_code": 0,
+    "example_host": "203.0.113.10",
+    "port": 22,
+    "network_connection_attempted": false,
+    "ec2_connection_verified": false
+  },
+  "ec2": {
+    "input_skeleton_generated_offline": true,
+    "authenticated_api_calls": false,
+    "instance_launched": false,
+    "ebs_attached": false
+  },
+  "cloud_resources_created": [],
+  "browser_preview": {
+    "url_during_capture": "http://127.0.0.1:56816/",
+    "title": "Week 2 HTTP Lab",
+    "screenshot": "/images/week-02-practice/http-demo.png",
+    "temporary_server_stopped": true
+  },
+  "environment_probe": {
+    "docker_linux_engine": "not reachable during initial check",
+    "wsl_distributions_observed": [
+      "docker-desktop"
+    ],
+    "lab_environment_chosen": "Git Bash / MSYS on Windows; no native Linux server claim"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "week": 4,
+  "entries": [
+    {
+      "id": "WK04-01",
+      "week": 4,
+      "activity": {
+        "vi": "Upload, download và truy cập riêng tư S3",
+        "en": "S3 upload/download and private access"
+      },
+      "result": {
+        "vi": "File 124 byte, hash khớp, GET không xác thực trả 403; có ảnh upload và mã hóa.",
+        "en": "124-byte file matched its hash; anonymous GET returned 403; upload/encryption screenshots retained."
+      },
+      "kind": "aws_s3_lab",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/labs/2026-11-27-s3/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/labs/2026-11-27-s3/results.json",
+          "sha256": "0d0ec68ed96b6575ba441a78b45d5cbc4c8d6e5b16613c25d03d7b9360fe2eda",
+          "bytes": 1164,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/labs/2026-11-27-s3/01-upload-success.png",
+          "filename": "01-upload-success.png",
+          "source": "static/images/labs/2026-11-27-s3/01-upload-success.png",
+          "sha256": "1b751eca94499bb29cca20079bbcad55a9cbf25e9ee6d627b72475b2e6848d2d",
+          "bytes": 46196,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/labs/2026-11-27-s3/02-object-encryption.png",
+          "filename": "02-object-encryption.png",
+          "source": "static/images/labs/2026-11-27-s3/02-object-encryption.png",
+          "sha256": "a7c6ef236323fd93f1859951b4ee25542d814f19ce2e2142c072f1d2ff588ca1",
+          "bytes": 17189,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/images/worklog-results/week-04-outputs.png",
+          "filename": "week-04-outputs.png",
+          "source": "static/images/worklog-results/week-04-outputs.png",
+          "sha256": "b8b1c22ed585cc0c27eb5ce9af3e974d1fff4c1aa058c4995e77ccee5492c339",
+          "bytes": 60705,
+          "kind": "source_output_excerpt_screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK04-02",
+      "week": 4,
+      "activity": {
+        "vi": "Kiểm tra file và object key",
+        "en": "File integrity and object keys"
+      },
+      "result": {
+        "vi": "10 kiểm tra bổ sung trên máy đạt.",
+        "en": "Ten supplementary local checks passed."
+      },
+      "kind": "local_verification",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/downloads/week-04-practice/2026-11-27/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/week-04-practice/2026-11-27/results.json",
+          "sha256": "729b9793947722a99a60d3b55794b39a30d0ab79c91eed93454b17abb0cd2275",
+          "bytes": 3122,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/downloads/week-04-practice/2026-11-27/verification-output.txt",
+          "filename": "verification-output.txt",
+          "source": "static/downloads/week-04-practice/2026-11-27/verification-output.txt",
+          "sha256": "03f924984275c96f165c83ee721e2117acd5c3a73851e14841e99c6cb9224f47",
+          "bytes": 982,
+          "kind": "record_or_output"
+        }
+      ]
+    },
+    {
+      "id": "WK04-03",
+      "week": 4,
+      "activity": {
+        "vi": "Quyền riêng tư và cleanup",
+        "en": "Private access and cleanup"
+      },
+      "result": {
+        "vi": "Có ảnh Block Public Access và quan sát danh sách bucket sau cleanup.",
+        "en": "Block Public Access and post-cleanup bucket observations retained."
+      },
+      "kind": "aws_console_observation",
+      "captured_date": "2026-11-27",
+      "operator": "assistant",
+      "student_independent_completion_verified": false,
+      "assets": [
+        {
+          "url": "/images/labs/2026-11-27-s3/03-block-public-access.png",
+          "filename": "03-block-public-access.png",
+          "source": "static/images/labs/2026-11-27-s3/03-block-public-access.png",
+          "sha256": "c1ea7a63bcf4b7c3a443f4e644976e2670d289c25980b7d55c2d7a5bfc49b816",
+          "bytes": 38351,
+          "kind": "screenshot"
+        },
+        {
+          "url": "/downloads/week-04-practice/2026-11-27/cleanup-observation.json",
+          "filename": "cleanup-observation.json",
+          "source": "static/downloads/week-04-practice/2026-11-27/cleanup-observation.json",
+          "sha256": "5bf3cf9ca09fbf2631393151b5d5e152a67144b54ec1a906927fcb684e59af6b",
+          "bytes": 372,
+          "kind": "record_or_output"
+        },
+        {
+          "url": "/images/week-04-practice/cleanup-recheck.png",
+          "filename": "cleanup-recheck.png",
+          "source": "static/images/week-04-practice/cleanup-recheck.png",
+          "sha256": "b21d06d6c398b43c3b15f50775f4bbcf40c6e90497d9a01014c8c5a456a938df",
+          "bytes": 4034,
+          "kind": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "WK04-AWS-20261129",
+      "week": 4,
+      "activity": {
+        "vi": "Upload object vào S3 thật",
+        "en": "Upload a real S3 object"
+      },
+      "result": {
+        "vi": "Đã tạo bucket riêng cho bài bổ sung và upload hello-aws.txt, kích thước 75 byte. Object dùng SSE-S3; bucket bật cả bốn tùy chọn Block Public Access và có policy từ chối HTTP không mã hóa. Console hiển thị tên object, thời gian upload và storage class Standard. Bucket và object đã được dọn sau khi chụp ảnh.",
+        "en": "Created a separate lab bucket and uploaded hello-aws.txt, 75 bytes. The object used SSE-S3; the bucket enabled all four Block Public Access settings and denied insecure HTTP. Console showed the object name, upload timestamp and Standard storage class. The bucket and object were removed after capture."
+      },
+      "kind": "real_aws_supplementary_practice",
+      "captured_date": "2026-11-29",
+      "operator": "assistant at user request",
+      "student_independent_completion_verified": false,
+      "historical_week_completion_claimed": false,
+      "assets": [
+        {
+          "url": "/images/aws-real-practice-2026-11-29/week04-s3-object.png",
+          "filename": "week04-s3-object.png",
+          "source": "static/images/aws-real-practice-2026-11-29/week04-s3-object.png",
+          "sha256": "17a41b31cf6c6d8b7dd91ed69450791f8cc22d45b212a829c5ea6f4dc8952521",
+          "bytes": 132057,
+          "kind": "aws_console_screenshot"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/results.json",
+          "filename": "results.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/results.json",
+          "sha256": "90dffa61c7d171184574dffaad65593a0ea9f1cfdf8f0f95d11c7fb0e7503bef",
+          "bytes": 1371,
+          "kind": "aws_operation_record"
+        },
+        {
+          "url": "/downloads/aws-real-practice-2026-11-29/state.json",
+          "filename": "state.json",
+          "source": "static/downloads/aws-real-practice-2026-11-29/state.json",
+          "sha256": "93b06fc233c8bef3bbca540ec5197dbeea4ebf0f6aa8b8a6c2aa6e03b223c100",
+          "bytes": 2725,
+          "kind": "aws_operation_record"
+        }
+      ]
+    }
+  ]
+}
