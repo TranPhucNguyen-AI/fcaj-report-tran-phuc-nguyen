@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog records Trần Phúc Nguyên's learning and practice during the First Cloud AI Journey program. It is organized into **12 weeks**, with objectives, tasks and results for each week.
+This worklog records Tran Phuc Nguyen's learning and practice during the First Cloud AI Journey program. It is organized into **12 weeks**, with objectives, tasks and results for each week.
 
 During the early weeks, I focus on AWS fundamentals and small practical exercises. From Week 8, I continue learning while contributing to the team project **FLASHRUSH**, with assigned responsibilities for Lambda, API Gateway and S3. Detailed configuration and deployment are presented in the technical Workshop.
 
