@@ -1,5 +1,5 @@
 ---
-title: "Events attended"
+title: "Events Participated"
 weight: 4
 chapter: false
 draft: false
