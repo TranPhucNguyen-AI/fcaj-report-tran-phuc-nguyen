@@ -18,3 +18,14 @@ tools/
 start-preview.cmd
 THONG-TIN-CAN-CUNG-CAP.md
 template-manifest.json
+
+# Upstream theme demo/maintenance files and local planning
+themes/hugo-theme-learn/exampleSite/
+themes/hugo-theme-learn/images/
+themes/hugo-theme-learn/.editorconfig
+themes/hugo-theme-learn/.gitignore
+themes/hugo-theme-learn/.grenrc.yml
+themes/hugo-theme-learn/CHANGELOG.md
+themes/hugo-theme-learn/netlify.toml
+themes/hugo-theme-learn/wercker.yml
+LO-TRINH-12-TUAN.md
