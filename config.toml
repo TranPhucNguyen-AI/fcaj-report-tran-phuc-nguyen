@@ -1,15 +1,15 @@
-baseURL = "http://localhost:1314/"
+baseURL = "https://tranphucnguyen-ai.github.io/fcaj-report-tran-phuc-nguyen/"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
-relativeURLs = true
-canonifyURLs = false
+relativeURLs = false
+canonifyURLs = true
 theme = "hugo-theme-learn"
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 [params]
 themeVariant = "workshop"
 author = "Trần Phúc Nguyên"
-description = "Báo cáo thực tập FCAJ — bản nháp cá nhân"
+description = "Báo cáo thực tập FCAJ — Trần Phúc Nguyên"
 showVisitedLinks = true
 disableBreadcrumb = false
 disableNextPrev = false

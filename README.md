@@ -17,7 +17,7 @@ Phạm vi được phân công trong FLASHRUSH: Lambda, API Gateway và S3. Tài
 Cài Hugo Extended phiên bản **0.134.3**, sau đó chạy tại thư mục gốc repository:
 
 ```sh
-hugo server --disableFastRender --port 1314
+hugo server --disableFastRender --port 1314 --baseURL http://localhost:1314/
 ```
 
 Mở tiếng Việt tại `http://localhost:1314/vi/` hoặc tiếng Anh tại `http://localhost:1314/en/`.
@@ -32,13 +32,18 @@ Mở tiếng Việt tại `http://localhost:1314/vi/` hoặc tiếng Anh tại `
 | `layouts/` | Template và shortcode tùy chỉnh |
 | `themes/hugo-theme-learn/` | Theme được lưu trực tiếp, gồm các chỉnh sửa đang sử dụng |
 | `config.toml` | Cấu hình Hugo |
-| `.github/workflows/hugo.yml` | Workflow triển khai thủ công, chưa tự chạy khi push |
+| `.github/workflows/hugo.yml` | Tự build và triển khai GitHub Pages khi push lên `main`, hoặc chạy thủ công |
 
 Không cần khởi tạo submodule: mã nguồn theme đã được lưu trong repository. Các thư mục build, cache, hồ sơ nội bộ và công cụ chỉ dùng trên máy được loại trừ bằng `.gitignore`.
 
 ## GitHub Pages
 
-Repository này hiện lưu mã nguồn. Việc xuất bản GitHub Pages cần cấu hình địa chỉ website và kiểm tra đường dẫn trước khi chạy workflow. `baseURL` hiện phục vụ xem trước trên máy; chưa có địa chỉ website Pages chính thức.
+Website công khai:
+
+- [Tiếng Việt](https://tranphucnguyen-ai.github.io/fcaj-report-tran-phuc-nguyen/vi/)
+- [English](https://tranphucnguyen-ai.github.io/fcaj-report-tran-phuc-nguyen/en/)
+
+GitHub Pages sử dụng nguồn GitHub Actions. Khi push lên nhánh `main`, workflow build bằng Hugo Extended 0.134.3 rồi xuất bản website. Theme được lưu trực tiếp trong repository; không cần submodule hay khóa AWS để triển khai báo cáo.
 
 Để kiểm tra bản build:
 
