@@ -1,7 +1,7 @@
 (function ($) {
   "use strict";
   $(function () {
-    // Preserve navigation on the first click, then allow an open section to collapse.
+    // Only toggle on the section's own page; other pages must follow its link.
     document.querySelectorAll("#sidebar li.dd-item").forEach(function (item, index) {
       var link = item.querySelector(":scope > a[href]");
       var children = item.querySelector(":scope > ul");
@@ -15,14 +15,13 @@
       function setOpen(open) {
         children.style.display = open ? "block" : "none";
         link.setAttribute("aria-expanded", String(open));
-        item.dataset.reportToggled = "true";
       }
       link.setAttribute("aria-expanded", String(isOpen()));
       link.addEventListener("click", function (event) {
         if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         var target = new URL(link.href);
         var currentPage = target.pathname.replace(/\/$/, "") === location.pathname.replace(/\/$/, "");
-        if (isOpen() || currentPage || item.dataset.reportToggled === "true") {
+        if (currentPage) {
           event.preventDefault();
           setOpen(!isOpen());
         }
