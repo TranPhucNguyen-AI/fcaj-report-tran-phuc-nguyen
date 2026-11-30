@@ -1,6 +1,34 @@
 (function ($) {
   "use strict";
   $(function () {
+    // Preserve navigation on the first click, then allow an open section to collapse.
+    document.querySelectorAll("#sidebar li.dd-item").forEach(function (item, index) {
+      var link = item.querySelector(":scope > a[href]");
+      var children = item.querySelector(":scope > ul");
+      if (!link || !children) return;
+
+      children.id = "report-sidebar-children-" + index;
+      link.setAttribute("aria-controls", children.id);
+      function isOpen() {
+        return window.getComputedStyle(children).display !== "none";
+      }
+      function setOpen(open) {
+        children.style.display = open ? "block" : "none";
+        link.setAttribute("aria-expanded", String(open));
+        item.dataset.reportToggled = "true";
+      }
+      link.setAttribute("aria-expanded", String(isOpen()));
+      link.addEventListener("click", function (event) {
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        var target = new URL(link.href);
+        var currentPage = target.pathname.replace(/\/$/, "") === location.pathname.replace(/\/$/, "");
+        if (isOpen() || currentPage || item.dataset.reportToggled === "true") {
+          event.preventDefault();
+          setOpen(!isOpen());
+        }
+      });
+    });
+
     var button = document.getElementById("toc-menu");
     var panel = document.querySelector("#top-bar .progress");
     if (!button || !panel) return;

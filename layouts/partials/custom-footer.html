@@ -2,4 +2,4 @@
 {{ if .Site.Params.showVisitedLinks }}
 <script src="{{ "js/visited-links.js" | relURL }}" defer></script>
 {{ end }}
-<script src="{{ "js/report-navigation.js" | relURL }}" defer></script>
+<script src="{{ "js/report-navigation.js" | relURL }}?v={{ readFile "static/js/report-navigation.js" | md5 }}" defer></script>
