@@ -1,5 +1,8 @@
 {{- $key := .Get 0 -}}
 {{- $value := index .Site.Data.profile $key -}}
+{{- with index .Site.Data.profile (printf "%s_%s" $key .Page.Language.Lang) -}}
+  {{- $value = . -}}
+{{- end -}}
 {{- if $value -}}
   {{- if eq $key "email" -}}
     <a href="{{ printf "https://mail.google.com/mail/?view=cm&fs=1&to=%s" ($value | urlquery) }}" target="_blank" rel="noopener noreferrer" style="color:#2563eb;text-decoration:underline" title="{{ if eq .Page.Language.Lang "vi" }}Soạn thư bằng Gmail{{ else }}Compose an email in Gmail{{ end }}">{{ $value }}</a>
