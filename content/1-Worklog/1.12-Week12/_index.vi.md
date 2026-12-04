@@ -23,13 +23,13 @@ Kế hoạch dành cho tuần 12. Các kết quả thực hành chuẩn bị bê
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Học cách kiểm kê theo tài khoản và Region; lập danh sách tài nguyên trong các dịch vụ đã dùng, phân loại giữ lại và xử lý. | 07/12/2026 | | AWS CLI/SDK, kết quả kiểm kê tài khoản thực hành |
-| 3 | Học quan hệ phụ thuộc, lưu cấu hình và xác định thứ tự gỡ liên kết trước khi xóa tài nguyên. | 08/12/2026 | | [Quản lý và xóa IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html), [Xóa bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/delete-bucket.html) |
-| 4 | Dọn những tài nguyên đã xác định không còn sử dụng; lưu đầu ra thao tác và xác nhận tài nguyên không còn tồn tại. | 09/12/2026 | | Hồ sơ kiểm kê, bản lưu cấu hình và nhật ký dọn tài nguyên |
-| 5 | Học cách gỡ quyền của role, phân biệt với thu hồi phiên tạm thời; kiểm tra các quyền còn giữ và lý do giữ. | 10/12/2026 | | [Thu hồi phiên của IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_revoke-sessions.html), [IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html) |
-| 6 | Đối chiếu Bills, usage và invoice; phân biệt chi phí ước tính với hóa đơn cuối, ghi các khoản còn cần theo dõi. | 11/12/2026 | | [Đọc hóa đơn AWS](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) |
-| 7 | Kiểm tra sau xử lý: danh sách IAM còn giữ, tài nguyên đã xóa và khả năng truy cập các website cần duy trì. | 12/12/2026 | | Kết quả API, IAM Console và kiểm tra HTTP |
-| CN | Tổng kết bài học về vòng đời tài nguyên, quyền và chi phí; hoàn thiện Week 12 và danh sách theo dõi sau thực tập. | 13/12/2026 | | Kết quả thực hành tuần 12 và danh sách bàn giao |
+| 2 | Học cách kiểm kê theo tài khoản và Region; lập danh sách tài nguyên trong các dịch vụ đã dùng, phân loại giữ lại và xử lý. | 07/12/2026 | 07/12/2026 (kế hoạch) | AWS CLI/SDK, kết quả kiểm kê tài khoản thực hành |
+| 3 | Học quan hệ phụ thuộc, lưu cấu hình và xác định thứ tự gỡ liên kết trước khi xóa tài nguyên. | 08/12/2026 | 08/12/2026 (kế hoạch) | [Quản lý và xóa IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html), [Xóa bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/delete-bucket.html) |
+| 4 | Dọn những tài nguyên đã xác định không còn sử dụng; lưu đầu ra thao tác và xác nhận tài nguyên không còn tồn tại. | 09/12/2026 | 09/12/2026 (kế hoạch) | Hồ sơ kiểm kê, bản lưu cấu hình và nhật ký dọn tài nguyên |
+| 5 | Học cách gỡ quyền của role, phân biệt với thu hồi phiên tạm thời; kiểm tra các quyền còn giữ và lý do giữ. | 10/12/2026 | 10/12/2026 (kế hoạch) | [Thu hồi phiên của IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_revoke-sessions.html), [IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html) |
+| 6 | Đối chiếu Bills, usage và invoice; phân biệt chi phí ước tính với hóa đơn cuối, ghi các khoản còn cần theo dõi. | 11/12/2026 | 11/12/2026 (kế hoạch) | [Đọc hóa đơn AWS](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) |
+| 7 | Kiểm tra sau xử lý: danh sách IAM còn giữ, tài nguyên đã xóa và khả năng truy cập các website cần duy trì. | 12/12/2026 | 12/12/2026 (kế hoạch) | Kết quả API, IAM Console và kiểm tra HTTP |
+| CN | Tổng kết bài học về vòng đời tài nguyên, quyền và chi phí; hoàn thiện Week 12 và danh sách theo dõi sau thực tập. | 13/12/2026 | 13/12/2026 (kế hoạch) | Kết quả thực hành tuần 12 và danh sách bàn giao |
 
 ### Kết quả đạt được tuần 12:
 
