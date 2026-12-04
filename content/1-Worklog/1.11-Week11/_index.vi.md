@@ -76,6 +76,34 @@ Nguồn học: [AI và Machine Learning trên AWS](https://docs.aws.amazon.com/w
 | Amazon Rekognition | Phân tích hình ảnh và trả nhãn kèm độ tin cậy. | Có nhãn nhận diện từ ảnh xe minh họa; một số nhãn chưa phù hợp. |
 | Amazon Textract | Trích xuất chữ và dữ liệu từ tài liệu; mỗi tính năng có phạm vi hỗ trợ riêng. | Ba dòng chữ in tiếng Anh trong ảnh mẫu được nhận đúng. |
 
+**Ảnh chụp trực tiếp AWS Console**
+
+Các ảnh dưới đây được chụp từ Billing Console của tài khoản thực hành, mở chi tiết usage tại US East (N. Virginia). Chúng xác nhận các dịch vụ đã ghi nhận sử dụng trong kỳ; kết quả nội dung vẫn cần đối chiếu với phản hồi API đã lưu. Job và tài nguyên lab đã được dọn nên đây không phải ảnh lúc job đang chạy. Số tiền trên Bills còn là ước tính.
+
+![Usage Amazon Translate trên AWS Billing Console](/images/week-11-ai/aws-console-translate-usage.png)
+
+*111 ký tự được ghi nhận cho TranslateText.*
+
+![Usage Amazon Polly trên AWS Billing Console](/images/week-11-ai/aws-console-polly-usage.png)
+
+*104 ký tự được ghi nhận cho SynthesizeSpeech.*
+
+![Usage Amazon Comprehend trên AWS Billing Console](/images/week-11-ai/aws-console-comprehend-usage.png)
+
+*DetectSentiment ghi nhận 6 Unit; đây là đơn vị tính usage, không phải sáu lần gọi API.*
+
+![Usage Amazon Rekognition trên AWS Billing Console](/images/week-11-ai/aws-console-rekognition-usage.png)
+
+*ImagesProcessed ghi nhận 1 ảnh đã xử lý.*
+
+![Usage Amazon Transcribe trên AWS Billing Console](/images/week-11-ai/aws-console-transcribe-usage.png)
+
+*TranscribeAudio ghi nhận 7,811 giây âm thanh.*
+
+![Usage Amazon Textract trên AWS Billing Console](/images/week-11-ai/aws-console-textract-usage.png)
+
+*SyncTextPagesProcessed ghi nhận 1 trang tài liệu.*
+
 ![Đối chiếu đầu vào, đầu ra Translate, Polly và Comprehend](/images/week-11-ai/aws-service-comparison.png)
 
 *Bảng đối chiếu từ phản hồi AWS đã lưu: Translate trả bản tiếng Anh, Polly tạo MP3 46.907 byte với giọng Joanna, Comprehend trả nhãn khớp kỳ vọng của hai mẫu. Đây là ảnh bảng kết quả được dựng lại từ dữ liệu gốc, không phải ảnh giao diện Console.*
@@ -128,6 +156,10 @@ Khi gọi dịch vụ, em tách các vấn đề thành quyền IAM, quyền tru
 Trong Billing, em đối chiếu usage, credit và trạng thái hóa đơn. Bills tháng 12 còn Pending, hiển thị tổng ước tính 0,00 USD và chưa có invoice cuối kỳ. Em hiểu rằng còn credit không đồng nghĩa mọi khoản phí đã được bù, cũng như số tiền đang hiển thị chưa phải kết luận cuối cùng.
 
 Các đầu ra và kết quả dọn tài nguyên tạm của bài AWS đã được lưu. Qua tuần này, em tập kiểm tra cả kết quả đúng và lỗi, phân biệt bài đã chạy với kiến thức mới tìm hiểu, đồng thời ghi rõ phần cần xác minh thêm trước khi triển khai.
+
+![Quota Amazon Nova Micro trên Service Quotas Console](/images/week-11-ai/aws-console-nova-micro-quota.png)
+
+*Ảnh chụp trực tiếp Service Quotas: quota token/phút áp dụng cho tài khoản là 0, trong khi giá trị mặc định AWS là 4.000.000. Đây là quota on-demand Amazon Nova Micro tại us-east-1, mã L-CFA4FA0D; giá trị mặc định không phải quota thực tế của tài khoản.*
 
 ![Đối chiếu lỗi truy cập Bedrock và kết quả tra cứu invoice](/images/week-11-ai/bedrock-billing.png)
 

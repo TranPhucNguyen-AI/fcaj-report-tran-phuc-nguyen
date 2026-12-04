@@ -47,6 +47,10 @@ Before cleanup, IAM contained six roles and one customer-managed policy: five se
 
 *Review table generated from newly read AWS SDK responses. Transcribe could not be read in `ap-northeast-3`; its connection error is retained, and that Region is not marked as verified to contain no jobs.*
 
+![Empty bucket listing in Amazon S3 Console](/images/week-12-cleanup/aws-console-s3-empty.png)
+
+*Direct S3 Console screenshot: General purpose buckets (0), No buckets. It confirms an empty bucket listing when checked; no bucket deletion was performed in this practice run.*
+
 #### 2. Checked dependencies and saved configuration before deletion
 
 Before acting, I read the role's trust policy, attached policies, instance profiles and last-used information. Its trust allowed only the Lambda service; it had no instance profiles, inline policies or permissions boundary. Immediately before deletion, Lambda functions were listed again across 17 Regions and none were found.
@@ -64,6 +68,10 @@ The attached logging policy was customer managed even though its name started wi
 
 *Review table derived from actual dependency checks and saved configuration. Original files remain outside the website's publication directory.*
 
+![Empty Lambda Event Functions listing in us-east-1](/images/week-12-cleanup/aws-console-lambda-empty.png)
+
+*Direct Lambda Console screenshot in us-east-1: Event Functions (0). This image covers the displayed Region only; the 17-Region scope is documented separately by API results.*
+
 References: [Delete IAM roles and instance profiles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html), [Delete an S3 bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/delete-bucket.html).
 
 #### 3. Removed the unused role and policy
@@ -75,6 +83,10 @@ IAM roles decreased from six to five and customer-managed policies from one to z
 ![Before-and-after comparison for policy detachment and role deletion](/images/week-12-cleanup/cleanup-result.en.png)
 
 *Review table derived from the actual API operation log. The three successful operations and both absence checks are saved separately without overwriting pre-change evidence.*
+
+![IAM Console finds no match for the deleted policy UUID](/images/week-12-cleanup/aws-console-policy-absent.png)
+
+*Direct IAM Console screenshot filtered by the deleted policy’s UUID: 0 matches, No matches. Policies (1644) is the total list including AWS-managed policies; the image does not mean the account has no policies of any type.*
 
 I learned to pair deletion acknowledgments with read-back checks. Detaching a policy, deleting a role and revoking temporary sessions are distinct operations. These results confirm only the recorded operations, not revocation of every account session.
 

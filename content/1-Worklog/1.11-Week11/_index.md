@@ -80,6 +80,34 @@ Reference: [AI and Machine Learning on AWS](https://docs.aws.amazon.com/whitepap
 | Amazon Rekognition | Analyzes images and returns labels with confidence values. | Obtained labels from a schematic car image; some labels were inappropriate. |
 | Amazon Textract | Extracts text and data from documents; features have their own support boundaries. | Correctly recognized three printed English lines in the sample image. |
 
+**Direct AWS Console screenshots**
+
+The following images were captured directly from the lab account’s Billing Console, with usage expanded for US East (N. Virginia). They confirm metered service use in the billing period; output correctness still requires comparison with saved API responses. The jobs and lab resources were cleaned up, so these are not screenshots of running jobs. Bills amounts remain estimates.
+
+![Amazon Translate usage in AWS Billing Console](/images/week-11-ai/aws-console-translate-usage.png)
+
+*TranslateText usage recorded: 111 characters.*
+
+![Amazon Polly usage in AWS Billing Console](/images/week-11-ai/aws-console-polly-usage.png)
+
+*SynthesizeSpeech usage recorded: 104 characters.*
+
+![Amazon Comprehend usage in AWS Billing Console](/images/week-11-ai/aws-console-comprehend-usage.png)
+
+*DetectSentiment recorded 6 units; these are metered usage units, not six API calls.*
+
+![Amazon Rekognition usage in AWS Billing Console](/images/week-11-ai/aws-console-rekognition-usage.png)
+
+*ImagesProcessed recorded one processed image.*
+
+![Amazon Transcribe usage in AWS Billing Console](/images/week-11-ai/aws-console-transcribe-usage.png)
+
+*TranscribeAudio recorded 7.811 seconds of audio.*
+
+![Amazon Textract usage in AWS Billing Console](/images/week-11-ai/aws-console-textract-usage.png)
+
+*SyncTextPagesProcessed recorded one document page.*
+
 ![Saved Translate, Polly and Comprehend input-output comparison](/images/week-11-ai/aws-service-comparison.png)
 
 *Review table derived from saved AWS responses: Translate returned English text, Polly produced a 46,907-byte MP3 using Joanna, and Comprehend matched the expected labels for two fixtures. This is a screenshot of a reconstructed result table, not the AWS Console. The Vietnamese input and English translation are shown together.*
@@ -132,6 +160,10 @@ When calling services, I separated IAM permissions, model access, quotas and cos
 In Billing, I compared usage, credit and bill status. December Bills remains Pending, displays an estimated total of USD 0.00 and has no final invoice yet. Remaining credit does not mean all charges have been offset, and the displayed estimate is not a final conclusion.
 
 AWS exercise outputs and temporary-resource cleanup checks were saved. This week, I practiced checking both successful results and errors, distinguishing executed exercises from newly explored concepts, and recording what still needs verification before deployment.
+
+![Amazon Nova Micro quota in Service Quotas Console](/images/week-11-ai/aws-console-nova-micro-quota.png)
+
+*Direct Service Quotas screenshot: the applied account-level token-per-minute quota is 0, while the AWS default is 4,000,000. This is Amazon Nova Micro’s on-demand quota in us-east-1, code L-CFA4FA0D; the default is not the account’s effective quota.*
 
 ![Saved Bedrock access error and invoice lookup comparison](/images/week-11-ai/bedrock-billing.png)
 

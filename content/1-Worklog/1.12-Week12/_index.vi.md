@@ -47,6 +47,10 @@ Trước khi dọn, IAM có sáu role và một customer-managed policy. Trong �
 
 *Bảng đối chiếu dựng từ phản hồi AWS mới đọc bằng SDK. Riêng Transcribe tại `ap-northeast-3` chưa đọc được; hồ sơ giữ nguyên lỗi kết nối và không ghi nhận Region này là đã xác minh không có job.*
 
+![Danh sách bucket trống trên Amazon S3 Console](/images/week-12-cleanup/aws-console-s3-empty.png)
+
+*Ảnh chụp trực tiếp S3 Console: General purpose buckets (0), No buckets. Ảnh xác nhận danh sách bucket trống lúc kiểm tra; không ghi nhận có thao tác xóa bucket trong lần thực hành này.*
+
 #### 2. Kiểm tra phụ thuộc và lưu cấu hình trước khi xóa
 
 Trước khi xử lý role, em đọc trust policy, các policy gắn kèm, instance profile và thông tin sử dụng gần nhất. Role chỉ cho dịch vụ Lambda assume; không có instance profile, inline policy hoặc permissions boundary. Ngay trước khi xóa, em đọc lại danh sách Lambda trên 17 Region và không thấy function nào.
@@ -64,6 +68,10 @@ Policy logging gắn với role là customer-managed policy, dù tên bắt đ�
 
 *Bảng dựng từ kết quả kiểm tra phụ thuộc và bản lưu cấu hình thật. Các tệp gốc được giữ ngoài thư mục xuất bản của website.*
 
+![Danh sách Lambda Event Functions trống tại us-east-1](/images/week-12-cleanup/aws-console-lambda-empty.png)
+
+*Ảnh chụp trực tiếp Lambda Console tại us-east-1: Event Functions (0). Ảnh chỉ xác nhận Region đang mở; phạm vi 17 Region được đối chiếu bằng kết quả API riêng.*
+
 Nguồn học: [Xóa IAM role và instance profile](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html), [Xóa bucket S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/delete-bucket.html).
 
 #### 3. Dọn role và policy không còn sử dụng
@@ -75,6 +83,10 @@ Kết quả IAM giảm từ sáu còn năm role và từ một còn không custo
 ![Đối chiếu trước và sau khi gỡ policy và xóa role](/images/week-12-cleanup/cleanup-result.vi.png)
 
 *Bảng đối chiếu từ nhật ký API thực tế. Ba thao tác thành công và hai lần đọc xác nhận tài nguyên không còn tồn tại được lưu riêng, không ghi đè bằng chứng trước khi xử lý.*
+
+![IAM Console không tìm thấy policy đã xóa theo UUID](/images/week-12-cleanup/aws-console-policy-absent.png)
+
+*Ảnh chụp trực tiếp IAM Console sau khi lọc UUID của policy đã xóa: 0 matches, No matches. Con số Policies (1644) là tổng danh sách gồm cả AWS-managed policy; ảnh không có nghĩa tài khoản không còn mọi loại policy.*
 
 Qua bài này, em rút ra rằng thông báo xóa thành công cần đi kèm bước đọc lại. Gỡ policy, xóa role và thu hồi các phiên tạm thời là những thao tác khác nhau; kết quả ở đây chỉ xác nhận đúng những thao tác đã thực hiện, không khẳng định đã thu hồi mọi phiên trong tài khoản.
 
