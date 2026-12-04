@@ -32,6 +32,6 @@ Nội dung từng tuần:
 
 **Tuần 10:** [Học SQS/Lambda worker và biên soạn website báo cáo bằng Hugo]({{< relref "/1-Worklog/1.10-Week10/" >}})
 
-**Tuần 11:** [Khung nhật ký tuần 11]({{< relref "/1-Worklog/1.11-Week11/" >}})
+**Tuần 11:** [Hoàn thiện Workshop và tìm hiểu AI trên AWS]({{< relref "/1-Worklog/1.11-Week11/" >}})
 
-**Tuần 12:** [Khung nhật ký tuần 12]({{< relref "/1-Worklog/1.12-Week12/" >}})
+**Tuần 12:** [Quản lý vòng đời tài nguyên, dọn môi trường thực hành và tổng kết thực tập]({{< relref "/1-Worklog/1.12-Week12/" >}})

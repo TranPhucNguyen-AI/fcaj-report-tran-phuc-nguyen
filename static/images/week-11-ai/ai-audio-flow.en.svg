@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title"><title id="title">Audio processing with AI</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#de790b"/></marker></defs>
+<rect width="720" height="560" rx="16" fill="#f4f7fb"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#183b60"><text x="360" y="43" font-size="28" font-weight="bold">Audio processing with AI</text>
+<rect x="55" y="76" width="610" height="78" rx="6" fill="#e8f0fa" stroke="#3771a8" stroke-width="2"/><text x="360" y="124" font-size="26" font-weight="bold">Input audio</text>
+<rect x="55" y="176" width="610" height="78" rx="6" fill="#ffffff" stroke="#3771a8" stroke-width="2"/><text x="360" y="209" font-size="26" font-weight="bold">Amazon Transcribe</text>
+<text x="360" y="237" font-size="22">Audio → text</text>
+<rect x="55" y="286" width="610" height="78" rx="6" fill="#ffffff" stroke="#3771a8" stroke-width="2"/><text x="360" y="319" font-size="26" font-weight="bold">Amazon Translate</text>
+<text x="360" y="347" font-size="22">Text → translation</text>
+<rect x="55" y="396" width="610" height="78" rx="6" fill="#ffffff" stroke="#3771a8" stroke-width="2"/><text x="360" y="429" font-size="26" font-weight="bold">Amazon Polly</text>
+<text x="360" y="457" font-size="22">Translation → speech</text>
+<path d="M360 157 V169" stroke="#de790b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M360 257 V279" stroke="#de790b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M360 367 V389" stroke="#de790b" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="360" y="523" font-size="22">Check numbers, names and times at every stage</text></g></svg>

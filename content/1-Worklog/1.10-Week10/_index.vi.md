@@ -120,7 +120,7 @@ Nguồn học: [Cấu trúc thư mục Hugo](https://gohugo.io/getting-started/d
 
 #### 5. Biên soạn nội dung, front matter và hai ngôn ngữ
 
-Đã bổ sung nội dung vào content/1-Worklog/1.10-Week10/. Bản tiếng Anh dùng _index.md; bản tiếng Việt dùng _index.vi.md, theo cấu hình mặc định của report. Hai bản giữ cùng chủ đề, thứ tự mục và ý nghĩa kết quả.
+Bổ sung nội dung vào content/1-Worklog/1.10-Week10/. Bản tiếng Anh dùng _index.md; bản tiếng Việt dùng _index.vi.md, theo cấu hình mặc định của report. Hai bản giữ cùng chủ đề, thứ tự mục và ý nghĩa kết quả.
 
 | Nội dung học | Áp dụng trên trang |
 | --- | --- |

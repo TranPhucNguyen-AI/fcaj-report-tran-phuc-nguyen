@@ -32,6 +32,6 @@ Weekly contents:
 
 **Week 10:** [Learn SQS/Lambda workers and author the report website with Hugo]({{< relref "/1-Worklog/1.10-Week10/" >}})
 
-**Week 11:** [Week 11 worklog framework]({{< relref "/1-Worklog/1.11-Week11/" >}})
+**Week 11:** [Complete the Workshop and learn AI on AWS]({{< relref "/1-Worklog/1.11-Week11/" >}})
 
-**Week 12:** [Week 12 worklog framework]({{< relref "/1-Worklog/1.12-Week12/" >}})
+**Week 12:** [Manage resource lifecycles, clean up the lab environment and conclude the internship]({{< relref "/1-Worklog/1.12-Week12/" >}})
