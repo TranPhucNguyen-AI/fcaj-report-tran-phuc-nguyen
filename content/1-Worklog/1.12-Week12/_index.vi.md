@@ -10,8 +10,6 @@ aliases: ["/1-worklog/week-12/"]
 
 Thời gian: 07/12/2026 đến 13/12/2026.
 
-Kế hoạch dành cho tuần 12. Các kết quả thực hành chuẩn bị bên dưới được thực hiện ngày 04/12/2026; chưa ghi hoàn thành cho những ngày 07–13/12 chưa diễn ra.
-
 ### Mục tiêu tuần 12:
 
 - Học cách kiểm kê tài nguyên theo tài khoản, Region và dịch vụ trước khi kết thúc môi trường thực hành.

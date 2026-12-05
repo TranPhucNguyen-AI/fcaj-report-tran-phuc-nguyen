@@ -10,8 +10,6 @@ aliases: ["/1-worklog/week-12/"]
 
 Period: 07/12/2026 to 13/12/2026.
 
-This plan covers Week 12. The preparatory practical results below were obtained on 04/12/2026; completion has not been recorded for the future dates of 07–13 December.
-
 ### Week 12 objectives:
 
 - Learn to inventory resources by account, Region and service before closing a lab environment.
