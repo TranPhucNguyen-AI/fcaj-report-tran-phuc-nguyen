@@ -24,7 +24,7 @@ Thời gian: 16/11/2026 đến 22/11/2026.
 | 4 | Phân biệt GetItem, Query, Scan và phân trang; đọc các thao tác lấy sản phẩm, campaign và đơn trong backend. | 18/11/2026 | 18/11/2026 | [Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html), [Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html), backend/app.py |
 | 5 | Tìm hiểu cấu hình Lambda kết nối bảng, dữ liệu đầu vào/đầu ra và execution role; rà luồng API đọc/ghi. | 19/11/2026 | 19/11/2026 | Tài liệu backend, [biến môi trường Lambda](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html) |
 | 6 | Học ghi có điều kiện và transaction; đối chiếu tạo đơn không ghi đè, trừ kho và cập nhật trạng thái. | 20/11/2026 | 20/11/2026 | [Condition expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html), [Transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) |
-| 7 và CN | Tham gia sự kiện AWS Student Community Day Vietnam 2026 và chạy nhóm test dữ liệu có sẵn; tổng hợp kiến thức, lỗi thường gặp và phần cần phối hợp khi tích hợp. | 21/11/2026 | Chưa ghi nhận | backend/test_app.py, ghi chú học tập |
+| 7 và CN | Tham gia sự kiện AWS Student Community Day Vietnam 2026 và chạy nhóm test dữ liệu có sẵn; tổng hợp kiến thức, lỗi thường gặp và phần cần phối hợp khi tích hợp. | 21/11/2026 | | backend/test_app.py, ghi chú học tập |
 
 
 ### Kết quả đạt được tuần 9:

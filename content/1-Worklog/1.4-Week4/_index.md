@@ -19,10 +19,10 @@ Period: 12/10/2026 to 18/10/2026.
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Monday | Bucket/object/key/prefix, Region and metadata basics. | 12/10/2026 | Not recorded | [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
+| Monday | Bucket/object/key/prefix, Region and metadata basics. | 12/10/2026 | | [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
 | Tuesday | Offers/cost conditions; create a private bucket, BPA and Object Ownership. | 13/10/2026 | 13/10/2026 | [S3 security](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html) |
 | Wednesday | Visit the office and practice uploading/downloading a sample file; compare its contents and SHA-256 before and after download. | 14/10/2026 | 14/10/2026 | [Integrity](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity.html) |
-| Thursday | Check authenticated/anonymous access and SSE-S3 status. | 15/10/2026 | Not recorded | [SSE-S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingServerSideEncryption.html) |
+| Thursday | Check authenticated/anonymous access and SSE-S3 status. | 15/10/2026 | | [SSE-S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingServerSideEncryption.html) |
 | Friday | Delete the object/bucket; recheck cleanup and billing limits. | 16/10/2026 | 16/10/2026 | [S3 lifecycle tutorial](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
 | Saturday and Sunday | Practice key/prefix encoding and changed-copy detection locally; consolidate notes and diagrams. | 17/10/2026 | 17/10/2026 | [Object keys](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html) |
 

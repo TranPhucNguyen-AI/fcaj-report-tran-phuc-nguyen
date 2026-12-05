@@ -23,7 +23,7 @@ Period: 28/09/2026 to 04/10/2026.
 | Tuesday | Create, read, copy, rename and search files; compare results. | 29/09/2026 | 29/09/2026 | [Git for Windows](https://gitforwindows.org/) |
 | Wednesday | Run a local web server; check GET, HEAD, 404 and access logs. | 30/09/2026 | 30/09/2026 | [Python HTTP server](https://docs.python.org/3.12/library/http.server.html) |
 | Thursday | Visit the office and learn to distinguish AMIs, instance types, EBS and security groups; generate offline sample EC2 parameters. | 01/10/2026 | 01/10/2026 | [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) |
-| Friday | Attend Fireside Chat with Dr. Werner, check OpenSSH, read sample connection settings and review the prerequisites for SSH access to EC2. | 02/10/2026 | Not recorded | [SSH prerequisites](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
+| Friday | Attend Fireside Chat with Dr. Werner, check OpenSSH, read sample connection settings and review the prerequisites for SSH access to EC2. | 02/10/2026 | | [SSH prerequisites](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
 | Saturday and Sunday | Consolidate notes, diagrams and evidence; verify lab-server cleanup and update the worklog. | 03/10/2026 | 03/10/2026 | [Report template](https://github.com/thienluhoan/fcj-workshop-template) |
 
 ### Week 2 achievements:

@@ -19,10 +19,10 @@ Thời gian: 12/10/2026 đến 18/10/2026.
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu bucket, object, key, prefix, Region và metadata. | 12/10/2026 | Chưa ghi nhận | [Khái niệm S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
+| 2 | Tìm hiểu bucket, object, key, prefix, Region và metadata. | 12/10/2026 | | [Khái niệm S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
 | 3 | Kiểm tra điều kiện ưu đãi; tạo bucket riêng tư, Block Public Access và Object Ownership. | 13/10/2026 | 13/10/2026 | [Bảo mật S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html) |
 | 4 | Lên văn phòng và thực hành upload/download file mẫu; kiểm tra nội dung và SHA-256 trước, sau tải về. | 14/10/2026 | 14/10/2026 | [Toàn vẹn file](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity.html) |
-| 5 | Kiểm tra đọc có xác thực, GET không xác thực và trạng thái SSE-S3. | 15/10/2026 | Chưa ghi nhận | [Mã hóa SSE-S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingServerSideEncryption.html) |
+| 5 | Kiểm tra đọc có xác thực, GET không xác thực và trạng thái SSE-S3. | 15/10/2026 | | [Mã hóa SSE-S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingServerSideEncryption.html) |
 | 6 | Xóa object rồi xóa bucket; kiểm tra danh sách bucket sau cleanup và lưu ý chi phí. | 16/10/2026 | 16/10/2026 | [Vòng đời S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
 | 7 và CN | Thử key/prefix và URL encoding trên máy; kiểm tra bản sao thay đổi, tổng hợp sơ đồ và Worklog. | 17/10/2026 | 17/10/2026 | [Object key](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html) |
 

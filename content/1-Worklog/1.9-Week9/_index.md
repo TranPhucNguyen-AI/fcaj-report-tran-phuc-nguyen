@@ -24,7 +24,7 @@ Period: 16/11/2026 to 22/11/2026.
 | Wednesday | Compare GetItem, Query, Scan and pagination with backend data reads. | 18/11/2026 | 18/11/2026 | [Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html), [Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html), backend/app.py |
 | Thursday | Review table configuration, input/output data and Lambda execution-role responsibilities. | 19/11/2026 | 19/11/2026 | Backend documentation, [environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html) |
 | Friday | Study conditional writes and transactions through order creation and stock/status updates. | 20/11/2026 | 20/11/2026 | [Conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html), [transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) |
-| Saturday and Sunday | Attend AWS Student Community Day Vietnam 2026 and run the existing data tests; consolidate knowledge, common errors and the coordination needed for integration. | 21/11/2026 | Not recorded | backend/test_app.py and study notes |
+| Saturday and Sunday | Attend AWS Student Community Day Vietnam 2026 and run the existing data tests; consolidate knowledge, common errors and the coordination needed for integration. | 21/11/2026 | | backend/test_app.py and study notes |
 
 ### Week 9 achievements:
 

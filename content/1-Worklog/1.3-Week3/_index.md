@@ -24,7 +24,7 @@ Period: 05/10/2026 to 11/10/2026.
 | Wednesday | Source/protocol/port and simplified HTTP/SSH/database inbound-rule matching. | 07/10/2026 | 07/10/2026 | [Security groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html) |
 | Thursday | Run local frontend/backend processes and proxy /api/health. | 08/10/2026 | 08/10/2026 | [HTTP server](https://docs.python.org/3.12/library/http.server.html) |
 | Friday | Check 200, 404 and backend-down 502; compare access logs. | 09/10/2026 | 09/10/2026 | [HTTP client](https://docs.python.org/3.12/library/http.client.html) |
-| Saturday and Sunday | Consolidate diagrams/evidence, stop servers, verify closed ports and update the worklog. | 10/10/2026 | Not recorded | [Template](https://github.com/thienluhoan/fcj-workshop-template) |
+| Saturday and Sunday | Consolidate diagrams/evidence, stop servers, verify closed ports and update the worklog. | 10/10/2026 | | [Template](https://github.com/thienluhoan/fcj-workshop-template) |
 
 ### Week 3 achievements:
 

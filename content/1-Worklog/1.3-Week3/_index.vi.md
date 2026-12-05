@@ -24,7 +24,7 @@ Thời gian: 05/10/2026 đến 11/10/2026.
 | 4 | Phân biệt source, protocol và port; thử khớp luật inbound cho HTTP, SSH và cổng cơ sở dữ liệu. | 07/10/2026 | 07/10/2026 | [Security group](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html) |
 | 5 | Chạy frontend và backend cục bộ; chuyển /api/health tới backend và lưu phản hồi. | 08/10/2026 | 08/10/2026 | [Web server](https://docs.python.org/3.12/library/http.server.html) |
 | 6 | Kiểm tra 200, 404 và trường hợp backend dừng trả 502; đối chiếu access log. | 09/10/2026 | 09/10/2026 | [HTTP client](https://docs.python.org/3.12/library/http.client.html) |
-| 7 và CN | Tổng hợp sơ đồ, kiến thức, ảnh và log; dừng server, kiểm tra cổng đóng và hoàn thiện Worklog. | 10/10/2026 | Chưa ghi nhận | [Template](https://github.com/thienluhoan/fcj-workshop-template) |
+| 7 và CN | Tổng hợp sơ đồ, kiến thức, ảnh và log; dừng server, kiểm tra cổng đóng và hoàn thiện Worklog. | 10/10/2026 | | [Template](https://github.com/thienluhoan/fcj-workshop-template) |
 
 
 ### Kết quả đạt được tuần 3:
