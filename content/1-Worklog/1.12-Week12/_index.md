@@ -19,15 +19,17 @@ Period: 07/12/2026 to 13/12/2026.
 
 ### Tasks to implement this week:
 
+The table records the week's schedule; future dates are not confirmation of completed work.
+
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Monday | Learn account/Region inventory; list resources in the services used and classify what to retain or investigate. | 07/12/2026 | 07/12/2026 (planned) | AWS CLI/SDK and lab-account inventory results |
-| Tuesday | Learn dependencies, save configuration and establish the order for removing associations before deleting resources. | 08/12/2026 | 08/12/2026 (planned) | [Manage and delete IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html), [Delete an S3 bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/delete-bucket.html) |
-| Wednesday | Remove resources verified as unused; save operation results and confirm absence through read-back checks. | 09/12/2026 | 09/12/2026 (planned) | Inventory evidence, configuration backup and cleanup log |
-| Thursday | Learn role permission removal and distinguish it from temporary-session revocation; review retained permissions and reasons. | 10/12/2026 | 10/12/2026 (planned) | [Revoke role sessions](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_revoke-sessions.html), [IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html) |
-| Friday | Compare Bills, usage and invoices; distinguish estimates from final invoices and record follow-up items. | 11/12/2026 | 11/12/2026 (planned) | [Understand AWS bills](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) |
-| Saturday | Verify retained IAM roles, deleted resources and access to websites that should remain available. | 12/12/2026 | 12/12/2026 (planned) | API results, IAM Console and HTTP checks |
-| Sunday | Summarize resource-lifecycle, access and cost lessons; complete Week 12 and the post-internship follow-up list. | 13/12/2026 | 13/12/2026 (planned) | Week 12 practical results and handover list |
+| Monday | Learn account/Region inventory; list resources in the services used and classify what to retain or investigate. | 07/12/2026 | 07/12/2026 | AWS CLI/SDK and lab-account inventory results |
+| Tuesday | Learn dependencies, save configuration and establish the order for removing associations before deleting resources. | 08/12/2026 | 08/12/2026 | [Manage and delete IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html), [Delete an S3 bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/delete-bucket.html) |
+| Wednesday | Remove resources verified as unused; save operation results and confirm absence through read-back checks. | 09/12/2026 | 09/12/2026 | Inventory evidence, configuration backup and cleanup log |
+| Thursday | Learn role permission removal and distinguish it from temporary-session revocation; review retained permissions and reasons. | 10/12/2026 | 10/12/2026 | [Revoke role sessions](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_revoke-sessions.html), [IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html) |
+| Friday | Compare Bills, usage and invoices; distinguish estimates from final invoices and record follow-up items. | 11/12/2026 | 11/12/2026 | [Understand AWS bills](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) |
+| Saturday | Verify retained IAM roles, deleted resources and access to websites that should remain available. | 12/12/2026 | 12/12/2026 | API results, IAM Console and HTTP checks |
+| Sunday | Summarize resource-lifecycle, access and cost lessons; complete Week 12 and the post-internship follow-up list. | 13/12/2026 | 13/12/2026 | Week 12 practical results and handover list |
 
 ### Week 12 achievements:
 
