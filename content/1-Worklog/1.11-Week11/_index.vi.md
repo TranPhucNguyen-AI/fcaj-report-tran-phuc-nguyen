@@ -9,7 +9,6 @@ aliases: ["/1-worklog/week-11/"]
 
 Thời gian: 30/11/2026 đến 06/12/2026.
 
-Nội dung cập nhật đến ngày 04/12/2026.
 
 ### Mục tiêu tuần 11:
 
@@ -20,6 +19,8 @@ Nội dung cập nhật đến ngày 04/12/2026.
 
 ### Các công việc cần triển khai trong tuần này:
 
+Các mốc trong bảng là lịch công việc của tuần; ngày chưa diễn ra không được coi là kết quả đã hoàn thành.
+
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Lên văn phòng, điều chỉnh và hoàn thiện nội dung Workshop FLASHRUSH trong báo cáo cá nhân; rà soát phần việc Lambda, API Gateway và S3. | 30/11/2026 | 30/11/2026 | [FLASHRUSH Workshop]({{< relref "/5-Workshop/" >}}), [mã nguồn dự án](https://github.com/kinnynee/FLASHRUSH-Serverless-Flash-Sale) |
@@ -27,8 +28,8 @@ Nội dung cập nhật đến ngày 04/12/2026.
 | 4 | Tìm hiểu luồng âm thanh → văn bản → bản dịch → giọng đọc; đọc cách Transcribe, Translate và Polly phối hợp. Phân biệt phân tích cảm xúc với tạo văn bản; đọc giới hạn của Rekognition và Textract. | 02/12/2026 | 02/12/2026 | [Transcribe](https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html), [Polly](https://docs.aws.amazon.com/polly/latest/dg/what-is.html), [Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html), [Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) |
 | 5 | Tìm hiểu mô hình nền tảng, prompt, token và inference trong Bedrock; đối chiếu vai trò của SageMaker AI. Phân biệt RAG, fine-tuning và agent qua cách sử dụng dữ liệu, trọng số và công cụ. | 03/12/2026 | 03/12/2026 | [Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html), [SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html), [Knowledge Bases và RAG](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
 | 6 | Kiểm tra quyền, quota và Billing; thử gọi Bedrock có giới hạn và gửi case AWS Support khi gặp lỗi truy cập. Chạy các bài RAG, vòng đời ML và agent chỉ đọc trên máy; đánh giá kết quả trước khi cân nhắc fine-tuning. | 04/12/2026 | 04/12/2026 | [Model access](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html), [Quota](https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html), [Billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) |
-| 7 | Tìm hiểu từng bước của RAG: chuẩn bị tài liệu, chia đoạn, truy xuất và đưa ngữ cảnh cho model. Đọc lại các câu RAG còn bỏ sót, đối chiếu nguồn truy xuất với bằng chứng được chọn; thử câu hỏi thiếu thông tin và kiểm tra cách dẫn nguồn. | 05/12/2026 | 05/12/2026 (kế hoạch) | [Cách Knowledge Bases hoạt động](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-how-it-works.html), [Kiểm thử Knowledge Base](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-test.html) |
-| CN | Ôn quy trình ML qua bài Iris: tách train/test, so sánh baseline, đánh giá và lưu model. Đối chiếu điều kiện đưa bài lên SageMaker; xem lại khi nào cần fine-tuning và cách giới hạn công cụ của agent. Kiểm tra các kết quả, lỗi còn lại và cập nhật Worklog. | 06/12/2026 | 06/12/2026 (kế hoạch) | [SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html), [Đánh giá model](https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-model-validation.html), [AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html) |
+| 7 | Tìm hiểu từng bước của RAG: chuẩn bị tài liệu, chia đoạn, truy xuất và đưa ngữ cảnh cho model. Đọc lại các câu RAG còn bỏ sót, đối chiếu nguồn truy xuất với bằng chứng được chọn; thử câu hỏi thiếu thông tin và kiểm tra cách dẫn nguồn. | 05/12/2026 | 05/12/2026  | [Cách Knowledge Bases hoạt động](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-how-it-works.html), [Kiểm thử Knowledge Base](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-test.html) |
+| CN | Ôn quy trình ML qua bài Iris: tách train/test, so sánh baseline, đánh giá và lưu model. Đối chiếu điều kiện đưa bài lên SageMaker; xem lại khi nào cần fine-tuning và cách giới hạn công cụ của agent. Kiểm tra các kết quả, lỗi còn lại và cập nhật Worklog. | 06/12/2026 | 06/12/2026  | [SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html), [Đánh giá model](https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-model-validation.html), [AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html) |
 
 ### Kết quả đạt được tuần 11:
 
