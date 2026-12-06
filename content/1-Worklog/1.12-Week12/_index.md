@@ -28,8 +28,7 @@ The table records the week's schedule; future dates are not confirmation of comp
 | Wednesday | Remove resources verified as unused; save operation results and confirm absence through read-back checks. | 09/12/2026 | 09/12/2026 | Inventory evidence, configuration backup and cleanup log |
 | Thursday | Learn role permission removal and distinguish it from temporary-session revocation; review retained permissions and reasons. | 10/12/2026 | 10/12/2026 | [Revoke role sessions](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_revoke-sessions.html), [IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage_delete.html) |
 | Friday | Compare Bills, usage and invoices; distinguish estimates from final invoices and record follow-up items. | 11/12/2026 | 11/12/2026 | [Understand AWS bills](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/getting-viewing-bill.html) |
-| Saturday | Verify retained IAM roles, deleted resources and access to websites that should remain available. | 12/12/2026 | 12/12/2026 | API results, IAM Console and HTTP checks |
-| Sunday | Summarize resource-lifecycle, access and cost lessons; complete Week 12 and the post-internship follow-up list. | 13/12/2026 | 13/12/2026 | Week 12 practical results and handover list |
+| Saturday | Verify retained IAM roles, deleted resources and access to websites that should remain available. Summarize resource-lifecycle, access and cost lessons; complete Week 12 and the post-internship follow-up list. | 12/12/2026 | 12/12/2026 | API results, IAM Console and HTTP checks, Week 12 practical results and handover list |
 
 ### Week 12 achievements:
 
