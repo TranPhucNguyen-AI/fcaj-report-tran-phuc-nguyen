@@ -24,7 +24,7 @@ Thời gian: 28/09/2026 đến 04/10/2026.
 | 4 | Chạy web server cục bộ; kiểm tra GET, HEAD, 404 và đọc access log. | 30/09/2026 | 30/09/2026 | [HTTP và web server](https://docs.python.org/3.12/library/http.server.html) |
 | 5 | Lên văn phòng và học phân biệt AMI, instance type, EBS và security group; tạo mẫu tham số EC2 ở chế độ offline. | 01/10/2026 | 01/10/2026 | [Kiến thức EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) |
 | 6 | Tham gia sự kiện Fireside Chat with Dr. Werner và kiểm tra OpenSSH, đọc cấu hình kết nối mẫu và các điều kiện cần trước khi SSH vào EC2. | 02/10/2026 | | [Chuẩn bị SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
-| 7 và CN | Tổng hợp kiến thức, sơ đồ và minh chứng; kiểm tra dừng server lab và cập nhật Worklog. | 03/10/2026 | 03/10/2026 | [Tổng kết tuần](https://github.com/thienluhoan/fcj-workshop-template) |
+| 7 | Tổng hợp kiến thức, sơ đồ và minh chứng; kiểm tra dừng server lab và cập nhật Worklog. | 03/10/2026 | 03/10/2026 | [Tổng kết tuần](https://github.com/thienluhoan/fcj-workshop-template) |
 
 
 

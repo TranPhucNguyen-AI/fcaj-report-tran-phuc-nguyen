@@ -24,7 +24,7 @@ Period: 02/11/2026 to 08/11/2026.
 | Wednesday | Visit the office, read environment configuration and check missing-token and incorrect-environment cases. | 04/11/2026 | 04/11/2026 | [Environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html) |
 | Thursday | Run a local API; check valid requests, authorization and malformed JSON; record request IDs. | 05/11/2026 | 05/11/2026 | [JSON logs](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-logformat.html) |
 | Friday | Inject a local storage fault; match HTTP 503 to logs and compare health with readiness. | 06/11/2026 | 06/11/2026 | [Log correlation](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-loggroups.html) |
-| Saturday and Sunday | Recover storage, summarize errors, stop the server and check cleanup; review project prerequisites. | 07/11/2026 | 07/11/2026 | [Simulator limitations](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_testing-policies.html) |
+| Saturday | Recover storage, summarize errors, stop the server and check cleanup; review project prerequisites. | 07/11/2026 | 07/11/2026 | [Simulator limitations](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_testing-policies.html) |
 
 The weekend covers 07–08 November.
 

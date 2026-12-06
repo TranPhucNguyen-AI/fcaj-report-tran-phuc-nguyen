@@ -24,7 +24,7 @@ Period: 12/10/2026 to 18/10/2026.
 | Wednesday | Visit the office and practice uploading/downloading a sample file; compare its contents and SHA-256 before and after download. | 14/10/2026 | 14/10/2026 | [Integrity](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity.html) |
 | Thursday | Check authenticated/anonymous access and SSE-S3 status. | 15/10/2026 | | [SSE-S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingServerSideEncryption.html) |
 | Friday | Delete the object/bucket; recheck cleanup and billing limits. | 16/10/2026 | 16/10/2026 | [S3 lifecycle tutorial](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
-| Saturday and Sunday | Practice key/prefix encoding and changed-copy detection locally; consolidate notes and diagrams. | 17/10/2026 | 17/10/2026 | [Object keys](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html) |
+| Saturday | Practice key/prefix encoding and changed-copy detection locally; consolidate notes and diagrams. | 17/10/2026 | 17/10/2026 | [Object keys](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html) |
 
 ### Week 4 achievements:
 

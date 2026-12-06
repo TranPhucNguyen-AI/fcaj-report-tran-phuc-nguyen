@@ -24,7 +24,7 @@ Thời gian: 09/11/2026 đến 15/11/2026.
 | 4 | Ôn method, route, mã HTTP và CORS; tìm cấu hình HTTP API và Lambda integration trong template. | 11/11/2026 | 11/11/2026 | Template dự án, [HTTP API CORS](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html) |
 | 5 | Ôn bucket, object, key, quyền truy cập; phân biệt mã nguồn frontend với file build chuẩn bị đưa lên S3. | 12/11/2026 | 12/11/2026 | frontend/package.json, [S3 cơ bản](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
 | 6 | Tìm hiểu cấu hình môi trường và execution role; tổng hợp điểm kết nối giữa frontend, API và Lambda. | 13/11/2026 | 13/11/2026 | [Biến môi trường](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html), tài liệu backend |
-| 7 và CN | Tổng hợp kiến thức, chia nhỏ đầu việc dự án; ghi câu hỏi còn vướng và nội dung cần kiểm tra khi tích hợp. | 14/11/2026 | 14/11/2026 | Ghi chú học tập, tài liệu dự án |
+| 7 | Tổng hợp kiến thức, chia nhỏ đầu việc dự án; ghi câu hỏi còn vướng và nội dung cần kiểm tra khi tích hợp. | 14/11/2026 | 14/11/2026 | Ghi chú học tập, tài liệu dự án |
 
 Phần cuối tuần gồm 14/11 và 15/11.
 

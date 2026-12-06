@@ -24,7 +24,7 @@ Thời gian: 02/11/2026 đến 08/11/2026.
 | 4 | Lên văn phòng và đọc cấu hình môi trường, kiểm tra trường hợp thiếu token hoặc sai tên môi trường. | 04/11/2026 | 04/11/2026  | [Environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html) |
 | 5 | Chạy API nhỏ trên máy; kiểm tra request hợp lệ, thiếu quyền và JSON sai; lưu log theo request ID. | 05/11/2026 | 05/11/2026 | [JSON logging](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-logformat.html) |
 | 6 | Mô phỏng storage lỗi, đối chiếu HTTP 503 với log; phân biệt health và readiness. | 06/11/2026 | 06/11/2026 | [Request ID trong log](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-loggroups.html) |
-| 7 và CN | Phục hồi storage, tổng hợp lỗi, dừng server và kiểm tra cổng; rà minh chứng và đầu việc cho project. | 07/11/2026 | 07/11/2026| [Giới hạn simulator](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_testing-policies.html) |
+| 7 | Phục hồi storage, tổng hợp lỗi, dừng server và kiểm tra cổng; rà minh chứng và đầu việc cho project. | 07/11/2026 | 07/11/2026| [Giới hạn simulator](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_testing-policies.html) |
 
 
 ### Kết quả đạt được tuần 7:

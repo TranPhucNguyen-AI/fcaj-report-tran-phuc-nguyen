@@ -24,7 +24,7 @@ Period: 23/11/2026 to 29/11/2026.
 | Wednesday | Visit the office and study visibility timeout, retry and DLQs; distinguish failed messages from out-of-stock requests. | 25/11/2026 | 25/11/2026 | [Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html), [DLQ](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
 | Thursday | Review Hugo directories, config.toml, content, static, layouts and theme settings. | 26/11/2026 | 26/11/2026 | Report source, [directory structure](https://gohugo.io/getting-started/directory-structure/) |
 | Friday | Write Week 10 with Markdown, metadata, tables and diagrams in both languages. | 27/11/2026 | 27/11/2026 | [Front matter](https://gohugo.io/content-management/front-matter/), [multilingual content](https://gohugo.io/content-management/multilingual/) |
-| Saturday and Sunday | Run existing worker tests, build the report and check navigation, links, images and layout. | 28/11/2026 | 28/11/2026 | backend/test_app.py, [Hugo server](https://gohugo.io/commands/hugo_server/) |
+| Saturday | Run existing worker tests, build the report and check navigation, links, images and layout. | 28/11/2026 | 28/11/2026 | backend/test_app.py, [Hugo server](https://gohugo.io/commands/hugo_server/) |
 
 ### Week 10 achievements:
 

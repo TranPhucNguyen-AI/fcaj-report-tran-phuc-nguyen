@@ -24,7 +24,7 @@ Thời gian: 21/09/2026 đến 27/09/2026.
 | 4 | Làm quen giao diện AWS Management Console: tìm dịch vụ, chọn Region. Xem Free Tier và thông tin chi phí trong Billing. | 23/09/2026 | 23/09/2026 | [AWS Console](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html), [Free Tier](https://aws.amazon.com/free/) |
 | 5 | Phân biệt root user, IAM user và IAM role. Kiểm tra MFA của root; tìm hiểu nguyên tắc cấp quyền tối thiểu. | 24/09/2026 | 24/09/2026 | [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html), [Bảo mật root](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) |
 | 6 | Kiểm tra Git và AWS CLI. Kiểm tra phiên bản CLI; đặt và đọc lại cấu hình Region/output cục bộ. | 25/09/2026 | 25/09/2026 | [Cài đặt AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), [Cấu hình CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html) |
-| 7 và CN | Tham gia sự kiện Buildrathon Kickoff: Code the Future with CMC Global và ôn tập các khái niệm đã học. Tổng hợp ghi chú, lưu minh chứng và cập nhật Worklog Tuần 1. | 26/09/2026 | 26/09/2026 | Ghi chú học tập |
+| 7 | Tham gia sự kiện Buildrathon Kickoff: Code the Future with CMC Global và ôn tập các khái niệm đã học. Tổng hợp ghi chú, lưu minh chứng và cập nhật Worklog Tuần 1. | 26/09/2026 | 26/09/2026 | Ghi chú học tập |
 
 
 ### Kết quả đạt được tuần 1:

@@ -26,7 +26,7 @@ Completion dates are filled in after confirming the work has been carried out.
 | Wednesday | Explore Console service search and Region selection. View Free Tier and Billing information. | 23/09/2026 | 23/09/2026 | [Console](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html), [Free Tier](https://aws.amazon.com/free/) |
 | Thursday | Distinguish root users, IAM users and roles. Check root MFA and learn least privilege. | 24/09/2026 | 24/09/2026 | [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html), [Root security](https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html) |
 | Friday | Check Git and AWS CLI. Verify CLI version, then set and read local Region/output settings. | 25/09/2026 | 25/09/2026 | [CLI install](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), [CLI config](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html) |
-| Saturday and Sunday | Attend Buildrathon Kickoff: Code the Future with CMC Global and review the concepts learned. Compile notes, save evidence and update the Week 1 worklog. | 26/09/2026 | 26/09/2026 | Learning notes |
+| Saturday | Attend Buildrathon Kickoff: Code the Future with CMC Global and review the concepts learned. Compile notes, save evidence and update the Week 1 worklog. | 26/09/2026 | 26/09/2026 | Learning notes |
 
 ### Week 1 achievements:
 

@@ -24,7 +24,7 @@ Period: 26/10/2026 to 01/11/2026.
 | Wednesday | Visit the office and create a DynamoDB Local table; distinguish tables, items, attributes and partition keys. | 28/10/2026 | 28/10/2026 | [DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html) |
 | Thursday | Connect the API to the SDK; create, read, update and delete notes and verify stored data. | 29/10/2026 | 29/10/2026 | [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/dynamodb.html) |
 | Friday | Check malformed JSON, invalid fields, duplicate keys and missing items; save logs. | 30/10/2026 | 30/10/2026 | [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/dynamodb.html) |
-| Saturday and Sunday | Try the browser form, save evidence, delete the local table and stop processes; review through 1 November. | 31/10/2026 | 31/10/2026 | [DynamoDB Local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html) |
+| Saturday | Try the browser form, save evidence, delete the local table and stop processes; review through 1 November. | 31/10/2026 | 31/10/2026 | [DynamoDB Local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html) |
 
 The weekend covers 31 October and 1 November.
 

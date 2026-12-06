@@ -24,7 +24,7 @@ Period: 09/11/2026 to 15/11/2026.
 | Wednesday | Revisit methods, routes, response codes and CORS; locate HTTP API and Lambda integration settings. | 11/11/2026 | 11/11/2026 | Project template, [HTTP API CORS](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html) |
 | Thursday | Revisit S3 objects, keys and access; distinguish frontend source from build assets. | 12/11/2026 | 12/11/2026 | frontend/package.json, [S3 basics](https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html) |
 | Friday | Study configuration and execution roles; identify frontend/API/Lambda integration points. | 13/11/2026 | 13/11/2026 | [Environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html), backend documentation |
-| Saturday and Sunday | Consolidate learning, break down project tasks and record open questions and integration checks. | 14/11/2026 | 14/11/2026 | Study notes and project documentation |
+| Saturday | Consolidate learning, break down project tasks and record open questions and integration checks. | 14/11/2026 | 14/11/2026 | Study notes and project documentation |
 
 The weekend covers 14 and 15 November.
 

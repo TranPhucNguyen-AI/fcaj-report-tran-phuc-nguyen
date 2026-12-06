@@ -24,7 +24,7 @@ Period: 19/10/2026 to 25/10/2026.
 | Wednesday | Local HTTPS certificate validation and HTTP-to-HTTPS redirect. | 21/10/2026 | 21/10/2026 | [HTTPS](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-https-viewers-to-cloudfront.html) |
 | Thursday | Local MISS/HIT/TTL and origin-content updates. | 22/10/2026 | 22/10/2026 | [TTL](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html) |
 | Friday | Local invalidation, no-store, 404 and log comparison. | 23/10/2026 | 23/10/2026 | [Invalidation](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Invalidation.html) |
-| Saturday and Sunday | Stop servers, verify ports/key cleanup, consolidate screenshots, diagrams and worklog. | 24/10/2026 | 24/10/2026 | [Python TLS](https://docs.python.org/3.12/library/ssl.html) |
+| Saturday | Stop servers, verify ports/key cleanup, consolidate screenshots, diagrams and worklog. | 24/10/2026 | 24/10/2026 | [Python TLS](https://docs.python.org/3.12/library/ssl.html) |
 
 ### Week 5 achievements:
 

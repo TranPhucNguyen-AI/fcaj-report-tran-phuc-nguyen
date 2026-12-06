@@ -24,7 +24,7 @@ Thời gian: 23/11/2026 đến 29/11/2026.
 | 4 | Lên văn phòng và học visibility timeout, retry và DLQ; phân biệt message lỗi với yêu cầu hết hàng. | 25/11/2026 | 25/11/2026 | [Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html), [SQS DLQ](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
 | 5 | Tìm hiểu cấu trúc Hugo, config.toml, content, static, layouts và theme; đọc cấu hình report. | 26/11/2026 | 26/11/2026 | Mã nguồn report, [Hugo](https://gohugo.io/getting-started/directory-structure/) |
 | 6 | Biên soạn trang Week 10 bằng Markdown, front matter, bảng và sơ đồ; đồng bộ bản Việt–Anh. | 27/11/2026 | 27/11/2026 | [Front matter](https://gohugo.io/content-management/front-matter/), [Multilingual](https://gohugo.io/content-management/multilingual/) |
-| 7 và CN | Chạy nhóm test worker có sẵn; build report, kiểm tra menu, liên kết, hình ảnh và giao diện. | 28/11/2026 | 28/11/2026 | backend/test_app.py, [Hugo server](https://gohugo.io/commands/hugo_server/) |
+| 7 | Chạy nhóm test worker có sẵn; build report, kiểm tra menu, liên kết, hình ảnh và giao diện. | 28/11/2026 | 28/11/2026 | backend/test_app.py, [Hugo server](https://gohugo.io/commands/hugo_server/) |
 
 ### Kết quả đạt được tuần 10:
 

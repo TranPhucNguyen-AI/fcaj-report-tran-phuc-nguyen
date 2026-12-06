@@ -24,7 +24,7 @@ Thời gian: 19/10/2026 đến 25/10/2026.
 | 4 | Thực hành HTTPS cục bộ với chứng chỉ localhost; kiểm tra chuyển HTTP sang HTTPS. | 21/10/2026 | 21/10/2026 | [HTTPS](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-https-viewers-to-cloudfront.html) |
 | 5 | Kiểm tra cache MISS/HIT và TTL trên máy; cập nhật nội dung origin, quan sát bản cũ và bản mới. | 22/10/2026 | 22/10/2026 | [Cache TTL](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html) |
 | 6 | Xóa cache trong bài lab, thử no-store và 404; đối chiếu log theo từng lớp. | 23/10/2026 | 23/10/2026 | [Invalidation](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Invalidation.html) |
-| 7 và CN | Dừng server, kiểm tra cổng và khóa TLS tạm; lưu ảnh, sơ đồ và tổng hợp Worklog. | 24/10/2026 | 24/10/2026 | [Python TLS](https://docs.python.org/3.12/library/ssl.html) |
+| 7 | Dừng server, kiểm tra cổng và khóa TLS tạm; lưu ảnh, sơ đồ và tổng hợp Worklog. | 24/10/2026 | 24/10/2026 | [Python TLS](https://docs.python.org/3.12/library/ssl.html) |
 
 
 ### Kết quả đạt được tuần 5:

@@ -24,7 +24,7 @@ Thời gian: 26/10/2026 đến 01/11/2026.
 | 4 | Lên văn phòng và tạo bảng DynamoDB Local; phân biệt table, item, attribute và partition key. | 28/10/2026 | 28/10/2026 | [DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html) |
 | 5 | Nối API với SDK; chạy thêm, đọc, sửa, xóa ghi chú và đối chiếu dữ liệu. | 29/10/2026 | 29/10/2026 | [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/dynamodb.html) |
 | 6 | Kiểm tra JSON sai, dữ liệu thiếu, trùng mã và mã không tồn tại; lưu log. | 30/10/2026 | 30/10/2026 | [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/dynamodb.html) |
-| 7 và CN | Thử form trên trình duyệt, lưu ảnh, xóa bảng cục bộ và dừng các tiến trình; tổng hợp kết quả đến 01/11. | 31/10/2026 | 31/10/2026 | [DynamoDB Local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html) |
+| 7 | Thử form trên trình duyệt, lưu ảnh, xóa bảng cục bộ và dừng các tiến trình; tổng hợp kết quả đến 01/11. | 31/10/2026 | 31/10/2026 | [DynamoDB Local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html) |
 
 Phần cuối tuần gồm 31/10 và 01/11.
 
